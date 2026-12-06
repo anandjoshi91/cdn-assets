@@ -10,5 +10,7 @@ Smaller libraries live in the site repo under `src/assets/vendor/`.
 | `mediapipe-models/selfie_multiclass_256x256.tflite` | storage.googleapis.com/mediapipe-models | Apache-2.0 (MediaPipe model card) | /remove-background/, /passport-photo/ |
 | `tfjs@4.22.0/tf.min.js` | npm `@tensorflow/tfjs` 4.22.0 | Apache-2.0 | /image-to-chessboard/ |
 | `pdfjs-dist@3.11.174/pdf.worker.min.js` | npm `pdfjs-dist` 3.11.174 | Apache-2.0 | /pdf-organizer/, /pdf-to-jpg/ |
+| `mermaid@11.4.1/mermaid.min.js` | npm `mermaid` 11.4.1 | MIT | /markdown-previewer/ |
+| `sql.js@1.8.0/sql-wasm.wasm` | npm `sql.js` 1.8.0 | MIT | /english-to-katakana/ |
 
 Never overwrite a file in place: a new version gets a new folder, because jsDelivr caches `@main`.

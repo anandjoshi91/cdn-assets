@@ -12,5 +12,6 @@ Smaller libraries live in the site repo under `src/assets/vendor/`.
 | `pdfjs-dist@3.11.174/pdf.worker.min.js` | npm `pdfjs-dist` 3.11.174 | Apache-2.0 | /pdf-organizer/, /pdf-to-jpg/ |
 | `mermaid@11.4.1/mermaid.min.js` | npm `mermaid` 11.4.1 | MIT | /markdown-previewer/ |
 | `sql.js@1.8.0/sql-wasm.wasm` | npm `sql.js` 1.8.0 | MIT | /english-to-katakana/ |
+| `qpdf-wasm@0.3.1/qpdf.wasm` | npm `@neslinesli93/qpdf-wasm` 0.3.1 (QPDF compiled to WASM) | QPDF: Apache-2.0 (`LICENSE-qpdf`); wrapper: ISC | /unlock-pdf/ |
 
 Never overwrite a file in place: a new version gets a new folder, because jsDelivr caches `@main`.

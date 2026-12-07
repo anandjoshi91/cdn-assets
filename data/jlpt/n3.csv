@@ -1,0 +1,1731 @@
+level,kanji,kana,romaji,meaning,pos,jmdict_seq
+N3,,あっ,a,"Ah!,Oh!",interjection,2394370
+N3,愛,あい,ai,love,noun; suffix,1150410
+N3,挨拶,あいさつ,aisatsu,"greeting,salutation",noun; suru verb,1151120
+N3,愛情,あいじょう,aijou,"love,affection",noun; no-adjective,1150860
+N3,合図,あいず,aizu,"sign,signal",noun; suru verb,1284930
+N3,,アイスクリーム,aisukuriimu,ice cream,noun,1013980
+N3,愛する,あいする,aisuru,to love,suru verb,1150450
+N3,相手,あいて,aite,"companion,partner,company",noun,1401000
+N3,,あいにく,ainiku,"unfortunately,Sorry, but....",na-adjective; adverb; noun; no-adjective,1379210
+N3,,アイロン,airon,(electric) iron,noun,1014590
+N3,,アウト,auto,out,noun,1014680
+N3,明かり,あかり,akari,"lamplight,light (in general),brightness",noun,1586210
+N3,空き,あき,aki,"room,time to spare,emptiness",noun,1609010
+N3,明らか,あきらか,akiraka,"obvious,evident,clear",na-adjective,1532310
+N3,諦める,あきらめる,akirameru,"to give up,to abandon",ichidan verb,1436730
+N3,飽きる,あきる,akiru,"to get tired of,to lose interest in,to have enough",ichidan verb; suffix,1586250
+N3,握手,あくしゅ,akushu,handshake,noun; suru verb,1152730
+N3,悪魔,あくま,akuma,"devil,demon,evil spirit",noun,1152510
+N3,明ける,あける,akeru,"to dawn,to become daylight",ichidan verb,1202450
+N3,預ける,あずける,azukeru,"to give into custody,to entrust,to deposit",ichidan verb,1544990
+N3,汗,あせ,ase,"sweat,perspiration",noun,1213060
+N3,与える,あたえる,ataeru,"to give,to present,to award",ichidan verb,1544730
+N3,辺り,あたり,atari,"vicinity,nearby",noun; suffix; adverb,1512080
+N3,当たる,あたる,ataru,"to be hit,to be successful,to be equivalent to",godan verb,1448810
+N3,,あちこち,achikochi,here and there,pronoun; adverb; suru verb,1612620
+N3,扱う,あつかう,atsukau,"to handle,to deal with,to treat",godan verb,1153440
+N3,集まり,あつまり,atsumari,"gathering,meeting,assembly,collection",noun,1609050
+N3,当てる,あてる,ateru,"to hit,to apply a patch",ichidan verb,1448860
+N3,跡,あと,ato,"(1) trace,tracks,mark,sign,(2) remains,ruins,(3) scar",noun,1383680
+N3,穴,あな,ana,hole,noun,1254480
+N3,浴びる,あびる,abiru,"to bathe,to bask in the sun,to shower",ichidan verb,1547450
+N3,油,あぶら,abura,oil,noun,1538590
+N3,余り,あまり,amari,"not very (used as adverb),not much",noun; no-adjective,1584930
+N3,誤り,あやまり,ayamari,error,noun,1271290
+N3,粗,あら,ara,"defect,flaw,blemish,weak point",noun,1586730
+N3,嵐,あらし,arashi,"storm,tempest",noun,1549340
+N3,新た,あらた,arata,"new,fresh,novel",na-adjective,1361510
+N3,,あらゆる,arayuru,"all,every",pre-noun adjective,1586780
+N3,表す,あらわす,arawasu,"to express,to show,to reveal",godan verb,1263490
+N3,現す,あらわす,arawasu,"to show,to indicate,to display",godan verb,1263490
+N3,現れ,あらわれ,araware,"embodiment,materialization",noun,1610550
+N3,現れる,あらわれる,arawareru,"(1) to appear,to come in sight,to become visible,(2) to express oneself",ichidan verb,1263510
+N3,,ありがとう,arigatou,"(conj,exp,int) Thank you",interjection,1586820
+N3,或,ある,aru,"a certain...,some...",pre-noun adjective,1586840
+N3,,あるいは,aruiha,"or,possibly",conjunction,1586850
+N3,,アルバム,arubamu,album,noun,1019450
+N3,泡,あわ,awa,"bubble,foam,froth,head on beer",noun,1517510
+N3,合わせる,あわせる,awaseru,"to join together,to be opposite,to face,to unite",ichidan verb,1284480
+N3,哀れ,あわれ,aware,"helpless,pity,sorrow,grief",noun,1150110
+N3,案,あん,an,"plan,suffix meaning draft",noun; suffix,1154770
+N3,暗記,あんき,anki,"memorization,learning by heart",noun; suru verb,1586910
+N3,安定,あんてい,antei,"stability,equilibrium",noun; suru verb,1154120
+N3,,あんなに,annani,"to that extent,to that degree",adverb,1981450
+N3,,あんまり,anmari,"not very,not much,remainder,rest",noun; no-adjective,1584930
+N3,胃,い,i,stomach,noun,1158500
+N3,,いえ,ie,TODO same as いいえ?,interjection,1583250
+N3,委員,いいん,iin,committee member,noun,1156100
+N3,言う,ゆう,yuu,to say,godan verb,1587040
+N3,意外,いがい,igai,"unexpected,surprising",na-adjective; adverb; noun,1156410
+N3,行き,いき,iki,going,noun,1578790
+N3,行き,ゆき,yuki,going,noun,1578790
+N3,息,いき,iki,"breath,tone",noun,1404320
+N3,勢い,いきおい,ikioi,"force,vigor,energy,spirit",noun,1375040
+N3,生き物,いきもの,ikimono,"living thing,animal",noun,1378590
+N3,幾つ,いくつ,ikutsu,"how many?,how old?",adverb,1219960
+N3,幾ら,いくら,ikura,"how much?,how many?",noun; adverb,1219980
+N3,,いけない,ikenai,"must not do,bad,wrong,not good",expression; i-adjective,1000730
+N3,医師,いし,ishi,"doctor,physician",noun,1159930
+N3,意思,いし,ishi,"intention,purpose",noun,1156610
+N3,意志,いし,ishi,"will,volition",noun,1156560
+N3,維持,いじ,iji,"maintenance,preservation",noun; suru verb,1158450
+N3,意識,いしき,ishiki,"consciousness,senses",noun; suru verb,1156640
+N3,異常,いじょう,ijou,"strangeness,abnormality,disorder",na-adjective; noun,1157760
+N3,椅子,いす,isu,chair,noun,1157070
+N3,泉,いずみ,izumi,"spring,fountain",noun,1390780
+N3,,いずれ,izure,"where,which,who",pronoun,1566210
+N3,以前,いぜん,izen,"ago,since,before,previous",suffix,1155150
+N3,板,いた,ita,"board,plank",noun,1481350
+N3,偉大,いだい,idai,greatness,na-adjective,1155920
+N3,抱く,いだく,idaku,"(sl) to embrace,to hug,to harbour,to entertain",godan verb,1584090
+N3,悪戯,いたずら,itazura,"tease,prank,trick,practical joke",noun; suru verb,1151580
+N3,,いただきます,itadakimasu,expression of gratitude before meals,expression,1410800
+N3,頂く,いただく,itadaku,"to receive,to take food or drink (hum)",godan verb,1587290
+N3,痛み,いたみ,itami,"pain,ache,sore,grief,distress",noun,1587300
+N3,至る,いたる,itaru,"to come,to arrive",godan verb,1311870
+N3,市,いち,ichi,"market,fair",noun,1308080
+N3,位置,いち,ichi,"place,situation,position,location",noun; suru verb,1587310
+N3,一時,いちじ,ichiji,"moment,time",noun,1576100
+N3,一度に,いちどに,ichidoni,all at once,adverb,1609210
+N3,市場,いちば,ichiba,(the) market (as a concept),noun,1308300
+N3,一番,いちばん,ichiban,"best,first,number one",noun; no-adjective,1165970
+N3,何時か,いつか,itsuka,"sometime,someday,one day",adverb,1188790
+N3,一家,いっか,ikka,"a house,a home,a family,a household",noun,1575940
+N3,一種,いっしゅ,isshu,"a species,a kind,a variety",noun,1163170
+N3,一瞬,いっしゅん,isshun,"a moment,an instant",noun; adverb,1163340
+N3,一生,いっしょう,isshou,"whole life,a lifetime,all through life",noun; no-adjective; adverb,1576200
+N3,一層,いっそう,issou,"much more,still more,all the more",adverb,1164340
+N3,一体,いったい,ittai,"(1) one object,one body,(2) what on earth?,really?,(3) generally",adverb,1164510
+N3,一致,いっち,itchi,"(1) coincidence,agreement,(2) conformity",noun; suru verb,1164740
+N3,,いつでも,itsudemo,"(at) any time,always,at all times,never (neg)",adverb,1577130
+N3,一般,いっぱん,ippan,"general,liberal,universal,ordinary,average",no-adjective; noun,1165790
+N3,一方,いっぽう,ippou,"(1) on the other hand,(2) meanwhile,(3) only,simple,in turn",noun,1166510
+N3,,いつまでも,itsumademo,"forever,for good,eternally,as long as one likes,indefinitely",adverb,1188880
+N3,何時も,いつも,itsumo,"always,usually,every time,never (with neg. verb)",adverb,1188890
+N3,移動,いどう,idou,"removal,migration,movement",noun; suru verb,1158400
+N3,従兄弟,いとこ,itoko,cousin (male),noun,1335290
+N3,稲,いね,ine,rice-plant,noun,1167820
+N3,居眠り,いねむり,inemuri,"dozing,nodding off",noun; suru verb,1231890
+N3,命,いのち,inochi,"command,decree,life,destiny",noun,1531940
+N3,違反,いはん,ihan,"violation (of law),transgression,infringement,breach",noun; suru verb,1158950
+N3,衣服,いふく,ifuku,clothes,noun,1158810
+N3,居間,いま,ima,living room (western style),noun,1231720
+N3,今に,いまに,imani,"before long,even now",adverb,1288940
+N3,今にも,いまにも,imanimo,"at any time,soon",adverb,1288950
+N3,否,いや,iya,"no,the noes",interjection,2857380
+N3,以来,いらい,irai,"since,henceforth",suffix,1155210
+N3,依頼,いらい,irai,"(1) request,commission,dispatch,(2) dependence,trust",noun; suru verb,1155710
+N3,,いらいら,iraira,"getting nervous,irritation",suru verb; noun; adverb,1587700
+N3,,いらっしゃい,irasshai,welcome,interjection,1000920
+N3,医療,いりょう,iryou,"medical care,medical treatment",noun,1160140
+N3,岩,いわ,iwa,"rock,crag",noun,1217270
+N3,祝い,いわい,iwai,"celebration,festival",noun,1337370
+N3,祝う,いわう,iwau,"to congratulate,to celebrate",godan verb,1337390
+N3,言わば,いわば,iwaba,so to speak,adverb,1264380
+N3,,いわゆる,iwayuru,"the so-called,so to speak",pre-noun adjective,1343150
+N3,,インク,inku,ink,noun,1022210
+N3,印刷,いんさつ,insatsu,printing,noun; suru verb,1168190
+N3,印象,いんしょう,inshou,impression,noun,1168390
+N3,引退,いんたい,intai,retire,noun; suru verb,1169610
+N3,引用,いんよう,in'you,"quotation,citation",noun; suru verb; no-adjective,1169660
+N3,,ウイスキー,uisukii,whisky,noun,1025140
+N3,上,うわ,uwa,"upper,outer,surface",noun; prefix,1352140
+N3,魚,うお,uo,fish,noun,1578010
+N3,嗽,うがい,ugai,"gargle,rinse mouth",noun; suru verb,1577660
+N3,受け取る,うけとる,uketoru,"to receive,to get,to accept,to take",godan verb,1329650
+N3,動かす,うごかす,ugokasu,"to move,to shift",godan verb,1451170
+N3,兎,うさぎ,usagi,"rabbit,hare,cony",noun,1443970
+N3,牛,うし,ushi,"cattle,cow",noun,1231490
+N3,失う,うしなう,ushinau,"to lose,to part with",godan verb,1319750
+N3,後,うしろ,ushiro,"afterwards,since then,in the future",noun; no-adjective,1269410
+N3,疑う,うたがう,utagau,"to doubt,to distrust,to be suspicious of,to suspect",godan verb,1225510
+N3,宇宙,うちゅう,uchuu,"universe,cosmos,space",noun,1171300
+N3,撃つ,うつ,utsu,"to attack,to defeat,to destroy",godan verb,1253570
+N3,移す,うつす,utsusu,"to remove,to transfer,to infect",godan verb,1158160
+N3,訴える,うったえる,uttaeru,"to sue (a person),to resort to,to appeal to",ichidan verb,1397720
+N3,,うなる,unaru,"to groan,to moan",godan verb,1565300
+N3,奪う,うばう,ubau,to snatch away,godan verb,1416340
+N3,馬,うま,uma,"(1) horse,(2) promoted bishop (shogi)",noun,1471560
+N3,生まれ,うまれ,umare,"birth,birth-place",noun,1609350
+N3,梅,うめ,ume,"plum,plum-tree,lowest (of a three-tier ranking system)",noun,1473460
+N3,裏切る,うらぎる,uragiru,"to betray,to turn traitor to,to double-cross",godan verb,1550380
+N3,,うるさい,urusai,"noisy,loud,fussy",i-adjective,1481920
+N3,嬉しい,うれしい,ureshii,"happy,glad,pleasant",i-adjective,1219510
+N3,売れる,うれる,ureru,to be sold,ichidan verb,1473960
+N3,噂,うわさ,uwasa,"rumour,report,gossip,common talk",noun; suru verb; no-adjective,1172590
+N3,運,うん,un,"fortune,luck",noun,1172610
+N3,柄,え,e,"handle,grip",noun,1508290
+N3,永遠,えいえん,eien,"eternity,perpetuity,immortality,permanence",noun; no-adjective; na-adjective,1174070
+N3,永久,えいきゅう,eikyuu,"eternity,perpetuity,immortality",noun; na-adjective; no-adjective,1576520
+N3,影響,えいきょう,eikyou,"influence,effect",noun; suru verb,1173660
+N3,営業,えいぎょう,eigyou,"business,trade,management",noun; suru verb,1173430
+N3,衛星,えいせい,eisei,satellite,noun,1174760
+N3,栄養,えいよう,eiyou,"nutrition,nourishment",noun,1173990
+N3,笑顔,えがお,egao,smiling face,noun,1351400
+N3,描く,えがく,egaku,"to draw,to paint,to sketch,to depict,to describe",godan verb,1583460
+N3,餌,えさ,esa,"feed,bait",noun,1173340
+N3,,エネルギー,enerugii,(n) energy (de: Energie),noun,1029430
+N3,得る,える,eru,"to get,to gain,to win",ichidan verb,1588760
+N3,得る,うる,uru,"to get,to gain,to win",verb; suffix,1454500
+N3,円,えん,en,"circle,money",noun,1175570
+N3,延期,えんき,enki,"postponement,adjournment",noun; suru verb,1176430
+N3,演技,えんぎ,engi,"acting,performance",noun; suru verb,1176820
+N3,援助,えんじょ,enjo,"assistance,aid,support",noun; suru verb,1176660
+N3,,エンジン,enjin,engine,noun,1030950
+N3,演説,えんぜつ,enzetsu,"speech,address",noun; suru verb,1176960
+N3,演奏,えんそう,ensou,musical performance,noun; suru verb,1607520
+N3,御,お,o,honourable,prefix,2826528
+N3,老い,おい,oi,"old age,old person,the old,the aged",no-adjective; noun,1643510
+N3,追い付く,おいつく,oitsuku,"to overtake,to catch up (with)",godan verb,1588810
+N3,王,おう,ou,"king,ruler,sovereign,monarch",noun; suffix,1629200
+N3,追う,おう,ou,"to chase,to run after",godan verb,1432410
+N3,王様,おうさま,ousama,king,noun,1181700
+N3,王子,おうじ,ouji,prince,noun,1181500
+N3,応じる,おうじる,oujiru,"to respond,to satisfy,to accept,to comply with,to apply for",ichidan verb,1179830
+N3,横断,おうだん,oudan,crossing,noun; suru verb,1180900
+N3,終える,おえる,oeru,to finish,ichidan verb,1332760
+N3,大いに,おおいに,ooini,"very,much,greatly",adverb,1412880
+N3,覆う,おおう,oou,"to cover,to hide,to conceal,to wrap,to disguise",godan verb,1588840
+N3,,オーバー,oobaa,"(1) overcoat,(2) over",noun,1032390
+N3,大家,おおや,ooya,"rich family,distinguished family",noun,1413140
+N3,丘,おか,oka,"hill,height,knoll,rising ground",noun,1588920
+N3,沖,おき,oki,open sea,noun,1182500
+N3,奥,おく,oku,"interior,inner part",noun,1179320
+N3,贈る,おくる,okuru,"to send,to give to,to award to,to confer on",godan verb,1403550
+N3,起こる,おこる,okoru,"to occur,to happen",godan verb,1223680
+N3,幼い,おさない,osanai,"very young,childish",i-adjective,1545110
+N3,収める,おさめる,osameru,"to obtain,to reap,to pay,to supply,to accept",ichidan verb,1589090
+N3,,おしゃべり,oshaberi,"chattering,talk,idle talk",noun; suru verb,1002450
+N3,汚染,おせん,osen,"pollution,contamination",noun; suru verb,1179040
+N3,,おそらく,osoraku,perhaps,adverb,1236650
+N3,恐れる,おそれる,osoreru,"to fear,to be afraid of",ichidan verb,1589200
+N3,恐ろしい,おそろしい,osoroshii,"terrible,dreadful",i-adjective,1236690
+N3,お互い,おたがい,otagai,"mutual,reciprocal,each other",noun; no-adjective; adverb,1979930
+N3,穏やか,おだやか,odayaka,"calm,gentle,quiet",na-adjective,1183590
+N3,男の人,おとこのひと,otokonohito,man,expression; noun,1420020
+N3,劣る,おとる,otoru,"to fall behind,to be inferior to",godan verb,1558400
+N3,お腹,おなか,onaka,stomach,noun,1002610
+N3,鬼,おに,oni,"ogre,demon,it (i.e., in a game of tag)",noun,1224190
+N3,帯,おび,obi,"band (e.g. conduction, valence)",noun,1410410
+N3,お昼,おひる,ohiru,"lunch,noon",noun,1660100
+N3,,オフィス,ofyisu,office,noun,1034660
+N3,溺れる,おぼれる,oboreru,"to be drowned,to indulge in",ichidan verb,1437560
+N3,,おまえ,omae,"(fam) you (sing),presence (of a high personage)",pronoun,1002290
+N3,お目出度う,おめでとう,omedetou,"Congratulations!,an auspicious occasion!",interjection,1270700
+N3,お目に掛かる,おめにかかる,omenikakaru,,expression; godan verb,1535140
+N3,思い出,おもいで,omoide,"memories,recollections,reminiscence",noun,1589340
+N3,主に,おもに,omoni,"mainly,primarily",adverb,1324990
+N3,思わず,おもわず,omowazu,"unintentional,spontaneous",adverb,1309460
+N3,,おや,oya,parents,interjection,1001560
+N3,泳ぎ,およぎ,oyogi,swimming,noun,1613570
+N3,,およそ,oyoso,"about,roughly,as a rule,approximately",adverb,1523450
+N3,及ぼす,およぼす,oyobosu,"to exert,to cause,to exercise",godan verb,1228180
+N3,居る,おる,oru,"to be (animate),to be,to exist",godan verb,1577985
+N3,下す,おろす,orosu,"to lower,to let go down",godan verb,1589580
+N3,降ろす,おろす,orosu,"to take down,to launch,to drop",godan verb,1589580
+N3,終,おわり,owari,the end,noun,1589590
+N3,音,おん,on,"sound,note",noun; suffix,2859161
+N3,恩,おん,on,"favour,obligation,debt of gratitude",noun,1183090
+N3,温暖,おんだん,ondan,warmth,na-adjective; noun,1183480
+N3,温度,おんど,ondo,temperature,noun,1183510
+N3,可,か,ka,passable,noun; suffix,1190710
+N3,課,か,ka,counter for chapters (of a book),noun; suffix,1195710
+N3,,カー,kaa,car,noun,1036170
+N3,,カード,kaado,"card,curd",noun,1036400
+N3,会,かい,kai,"meeting,assembly,party,association,club",noun; suffix,1198170
+N3,回,かい,kai,counter for occurrences,counter,1199330
+N3,害,がい,gai,"injury,harm,evil influence,damage",noun,1204330
+N3,会員,かいいん,kaiin,"member,the membership",noun,1198230
+N3,絵画,かいが,kaiga,picture,noun,1202300
+N3,海外,かいがい,kaigai,"foreign,abroad,overseas",noun; no-adjective,1201260
+N3,会計,かいけい,kaikei,"account,finance,accountant",noun; no-adjective; suru verb,1198430
+N3,解決,かいけつ,kaiketsu,"settlement,solution,resolution",noun; suru verb,1198960
+N3,会合,かいごう,kaigou,"meeting,assembly",noun; suru verb,1198530
+N3,外交,がいこう,gaikou,diplomacy,noun,1203540
+N3,開始,かいし,kaishi,"start,commencement,beginning",noun; suru verb,1202760
+N3,解釈,かいしゃく,kaishaku,"explanation,interpretation",noun; suru verb,1199010
+N3,外出,がいしゅつ,gaishutsu,"outing,going out",noun; suru verb,1203800
+N3,改善,かいぜん,kaizen,"betterment,improvement",noun; suru verb,1200960
+N3,快適,かいてき,kaiteki,"pleasant,agreeable,comfortable",na-adjective; noun,1200120
+N3,回復,かいふく,kaifuku,"recovery (from illness),improvement,rehabilitation,restoration",noun; suru verb,1199720
+N3,飼う,かう,kau,"to keep,to raise,to feed",godan verb,1312970
+N3,替える,かえる,kaeru,"to exchange,to interchange,to substitute,to replace",ichidan verb,1589780
+N3,換える,かえる,kaeru,"to exchange,to interchange,to substitute,to replace",ichidan verb,1589780
+N3,香り,かおり,kaori,"aroma,fragrance,scent,smell",noun,1589820
+N3,画家,がか,gaka,"painter,artist",noun,1197120
+N3,抱える,かかえる,kakaeru,to hold or carry under or in the arms,ichidan verb,1516310
+N3,価格,かかく,kakaku,"price,value,cost",noun,1189500
+N3,化学,かがく,kagaku,chemistry,noun,1186760
+N3,輝く,かがやく,kagayaku,"to shine,to glitter,to sparkle",godan verb,1224020
+N3,係,かかり,kakari,"official,duty,person in charge",noun,1589840
+N3,罹る,かかる,kakaru,to suffer from,godan verb,1609500
+N3,限る,かぎる,kagiru,"to restrict,to limit,to confine",godan verb,1264640
+N3,描く,かく,kaku,"to draw,to paint,to sketch,to depict,to describe",godan verb,1583460
+N3,家具,かぐ,kagu,furniture,noun,1191870
+N3,学,がく,gaku,"learning,scholarship,erudition,knowledge",noun,1955900
+N3,額,がく,gaku,"forehead,brow",noun,1207500
+N3,覚悟,かくご,kakugo,"resolution,resignation,readiness,preparedness",noun; suru verb,1206080
+N3,確実,かくじつ,kakujitsu,"certainty,reliability,soundness",na-adjective; noun,1205830
+N3,学者,がくしゃ,gakusha,scholar,noun,1206800
+N3,学習,がくしゅう,gakushuu,"study,learning",noun; suru verb,1206820
+N3,隠す,かくす,kakusu,"to hide,to conceal",godan verb,1170650
+N3,拡大,かくだい,kakudai,"magnification,enlargement",noun; suru verb,1205200
+N3,確認,かくにん,kakunin,"affirmation,confirmation",noun; suru verb,1205900
+N3,学問,がくもん,gakumon,"scholarship,study,learning",noun; suru verb,1207130
+N3,隠れる,かくれる,kakureru,"to hide,to be hidden,to conceal oneself,to disappear",ichidan verb,1170660
+N3,影,かげ,kage,"shade,shadow,other side",noun,1590145
+N3,陰,かげ,kage,"shade,shadow,other side",noun,1590150
+N3,欠ける,かける,kakeru,to be lacking,ichidan verb,1253920
+N3,加減,かげん,kagen,"addition and subtraction,allowance for",noun; suffix,1190080
+N3,過去,かこ,kako,"the past,bygone days,the previous",noun; adverb; no-adjective,1196030
+N3,籠,かご,kago,"basket,cage",noun,1590200
+N3,囲む,かこむ,kakomu,"to surround,to encircle",godan verb,1155980
+N3,火災,かさい,kasai,"conflagration,fire",noun,1193880
+N3,貸し,かし,kashi,"loan,lending",noun,1411110
+N3,菓子,かし,kashi,pastry,noun,1195670
+N3,家事,かじ,kaji,"housework,domestic chores",noun,1191980
+N3,賢い,かしこい,kashikoi,"wise,clever,smart",i-adjective,1260260
+N3,歌手,かしゅ,kashu,singer,noun,1193290
+N3,数,かず,kazu,"number,figure",noun,1580820
+N3,稼ぐ,かせぐ,kasegu,"to earn income,to labor",godan verb,1194450
+N3,数える,かぞえる,kazoeru,to count,ichidan verb,1372900
+N3,型,かた,kata,"mold,model,style,shape,data-type",noun; suffix,1250090
+N3,肩,かた,kata,shoulder,noun,1258950
+N3,方々,かたがた,katagata,"persons,this and that,here and there,everywhere",noun,1584100
+N3,刀,かたな,katana,"sword,saber,knife,engraving tool",noun,1446420
+N3,語る,かたる,kataru,"to talk,to tell,to recite",godan verb,1270990
+N3,勝ち,かち,kachi,"win,victory",noun,1609560
+N3,価値,かち,kachi,"value,worth,merit",noun,1189600
+N3,,がっかり,gakkari,"feel disappointed,be dejected,lose heart",suru verb; adverb,1003170
+N3,活気,かっき,kakki,"energy,liveliness",noun,1208270
+N3,学期,がっき,gakki,term (school),noun,1206650
+N3,活動,かつどう,katsudou,"action,activity",noun; suru verb,1208360
+N3,活用,かつよう,katsuyou,"conjugation,practical use",noun; suru verb,1208460
+N3,悲しむ,かなしむ,kanashimu,"to be sad,to mourn for,to regret",godan verb,1483200
+N3,必ずしも,かならずしも,kanarazushimo,"(not) always,(not) necessarily,(not) all,(not) entirely",adverb,1487410
+N3,,かなり,kanari,"considerably,fairly,quite",adverb; no-adjective; na-adjective,1590560
+N3,金,かね,kane,"(1) gold,(2) gold general (shogi) (abbr)",noun,1242590
+N3,可能,かのう,kanou,"possible,practicable,feasible",na-adjective; noun,1191060
+N3,株,かぶ,kabu,"share,stock,stump (of tree)",noun; counter,1208920
+N3,被る,かぶる,kaburu,to suffer,godan verb,1484330
+N3,構う,かまう,kamau,"to mind,to care about,to be concerned about",godan verb,1279680
+N3,我慢,がまん,gaman,"patience,endurance,perseverance",noun; suru verb,1196970
+N3,上,かみ,kami,"(1) first volume,(2) superior quality,(3) governmental",noun,1352150
+N3,神,かみ,kami,god,noun,1364440
+N3,雷,かみなり,kaminari,thunder,noun,1585060
+N3,髪の毛,かみのけ,kaminoke,hair (head),expression; noun,1477960
+N3,科目,かもく,kamoku,"(school) subject,curriculum,course",noun,1590600
+N3,,かもしれない,kamoshirenai,"may,might,perhaps,may be,possibly",expression,1002970
+N3,火曜,かよう,kayou,(abbr) Tuesday,noun,1194280
+N3,空,から,kara,sky,noun; no-adjective,1245280
+N3,柄,がら,gara,"hilt (of a sword),haft (of a dagger),handgrip",noun; suffix,1508300
+N3,刈る,かる,karu,"to cut (hair),to mow (grass),to harvest",godan verb,1209540
+N3,彼等,かれら,karera,they (usually male),pronoun,1483090
+N3,皮,かわ,kawa,"skin,hide,leather,fur,pelt,bark,shell",noun,1483800
+N3,革,かわ,kawa,leather,noun,1483805
+N3,,かわいそう,kawaisou,"poor,pitiable,pathetic",na-adjective; noun,1590740
+N3,,かわいらしい,kawairashii,"lovely,sweet",i-adjective,1190740
+N3,缶,かん,kan,"can,tin",noun; counter,1214540
+N3,勘,かん,kan,"perception,intuition,the sixth sense",noun,1210590
+N3,考え,かんがえ,kangae,"thinking,thought,ideas,intention",noun,1281000
+N3,感覚,かんかく,kankaku,"sense,sensation",noun; suru verb,1212330
+N3,観客,かんきゃく,kankyaku,"audience,spectator(s)",noun,1214810
+N3,環境,かんきょう,kankyou,"environment,circumstance",noun,1213280
+N3,歓迎,かんげい,kangei,"welcome,reception",noun; suru verb,1212960
+N3,観光,かんこう,kankou,sightseeing,noun; suru verb,1214840
+N3,観察,かんさつ,kansatsu,"observation,survey",noun; suru verb,1214900
+N3,感じ,かんじ,kanji,"feeling,sense,impression",noun,1212250
+N3,感謝,かんしゃ,kansha,"thanks,gratitude",noun; suru verb,1212380
+N3,患者,かんじゃ,kanja,a patient,noun,1212210
+N3,勘定,かんじょう,kanjou,"calculation,counting,consideration",noun; suru verb,1210750
+N3,感情,かんじょう,kanjou,"emotion(s),feeling(s),sentiment",noun; no-adjective,1212410
+N3,感じる,かんじる,kanjiru,"to feel,to sense,to experience",ichidan verb,1212260
+N3,感心,かんしん,kanshin,"admiration,Well done!",noun; suru verb,1212450
+N3,関心,かんしん,kanshin,"concern,interest",noun,1215870
+N3,関する,かんする,kansuru,"to concern,to be related",suru verb,1215790
+N3,完成,かんせい,kansei,"(1) complete,completion,(2) perfection,accomplishment",noun; suru verb,1211490
+N3,完全,かんぜん,kanzen,"perfection,completeness",na-adjective; no-adjective; noun,1211510
+N3,感動,かんどう,kandou,"being deeply moved,excitement,impression,deep emotion",noun; suru verb,1212570
+N3,監督,かんとく,kantoku,"supervision,control,superintendence",noun; suru verb,1213720
+N3,管理,かんり,kanri,"control,management (e.g. of a business)",noun; suru verb,1214200
+N3,完了,かんりょう,kanryou,"completion,conclusion",noun; suru verb,1211630
+N3,関連,かんれん,kanren,"relation,connection,relevance",noun; suru verb,1216060
+N3,議員,ぎいん,giin,"member of the Diet, congress or parliament",noun,1226020
+N3,記憶,きおく,kioku,"memory,recollection,remembrance",noun; suru verb,1223150
+N3,気温,きおん,kion,temperature,noun,1221950
+N3,機械,きかい,kikai,"machine,mechanism",noun,1220810
+N3,議会,ぎかい,gikai,"Diet,congress,parliament",noun,1226040
+N3,期間,きかん,kikan,"period,term",noun,1220550
+N3,機関,きかん,kikan,"organ,mechanism,facility,engine",noun,1220870
+N3,企業,きぎょう,kigyou,"enterprise,undertaking",noun,1218190
+N3,効く,きく,kiku,to be effective,godan verb,1591100
+N3,機嫌,きげん,kigen,"humour,temper,mood",noun,1220930
+N3,気候,きこう,kikou,climate,noun,1222170
+N3,岸,きし,kishi,"bank,coast,shore",noun,1217040
+N3,生地,きじ,kiji,birthplace,noun,1379330
+N3,記事,きじ,kiji,"article,news story,report,account",noun,1223240
+N3,技師,ぎし,gishi,"engineer,technician",noun,1225110
+N3,記者,きしゃ,kisha,reporter,noun,1223250
+N3,傷,きず,kizu,"wound,injury,hurt,cut",noun,1580260
+N3,期待,きたい,kitai,"expectation,anticipation,hope",noun; suru verb,1220570
+N3,帰宅,きたく,kitaku,returning home,noun; suru verb,1221430
+N3,貴重,きちょう,kichou,"precious,valuable",na-adjective; noun,1223520
+N3,議長,ぎちょう,gichou,chairman,noun,1226140
+N3,,きちんと,kichinto,"precisely,accurately",adverb; suru verb,1003400
+N3,,きつい,kitsui,"tight,close,intense",i-adjective,1003450
+N3,気付く,きづく,kizuku,"to notice,to recognize,to become aware of",godan verb,1591330
+N3,気に入る,きにいる,kiniiru,"to be pleased with,to suit",expression; godan verb,1221740
+N3,記入,きにゅう,kinyuu,"entry,filling in of forms",noun; suru verb,1223330
+N3,記念,きねん,kinen,"commemoration,memory",noun; suru verb,1223340
+N3,機能,きのう,kinou,"function,faculty",noun; suru verb,1221130
+N3,気の毒,きのどく,kinodoku,"pitiful,a pity",na-adjective; noun,1221770
+N3,寄付,きふ,kifu,"contribution,donation",noun; suru verb,1591400
+N3,希望,きぼう,kibou,"hope,wish,aspiration",noun; suru verb,1219910
+N3,基本,きほん,kihon,"foundation,basis,standard",noun; no-adjective,1219190
+N3,決まり,きまり,kimari,"settlement,conclusion,regulation,rule",noun; no-adjective,1609660
+N3,気味,きみ,kimi,"-like,-looking,-looked",noun,1222640
+N3,奇妙,きみょう,kimyou,"strange,queer,curious",na-adjective; noun,1219490
+N3,義務,ぎむ,gimu,"duty,obligation,responsibility",noun,1225900
+N3,疑問,ぎもん,gimon,"question,problem,doubt,guess",noun; na-adjective,1225630
+N3,逆,ぎゃく,gyaku,"reverse,opposite",no-adjective; na-adjective; noun,1226960
+N3,,キャプテン,kyaputen,captain,noun,1041850
+N3,,キャンプ,kyanpu,camp,noun; suru verb,1042200
+N3,旧,きゅう,kyuu,ex-,prefix,1230380
+N3,級,きゅう,kyuu,"class, grade, rank,school class, grade",noun; counter,1919590
+N3,球,きゅう,kyuu,"globe,sphere,ball",noun,1229880
+N3,休暇,きゅうか,kyuuka,"holiday,day off,furlough",noun,1227610
+N3,休憩,きゅうけい,kyuukei,"rest,break,recess,intermission",noun; suru verb,1227720
+N3,急激,きゅうげき,kyuugeki,"sudden,precipitous,radical",na-adjective,1228680
+N3,吸収,きゅうしゅう,kyuushuu,"absorption,suction,attraction",noun; suru verb,1228330
+N3,救助,きゅうじょ,kyuujo,"relief,aid,rescue",noun; suru verb,1229200
+N3,急速,きゅうそく,kyuusoku,rapid (e.g. progress),na-adjective; noun,1228890
+N3,急に,きゅうに,kyuuni,,adverb,2269050
+N3,給料,きゅうりょう,kyuuryou,"salary,wages",noun,1230360
+N3,器用,きよう,kiyou,"skillful,handy",na-adjective; noun,1218960
+N3,教科書,きょうかしょ,kyoukasho,text book,noun,1237020
+N3,競技,きょうぎ,kyougi,"game,match,contest",noun; suru verb,1234080
+N3,行儀,ぎょうぎ,gyougi,manners,noun,1281890
+N3,供給,きょうきゅう,kyoukyuu,"supply,provision",noun; suru verb,1233630
+N3,教師,きょうし,kyoushi,teacher (classroom),noun,1237130
+N3,教授,きょうじゅ,kyouju,"teaching,instruction,professor",noun,1237160
+N3,強調,きょうちょう,kyouchou,"emphasis,stress,stressed point",noun; suru verb,1236470
+N3,共通,きょうつう,kyoutsuu,"commonness,community",no-adjective; na-adjective; noun,1234700
+N3,共同,きょうどう,kyoudou,"cooperation,association,collaboration,joint",noun; prefix; suru verb; no-adjective,1591660
+N3,恐怖,きょうふ,kyoufu,"be afraid,dread,dismay,terror",noun; suru verb,1236750
+N3,協力,きょうりょく,kyouryoku,"cooperation,collaboration",noun; suru verb,1591720
+N3,強力,きょうりょく,kyouryoku,"herculean strength,mountain carrier-guide",na-adjective; noun,1236600
+N3,許可,きょか,kyoka,"permission,approval",noun; suru verb,1232880
+N3,局,きょく,kyoku,"court lady,lady in waiting",noun; suffix,1239560
+N3,巨大,きょだい,kyodai,"huge,gigantic,enormous",na-adjective; noun,1232180
+N3,嫌う,きらう,kirau,"to hate,to dislike,to loathe",godan verb,1257250
+N3,霧,きり,kiri,"fog,mist",noun,1531110
+N3,切れ,きれ,kire,"cloth,piece,cut,chop",noun,1384840
+N3,切れる,きれる,kireru,"(1) to cut well,to be sharp,(2) to break (off)",ichidan verb,1384860
+N3,記録,きろく,kiroku,"record,minutes,document",noun; suru verb,1223440
+N3,議論,ぎろん,giron,"argument,discussion,dispute",noun; suru verb,1226160
+N3,金,きん,kin,"(1) gold,(2) gold general (shogi) (abbr)",noun,1242600
+N3,銀,ぎん,gin,"(1) silver,silver coin,silver paint",noun,1595090
+N3,禁煙,きんえん,kin'en,No Smoking!,noun; suru verb,1241490
+N3,金額,きんがく,kingaku,amount of money,noun,1242700
+N3,金庫,きんこ,kinko,"safe,vault,treasury,provider of funds",noun,1242850
+N3,禁止,きんし,kinshi,"prohibition,ban",noun; suru verb,1241550
+N3,金銭,きんせん,kinsen,"money,cash",noun; no-adjective,1243020
+N3,金属,きんぞく,kinzoku,metal,noun,1243040
+N3,近代,きんだい,kindai,present day,noun,1242420
+N3,緊張,きんちょう,kinchou,"tension,mental strain,nervousness",noun; suru verb,1241880
+N3,筋肉,きんにく,kinniku,"muscle,sinew",noun,1241810
+N3,金融,きんゆう,kin'yuu,"monetary circulation,credit situation",noun,1243290
+N3,金曜,きんよう,kin'you,(abbr) Friday,noun,1243310
+N3,句,く,ku,sentence,noun; suffix,1243940
+N3,食う,くう,kuu,(male) (vulg) to eat,godan verb,1592100
+N3,偶然,ぐうぜん,guuzen,"(by) chance,unexpectedly,suddenly",noun; na-adjective; no-adjective,1246270
+N3,臭い,くさい,kusai,"odour,scent,smell,stench",i-adjective,1333150
+N3,鎖,くさり,kusari,chain,noun,1291730
+N3,腐る,くさる,kusaru,"to rot,to go bad",godan verb,1497800
+N3,癖,くせ,kuse,"a habit (often a bad habit),peculiarity",noun,1509350
+N3,管,くだ,kuda,"pipe,tube",noun,1577650
+N3,具体,ぐたい,gutai,"concrete,tangible,material",noun,1245020
+N3,下さる,くださる,kudasaru,"(hon) to give,to confer",godan verb,1184280
+N3,下り,くだり,kudari,down-train (going away from Tokyo),noun,1184370
+N3,苦痛,くつう,kutsuu,"pain,agony",noun,1244560
+N3,,ぐっすり,gussuri,"sound asleep,fast asleep",adverb,1004060
+N3,区別,くべつ,kubetsu,"distinction,differentiation,classification",noun; suru verb,1244250
+N3,組,くみ,kumi,"class,group,team,set",noun; suffix,1397450
+N3,組合,くみあい,kumiai,"association,union",noun,1397620
+N3,組む,くむ,kumu,to put together,godan verb,1397590
+N3,曇,くもり,kumori,"cloudiness,cloudy weather,shadow",noun,1592340
+N3,位,くらい,kurai,"grade,rank,about",noun,1155400
+N3,暮らし,くらし,kurashi,"living,livelihood,subsistence,circumstances",noun; suffix,1514930
+N3,,クラシック,kurashikku,classic(s),noun,1044020
+N3,暮らす,くらす,kurasu,"to live,to get along",godan verb,1514940
+N3,,グラス,gurasu,"(1) glass,(2) grass",noun,1046430
+N3,,グランド,gurando,"gland,grand,(electrical) ground",,1046840
+N3,,クリーム,kuriimu,cream,noun,1044480
+N3,繰り返す,くりかえす,kurikaesu,"to repeat,to do something over again",godan verb,1247030
+N3,,クリスマス,kurisumasu,Christmas,noun,1044830
+N3,狂う,くるう,kuruu,"to go mad,to get out of order",godan verb,1237510
+N3,,グループ,guruupu,group,noun,1047300
+N3,苦しい,くるしい,kurushii,"painful,difficult",i-adjective,1244320
+N3,苦しむ,くるしむ,kurushimu,"to suffer,to groan,to be worried",godan verb,1244350
+N3,暮れ,くれ,kure,"year end,sunset,nightfall,end",noun; adverb; no-adjective; suffix,1514950
+N3,苦労,くろう,kurou,"troubles,hardships",noun; suru verb,1244680
+N3,加える,くわえる,kuwaeru,"to append,to sum up,to add (up)",ichidan verb,1189960
+N3,詳しい,くわしい,kuwashii,"knowing very well,detailed,full,accurate",i-adjective,1351730
+N3,加わる,くわわる,kuwawaru,"to join in,to accede to,to increase,to gain in (influence)",godan verb,1189980
+N3,訓,くん,kun,native Japanese reading of a Chinese character,noun,1956150
+N3,軍,ぐん,gun,"army,force,troops",noun,1247660
+N3,軍隊,ぐんたい,guntai,"army,troops",noun,1248710
+N3,訓練,くんれん,kunren,"practice,training",noun; suru verb,1247470
+N3,下,げ,ge,"under,below,beneath",noun,2080200
+N3,計,けい,kei,plan,noun; suffix,1252050
+N3,敬意,けいい,keii,"respect,honour",noun,1250720
+N3,経営,けいえい,keiei,"management,administration",noun; suru verb,1251130
+N3,景気,けいき,keiki,"condition,state,business (condition)",noun,1250830
+N3,傾向,けいこう,keikou,"tendency,trend,inclination",noun,1249470
+N3,警告,けいこく,keikoku,"warning,advice",noun; suru verb,1252360
+N3,計算,けいさん,keisan,"calculation,reckoning",noun; suru verb,1252140
+N3,掲示,けいじ,keiji,"notice,bulletin",noun; suru verb,1250620
+N3,刑事,けいじ,keiji,"criminal case,(police) detective",noun,1249660
+N3,芸術,げいじゅつ,geijutsu,"(fine) art,the arts",noun,1253060
+N3,契約,けいやく,keiyaku,"contract,compact,agreement",noun; suru verb,1250190
+N3,経由,けいゆ,keiyu,"go by the way,via",noun; suru verb,1251670
+N3,,ケース,keesu,case,noun,1047880
+N3,,ゲーム,geemu,game,noun,1048400
+N3,劇,げき,geki,"drama,play",noun,1253310
+N3,劇場,げきじょう,gekijou,"theatre,playhouse",noun,1253410
+N3,化粧,けしょう,keshou,make-up (cosmetic),noun; suru verb,1577040
+N3,,けち,kechi,"stinginess,miser,miserliness",noun; na-adjective,2234080
+N3,結果,けっか,kekka,"result,consequence",noun; suru verb,1254690
+N3,欠陥,けっかん,kekkan,"defect,fault,deficiency",noun,1253950
+N3,結局,けっきょく,kekkyoku,"after all,eventually",adverb,1254730
+N3,決心,けっしん,kesshin,"determination,resolution",noun; suru verb,1254340
+N3,欠席,けっせき,kesseki,"absence,non-attendance",noun; suru verb,1254020
+N3,決定,けってい,kettei,"decision,determination",noun; suru verb,1254380
+N3,欠点,けってん,ketten,"faults,defect,weakness",noun,1254050
+N3,月曜,げつよう,getsuyou,Monday,noun,1255880
+N3,結論,けつろん,ketsuron,conclusion,noun; suru verb,1255020
+N3,煙,けむり,kemuri,"smoke,fumes",noun,1177180
+N3,券,けん,ken,"ticket,coupon,bond,certificate",noun; suffix,1256730
+N3,県,けん,ken,prefecture,noun; suffix,1258810
+N3,軒,けん,ken,eaves,suffix; counter,2078590
+N3,見解,けんかい,kenkai,"opinion,point of view",noun,1259390
+N3,限界,げんかい,genkai,"limit,bound",noun; no-adjective,1264650
+N3,現金,げんきん,genkin,"cash,ready money,mercenary,self-interested",noun,1263550
+N3,言語,げんご,gengo,language,noun,1264420
+N3,健康,けんこう,kenkou,"health,sound,wholesome",noun,1256170
+N3,検査,けんさ,kensa,"inspection (e.g. customs, factory),examination",noun; suru verb,1257890
+N3,現在,げんざい,genzai,"present,up to now,nowadays,modern times,current",noun; adverb; no-adjective,1263650
+N3,現実,げんじつ,genjitsu,reality,noun,1263710
+N3,現象,げんしょう,genshou,phenomenon,noun,1263750
+N3,現状,げんじょう,genjou,"present condition,existing state,status quo",noun; no-adjective,1263770
+N3,建設,けんせつ,kensetsu,"construction,establishment",noun; suru verb,1257420
+N3,現代,げんだい,gendai,"nowadays,modern times,present-day",noun; no-adjective,1263810
+N3,建築,けんちく,kenchiku,"construction,architecture",noun; suru verb,1257500
+N3,見当,けんとう,kentou,"be found,aim,estimate,guess,approx",noun,1259930
+N3,検討,けんとう,kentou,"consideration,examination,investigation,study,scrutiny",noun; suru verb,1258000
+N3,現場,げんば,genba,"actual spot,scene,scene of the crime",noun,1263760
+N3,憲法,けんぽう,kenpou,constitution,noun,1257590
+N3,権利,けんり,kenri,"right,privilege",noun,1258200
+N3,後,ご,go,"afterwards,since then,in the future",noun; suffix; adverb,2147630
+N3,語,ご,go,"language,word",noun; suffix; counter,1270910
+N3,恋,こい,koi,"love,tender passion",noun,1558670
+N3,濃い,こい,koi,"thick (as of color, liquid),dense,strong",i-adjective,1469890
+N3,恋人,こいびと,koibito,"lover,sweetheart",noun,1558920
+N3,幸運,こううん,kouun,"good luck,fortune",noun; na-adjective,1592930
+N3,講演,こうえん,kouen,"lecture,address",noun; suru verb,1282240
+N3,効果,こうか,kouka,"effect,effectiveness,efficacy,result",noun; no-adjective,1275130
+N3,硬貨,こうか,kouka,coin,noun,1280530
+N3,高価,こうか,kouka,high price,na-adjective; noun,1283300
+N3,豪華,ごうか,gouka,"wonderful,gorgeous,splendor,pomp,extravagance",na-adjective; noun,1285520
+N3,合格,ごうかく,goukaku,"success,passing (e.g. exam),eligibility",noun; suru verb,1284600
+N3,交換,こうかん,koukan,"exchange,interchange,reciprocity",noun; suru verb,1271750
+N3,航空,こうくう,koukuu,"aviation,flying",noun,1281270
+N3,光景,こうけい,koukei,"scene,spectacle",noun,1272950
+N3,合計,ごうけい,goukei,"sum total,total amount",noun; suru verb,1284740
+N3,攻撃,こうげき,kougeki,"attack,strike,offensive,criticism,censure",noun; suru verb,1279170
+N3,貢献,こうけん,kouken,"contribution,services",noun; suru verb,1282410
+N3,広告,こうこく,koukoku,advertisement,noun; suru verb,1278510
+N3,交際,こうさい,kousai,"company,friendship,association,society,acquaintance",noun; suru verb,1271990
+N3,後者,こうしゃ,kousha,the latter,noun,1269720
+N3,工場,こうば,kouba,"factory,plant,mill,workshop",noun,1578700
+N3,構成,こうせい,kousei,"organization,composition",noun; suru verb,1279730
+N3,高速,こうそく,kousoku,"high speed,high gear",na-adjective; no-adjective; noun,1283700
+N3,行動,こうどう,koudou,"action,conduct,behaviour,mobilization",noun; suru verb; no-adjective,1282100
+N3,強盗,ごうとう,goutou,"robbery,burglary",noun,1236500
+N3,幸福,こうふく,koufuku,"happiness,blessedness",noun; na-adjective,1278400
+N3,公平,こうへい,kouhei,"fairness,impartial,justice",na-adjective,1274640
+N3,候補,こうほ,kouho,candidacy,noun,1272730
+N3,考慮,こうりょ,kouryo,"consideration,taking into account",noun; suru verb,1281170
+N3,越える,こえる,koeru,"to exceed,to cross over,to cross",ichidan verb,1593070
+N3,,コーチ,koochi,coach,noun; suru verb,1048910
+N3,,コード,koodo,"code,cord,chord",noun,1049010
+N3,氷,こおり,koori,"ice,hail",noun,1488840
+N3,凍る,こおる,kooru,"to freeze,to be frozen over,to congeal",godan verb,1593100
+N3,,ゴール,gooru,goal,noun; suru verb,1054230
+N3,誤解,ごかい,gokai,misunderstanding,noun; suru verb,1271310
+N3,語学,ごがく,gogaku,language study,noun,1271010
+N3,呼吸,こきゅう,kokyuu,"breath,respiration",noun; suru verb,1266470
+N3,故郷,こきょう,kokyou,"home town,birthplace,old village,historic village",noun,2853884
+N3,極,ごく,goku,"quite,very",adverb,1240180
+N3,国語,こくご,kokugo,national language,noun,1286370
+N3,黒板,こくばん,kokuban,blackboard,noun,1288080
+N3,克服,こくふく,kokufuku,"subjugation,conquest",noun; suru verb,1285790
+N3,国民,こくみん,kokumin,"national,people,citizen",noun,1287070
+N3,穀物,こくもつ,kokumotsu,"grain,cereal,corn",noun; no-adjective,1287280
+N3,腰,こし,koshi,hip,noun,1288340
+N3,個人,こじん,kojin,"individual,private person,personal,private",noun,1264770
+N3,越す,こす,kosu,to go over (e.g. with audience),godan verb,1175300
+N3,国家,こっか,kokka,"state,country,nation",noun,1286170
+N3,国会,こっかい,kokkai,"National Diet,parliament,congress",noun,1286240
+N3,国境,こっきょう,kokkyou,national or state border,noun,1286320
+N3,骨折,こっせつ,kossetsu,bone fracture,noun; suru verb,1288640
+N3,小包,こづつみ,kozutsumi,"parcel,package",noun,1593290
+N3,事,こと,koto,"thing,matter,fact,circumstances",noun,1313580
+N3,異なる,ことなる,kotonaru,"to differ,to vary,to disagree",godan verb,1157510
+N3,諺,ことわざ,kotowaza,"proverb,maxim",noun,1264600
+N3,断る,ことわる,kotowaru,"to refuse,to decline,to dismiss",godan verb,1419570
+N3,粉,こな,kona,"flour,meal,powder",noun,1504770
+N3,好み,このみ,konomi,"liking,taste,choice",noun; no-adjective,1277500
+N3,好む,このむ,konomu,"to like,to prefer",godan verb,1277520
+N3,小麦,こむぎ,komugi,wheat,noun,1348630
+N3,,ごめんなさい,gomennasai,"I beg your pardon,excuse me",expression,1270680
+N3,小屋,こや,koya,"hut,cabin,shed,(animal) pen",noun,1347830
+N3,,これら,korera,these,pronoun,1004830
+N3,頃,ころ,koro,"time,about,toward,approximately (time)",noun; adverb; suffix,1579080
+N3,殺す,ころす,korosu,to kill,godan verb,1299030
+N3,転ぶ,ころぶ,korobu,"to fall down,to fall over",godan verb,1582130
+N3,今回,こんかい,konkai,"now,this time,lately",noun; adverb,1289070
+N3,今後,こんご,kongo,"from now on,hereafter",noun; adverb,1289140
+N3,混雑,こんざつ,konzatsu,"confusion,congestion",noun; suru verb,1290390
+N3,,こんなに,konnani,"so,like this,in this way",adverb,1004890
+N3,困難,こんなん,konnan,"difficulty,distress",noun; na-adjective,1289620
+N3,今日,こんにち,konnichi,"today,this day",noun; adverb,1579110
+N3,,こんにちは,konnichiha,"hello,good day (daytime greeting, id)",interjection,1289400
+N3,婚約,こんやく,kon'yaku,"engagement,betrothal",noun; suru verb; no-adjective,1289710
+N3,混乱,こんらん,konran,"disorder,chaos,confusion,mayhem",noun; suru verb,1290560
+N3,差,さ,sa,"difference,variation",noun; suffix,1291070
+N3,,サービス,saabisu,"(1) service,support system,(2) goods or services without charge",noun; suru verb,1055000
+N3,際,さい,sai,"on the occasion of,circumstances",noun,1296300
+N3,最高,さいこう,saikou,"highest,supreme,the most",no-adjective; na-adjective; noun,1293850
+N3,財産,ざいさん,zaisan,"property,fortune,assets",noun,1296820
+N3,最終,さいしゅう,saishuu,"last,final,closing",no-adjective; noun,1293940
+N3,最中,さいちゅう,saichuu,in the middle of,noun,1579210
+N3,最低,さいてい,saitei,"least,lowest,worst",no-adjective; na-adjective; noun,1294220
+N3,才能,さいのう,sainou,"talent,ability",noun,1294630
+N3,裁判,さいばん,saiban,"trial,judgement",noun; suru verb; no-adjective,1296120
+N3,材料,ざいりょう,zairyou,"ingredients,material",noun,1296670
+N3,幸い,さいわい,saiwai,"happiness,blessedness",noun; na-adjective,1278380
+N3,,サイン,sain,"(1) autograph,(2) sign,(3) sine",noun; suru verb,1056230
+N3,境,さかい,sakai,"border,boundary,mental state",noun,1235950
+N3,逆らう,さからう,sakarau,"to go against,to oppose,to disobey,to defy",godan verb,1226990
+N3,盛り,さかり,sakari,"helping,serving",noun; suffix,1379640
+N3,作業,さぎょう,sagyou,"work,operation,manufacturing,fatigue duty",noun; suru verb,1297540
+N3,昨,さく,saku,"last (year),yesterday",prefix,1298200
+N3,作品,さくひん,sakuhin,"work,opus,performance,production",noun,1297910
+N3,作物,さくもつ,sakumotsu,"produce (e.g. agricultural),crops",noun,1297950
+N3,桜,さくら,sakura,"cherry blossom,cherry tree",noun,1593710
+N3,酒,さけ,sake,"alcohol,sake",noun,1329010
+N3,叫ぶ,さけぶ,sakebu,"to shout,to cry",godan verb,1235910
+N3,避ける,さける,sakeru,"(1) to avoid (physical contact ),(2) to ward off,to avert",ichidan verb,1583260
+N3,支える,ささえる,sasaeru,"to be blocked,to choke,to be obstructed",ichidan verb,1310090
+N3,指す,さす,sasu,"to point,to put up umbrella,to play",godan verb,1309670
+N3,座席,ざせき,zaseki,seat,noun,1291880
+N3,誘う,さそう,sasou,"(1) to invite,to ask,(2) to tempt,to lure,to induce",godan verb,1541900
+N3,札,さつ,satsu,"(1) token,label,(2) ticket,(3) charm",noun; suffix,1298960
+N3,作家,さっか,sakka,"author,writer,novelist,artist",noun,1297510
+N3,作曲,さっきょく,sakkyoku,"composition,setting (of music)",noun; suru verb,1297650
+N3,,ざっと,zatto,"roughly,in round numbers",adverb,1005390
+N3,,さっぱり,sappari,"feeling refreshed,feeling relieved,neat,trimmed",adverb; suru verb,1005210
+N3,,さて,sate,"well,now,then",conjunction; interjection,1585460
+N3,砂漠,さばく,sabaku,desert,noun,1593800
+N3,差別,さべつ,sabetsu,"discrimination,distinction,differentiation",noun; suru verb,1291410
+N3,作法,さほう,sahou,"manners,etiquette,propriety",noun,1297980
+N3,様々,さまざま,samazama,"varied,various",na-adjective; noun,1593830
+N3,覚ます,さます,samasu,to awaken,godan verb,1206060
+N3,覚める,さめる,sameru,"to wake,to wake up",ichidan verb,1206070
+N3,左右,さゆう,sayuu,"(1) left and right,(2) influence,control,domination",noun,1290810
+N3,皿,さら,sara,"plate,dish",noun,1299680
+N3,更に,さらに,sarani,"furthermore,again,after all,more and more,moreover",adverb; conjunction,1279310
+N3,去る,さる,saru,"to leave,to go away",godan verb,1231650
+N3,猿,さる,saru,monkey,noun,1177390
+N3,騒ぎ,さわぎ,sawagi,"uproar,disturbance",noun; suffix,1403020
+N3,参加,さんか,sanka,participation,noun; suru verb,1302090
+N3,参考,さんこう,sankou,"reference,consultation",noun,1302280
+N3,賛成,さんせい,sansei,"approval,agreement,support,favour",noun; suru verb; no-adjective,1304200
+N3,酸素,さんそ,sanso,oxygen,noun,1304350
+N3,氏,し,shi,"family name,lineage,birth",suffix,2101130
+N3,詩,し,shi,"poem,verse of poetry",noun,1929950
+N3,幸せ,しあわせ,shiawase,"happiness,good fortune,luck,blessing",noun; na-adjective,1594060
+N3,,ジーンズ,jiinzu,jeans,noun,1064120
+N3,ジェット機,ジェットき,jettoki,jet aeroplane,noun,1064250
+N3,直に,じかに,jikani,"immediately,readily,directly",adverb,1430690
+N3,,しかも,shikamo,"moreover,furthermore,nevertheless,and yet",conjunction,1506050
+N3,叱る,しかる,shikaru,to scold,godan verb,1319580
+N3,式,しき,shiki,"equation,formula,ceremony",noun; suffix,1319060
+N3,直,じき,jiki,"earnestly,immediately,exactly",na-adjective; adverb; noun,1581790
+N3,時期,じき,jiki,"time,season,period",noun; adverb,1316040
+N3,支給,しきゅう,shikyuu,"payment,allowance",noun; suru verb,1310130
+N3,,しきりに,shikirini,"frequently,repeatedly,incessantly,eagerly",adverb,1005480
+N3,刺激,しげき,shigeki,"stimulus,impetus,incentive",noun; suru verb,1594190
+N3,資源,しげん,shigen,resources,noun,1312720
+N3,事件,じけん,jiken,"event,affair,incident",noun,1313830
+N3,時刻,じこく,jikoku,"instant,time,moment",noun,1316220
+N3,自殺,じさつ,jisatsu,suicide,noun; suru verb,1317770
+N3,事実,じじつ,jijitsu,"fact,truth,reality",noun,1313960
+N3,支出,ししゅつ,shishutsu,"expenditure,expenses",noun; suru verb,1310180
+N3,事情,じじょう,jijou,"circumstances,consideration,conditions,situation,reasons",noun,1314010
+N3,詩人,しじん,shijin,poet,noun,1312220
+N3,自身,じしん,jishin,"by oneself,personally",noun; suffix,1318000
+N3,沈む,しずむ,shizumu,"to sink,to feel depressed",godan verb,1431670
+N3,自然,しぜん,shizen,"nature,spontaneous",noun,1318090
+N3,思想,しそう,shisou,"thought,idea",noun,1309560
+N3,舌,した,shita,tongue,noun,1387010
+N3,次第,しだい,shidai,"(1) order,precedence,(2) circumstances,(3) immediate(ly)",suffix,1316680
+N3,事態,じたい,jitai,"situation,present state of affairs",noun,1595240
+N3,従う,したがう,shitagau,"to abide (by the rules),to obey,to follow,to accompany",godan verb,1335210
+N3,従って,したがって,shitagatte,"therefore,consequently,in accordance with",conjunction,1335230
+N3,親しい,したしい,shitashii,"intimate,close (e.g. friend)",i-adjective,1365050
+N3,質,しつ,shitsu,"quality,nature (of person)",noun; suffix,1320640
+N3,失業,しつぎょう,shitsugyou,unemployment,noun,1319860
+N3,実験,じっけん,jikken,experiment,noun; suru verb,1320970
+N3,実現,じつげん,jitsugen,"implementation,materialization,realization",noun; suru verb,1321020
+N3,実行,じっこう,jikkou,"practice,performance,execution (e.g. program),realization",noun; suru verb,1321040
+N3,実際,じっさい,jissai,"practical,actual condition,status quo",noun; no-adjective,1321110
+N3,実施,じっし,jisshi,"enforcement,enact,put into practice,carry out,operation",noun; suru verb,1321140
+N3,,じっと,jitto,"fixedly,firmly,patiently,quietly",adverb; suru verb,1005870
+N3,実に,じつに,jitsuni,"indeed,truly,surely",adverb,2820720
+N3,実は,じつは,jitsuha,"as a matter of fact,by the way",expression; adverb,1320830
+N3,失望,しつぼう,shitsubou,"disappointment,despair",noun; suru verb,1320170
+N3,支店,してん,shiten,branch store (office),noun,1310230
+N3,指導,しどう,shidou,"leadership,guidance,coaching",noun; suru verb,1309950
+N3,自動,じどう,jidou,"automatic,self-motion",no-adjective; noun,1318340
+N3,品,しな,shina,"thing,article,goods,dignity,article (goods),counter for meal courses",noun,1583470
+N3,支配,しはい,shihai,"rule,control,direction",noun; suru verb,1310270
+N3,芝居,しばい,shibai,"play,drama",noun,1321630
+N3,,しばしば,shibashiba,"often,again and again,frequently",suru verb; adverb,2179090
+N3,芝生,しばふ,shibafu,lawn,noun,1321650
+N3,支払,しはらい,shiharai,payment,noun,1594480
+N3,支払う,しはらう,shiharau,to pay,godan verb,1310300
+N3,死亡,しぼう,shibou,"death,mortality",noun; suru verb,1310950
+N3,資本,しほん,shihon,"funds,capital",noun,1312780
+N3,仕舞い,しまい,shimai,sisters,noun,1594530
+N3,姉妹,しまい,shimai,sisters,noun,1579490
+N3,仕舞う,しまう,shimau,"to finish,to close,to do something completely",godan verb,1305380
+N3,仕舞った,しまった,shimatta,Damn it!,interjection,1005600
+N3,自慢,じまん,jiman,"pride,boast",noun; suru verb; no-adjective,1318680
+N3,事務,じむ,jimu,"business,office work",noun,1314270
+N3,示す,しめす,shimesu,"to denote,to show,to point out,to indicate",godan verb,1317110
+N3,占める,しめる,shimeru,"(1) to comprise,to account for,to make up (of),(2) to hold,to occupy",ichidan verb,1389460
+N3,下,しも,shimo,"under,below,beneath",noun,2080210
+N3,霜,しも,shimo,frost,noun,1402930
+N3,借金,しゃっきん,shakkin,"debt,loan,liabilities",noun; suru verb,1323940
+N3,,しゃべる,shaberu,"to talk,to chat,to chatter",godan verb,1427510
+N3,邪魔,じゃま,jama,"hindrance,intrusion",noun; na-adjective; suru verb,1323500
+N3,週,しゅう,shuu,week,noun; suffix,1333450
+N3,州,しゅう,shuu,sandbank,noun; suffix,1331840
+N3,銃,じゅう,juu,gun,noun,1337000
+N3,周囲,しゅうい,shuui,"surroundings,circumference,environs",noun; no-adjective,1331030
+N3,収穫,しゅうかく,shuukaku,"harvest,crop,ingathering",noun; suru verb,1330510
+N3,週間,しゅうかん,shuukan,"week,weekly",noun,1333500
+N3,宗教,しゅうきょう,shuukyou,religion,noun,1331400
+N3,重視,じゅうし,juushi,"importance,stress,serious consideration",noun; suru verb,1336260
+N3,就職,しゅうしょく,shuushoku,"finding employment,inauguration",noun; suru verb,1331670
+N3,,ジュース,juusu,"juice,soft drink,deuce",noun,1065950
+N3,修正,しゅうせい,shuusei,"amendment,correction,revision,modification",noun; suru verb,1332130
+N3,渋滞,じゅうたい,juutai,"congestion (e.g. traffic),delay,stagnation",noun; suru verb,1335570
+N3,重大,じゅうだい,juudai,"serious,important,grave,weighty",na-adjective; noun,1336500
+N3,住宅,じゅうたく,juutaku,"resident,housing",noun,1334150
+N3,集団,しゅうだん,shuudan,"group,mass",noun,1333730
+N3,集中,しゅうちゅう,shuuchuu,"concentration,focusing the mind",noun; suru verb,1333750
+N3,収入,しゅうにゅう,shuunyuu,"income,receipts,revenue",noun,1330790
+N3,住民,じゅうみん,juumin,"citizens,inhabitants,residents,population",noun,1334210
+N3,重要,じゅうよう,juuyou,"important,momentous,essential,principal,major",na-adjective,1336820
+N3,修理,しゅうり,shuuri,"repairing,mending",noun; suru verb,1332400
+N3,主義,しゅぎ,shugi,"doctrine,rule,principle",noun,1325260
+N3,宿泊,しゅくはく,shukuhaku,lodging,noun; suru verb,1337300
+N3,手術,しゅじゅつ,shujutsu,surgical operation,noun; suru verb,1327790
+N3,首相,しゅしょう,shushou,Prime Minister,noun,1329300
+N3,手段,しゅだん,shudan,"means,way,measure",noun,1328110
+N3,主張,しゅちょう,shuchou,"claim,request,insistence,assertion",noun; suru verb,1325910
+N3,出身,しゅっしん,shusshin,"graduate from,come from",noun,1339260
+N3,出版,しゅっぱん,shuppan,publication,noun; suru verb,1340030
+N3,首都,しゅと,shuto,capital city,noun,1329340
+N3,主婦,しゅふ,shufu,"housewife,mistress",noun,1326160
+N3,主要,しゅよう,shuyou,"chief,main,principal,major",na-adjective; noun,1326320
+N3,需要,じゅよう,juyou,"demand,request",noun,1330450
+N3,種類,しゅるい,shurui,"variety,kind,type",noun,1328890
+N3,順,じゅん,jun,"order,turn",noun; suffix,1342220
+N3,瞬間,しゅんかん,shunkan,"moment,second,instant",noun,1341210
+N3,順調,じゅんちょう,junchou,"favourable,doing well,O.K.,all right",na-adjective; noun,1342380
+N3,順番,じゅんばん,junban,"turn (in line),order of things",noun,1342390
+N3,使用,しよう,shiyou,"use,application,employment,utilization",noun; suru verb,1306200
+N3,小,しょう,shou,,noun; prefix,2083540
+N3,章,しょう,shou,"(1) chapter,section,(2) medal",noun,1351270
+N3,賞,しょう,shou,"prize,award",noun; suffix,1351910
+N3,上,じょう,jou,"(1) first volume,(2) superior quality,(3) governmental",suffix,1352170
+N3,障害,しょうがい,shougai,"obstacle,impediment (fault),damage",noun; suru verb,1352060
+N3,奨学金,しょうがくきん,shougakukin,scholarship,noun,1347530
+N3,乗客,じょうきゃく,joukyaku,passenger,noun,1580490
+N3,上京,じょうきょう,joukyou,proceeding to the capital (Tokyo),noun; suru verb,1352980
+N3,状況,じょうきょう,joukyou,"state of affairs,situation,circumstances",noun,1356700
+N3,条件,じょうけん,jouken,"conditions,terms",noun,1356510
+N3,正午,しょうご,shougo,"noon,mid-day",noun; adverb,1377080
+N3,正直,しょうじき,shoujiki,"honesty,integrity,frankness",na-adjective; noun,1377590
+N3,常識,じょうしき,joushiki,common sense,noun,1356000
+N3,少女,しょうじょ,shoujo,"daughter,young lady,virgin,maiden,little girl",noun,1580290
+N3,少々,しょうしょう,shoushou,"just a minute,small quantity",adverb; noun,1594930
+N3,症状,しょうじょう,shoujou,"symptoms,condition",noun,1351030
+N3,生じる,しょうじる,shoujiru,"to produce,to yield,to result from,to arise,to be generated",ichidan verb,1378650
+N3,状態,じょうたい,joutai,"condition,situation,circumstances,state",noun,1356730
+N3,上達,じょうたつ,joutatsu,"improvement,advance,progress",noun; suru verb,1353850
+N3,冗談,じょうだん,joudan,"jest,joke",noun,1355540
+N3,上等,じょうとう,joutou,"superiority,first class,very good",no-adjective; na-adjective; noun,1354030
+N3,衝突,しょうとつ,shoutotsu,"collision,conflict",noun; suru verb,1351560
+N3,商人,しょうにん,shounin,"trader,shopkeeper,merchant",noun,1580270
+N3,承認,しょうにん,shounin,"recognition,acknowledgement,approval,consent,agreement",noun; suru verb,1349520
+N3,少年,しょうねん,shounen,"boys,juveniles",noun,1349170
+N3,商売,しょうばい,shoubai,"trade,business,commerce,transaction,occupation",noun; suru verb,1347200
+N3,消費,しょうひ,shouhi,"consumption,expenditure",noun; suru verb,1350290
+N3,商品,しょうひん,shouhin,"commodity,article of commerce,goods,stock,merchandise",noun,1347310
+N3,消防,しょうぼう,shoubou,"fire fighting,fire department",noun,1350340
+N3,情報,じょうほう,jouhou,"information,(military) intelligence",noun,1356370
+N3,証明,しょうめい,shoumei,"proof,verification",noun; suru verb,1351680
+N3,女王,じょおう,joou,queen,noun,1345020
+N3,職,しょく,shoku,employment,noun; suffix,1357480
+N3,職業,しょくぎょう,shokugyou,"occupation,business",noun,1357510
+N3,食卓,しょくたく,shokutaku,dining table,noun; no-adjective,1358530
+N3,食品,しょくひん,shokuhin,"commodity,foodstuff",noun,1358600
+N3,植物,しょくぶつ,shokubutsu,"plant,vegetation",noun,1357300
+N3,食物,しょくもつ,shokumotsu,"food,foodstuff",noun,1358620
+N3,食欲,しょくよく,shokuyoku,appetite (for food),noun,1358660
+N3,食料,しょくりょう,shokuryou,food,noun,1358670
+N3,食糧,しょくりょう,shokuryou,"provisions,rations",noun,1358690
+N3,書斎,しょさい,shosai,study,noun,1344030
+N3,女子,じょし,joshi,"woman,girl",noun,1345140
+N3,助手,じょしゅ,joshu,"helper,helpmeet,assistant,tutor",noun,1344650
+N3,徐々に,じょじょに,jojoni,"slowly,little by little,gradually,steadily,quietly",adverb,1595480
+N3,署名,しょめい,shomei,signature,noun; suru verb,1343640
+N3,書物,しょもつ,shomotsu,books,noun,1344150
+N3,女優,じょゆう,joyuu,actress,noun,1345430
+N3,処理,しょり,shori,"processing,dealing with,treatment,disposition,disposal",noun; suru verb,1342510
+N3,書類,しょるい,shorui,"documents,official papers",noun,1344200
+N3,知らせ,しらせ,shirase,notice,noun,1420400
+N3,尻,しり,shiri,"buttocks,bottom",noun,1358760
+N3,印,しるし,shirushi,"(1) mark,(2) symbol,(3) evidence",noun,1168060
+N3,城,しろ,shiro,castle,noun,1355710
+N3,進学,しんがく,shingaku,going on to university,noun; suru verb,1366010
+N3,神経,しんけい,shinkei,"nerve,sensitivity",noun,1364520
+N3,真剣,しんけん,shinken,"seriousness,earnestness",na-adjective,1363650
+N3,信仰,しんこう,shinkou,"(religious) faith,belief,creed",noun; suru verb,1359150
+N3,信号,しんごう,shingou,"traffic lights,signal,semaphore",noun; suru verb,1359240
+N3,人工,じんこう,jinkou,"artificial,manmade,human work,human skill,artificiality",noun; no-adjective,1367380
+N3,深刻,しんこく,shinkoku,serious,na-adjective; noun,1362730
+N3,診察,しんさつ,shinsatsu,medical examination,noun; suru verb,1365460
+N3,人種,じんしゅ,jinshu,race (of people),noun; no-adjective,1368020
+N3,信じる,しんじる,shinjiru,"to believe,to place trust in",ichidan verb,1359040
+N3,人生,じんせい,jinsei,(human) life (i.e. conception to death),noun,1368370
+N3,親戚,しんせき,shinseki,relative,noun,1365230
+N3,新鮮,しんせん,shinsen,fresh,na-adjective,1362100
+N3,心臓,しんぞう,shinzou,heart,noun,1360770
+N3,身体,しんたい,shintai,the body,noun,2830705
+N3,身長,しんちょう,shinchou,"height (of body),stature",noun,1365770
+N3,慎重,しんちょう,shinchou,"discretion,prudence",na-adjective; noun,1361110
+N3,審判,しんぱん,shinpan,"refereeing,trial,judgement,umpire,referee",noun; suru verb,1360410
+N3,人物,じんぶつ,jinbutsu,"character,personality,person,man,personage,talented man",noun,1369070
+N3,進歩,しんぽ,shinpo,"progress,development",noun; suru verb,1366190
+N3,親友,しんゆう,shin'yuu,"close friend,buddy",noun,1365410
+N3,信用,しんよう,shin'you,"confidence,dependence,credit,faith",noun; suru verb,1359620
+N3,信頼,しんらい,shinrai,"reliance,trust,confidence",noun; suru verb,1359730
+N3,心理,しんり,shinri,mentality,noun,1361000
+N3,人類,じんるい,jinrui,"mankind,humanity",noun,1369530
+N3,巣,す,su,"nest,rookery,breeding place,beehive,cobweb",noun,1400390
+N3,図,ず,zu,"figure (e.g. Fig 1),drawing,picture,illustration",noun; suffix,1370320
+N3,水準,すいじゅん,suijun,"(1) water level,(2) level,standard",noun,1371610
+N3,推薦,すいせん,suisen,recommendation,noun; suru verb; no-adjective,1371170
+N3,,スイッチ,suitchi,switch,noun,1067210
+N3,随分,ずいぶん,zuibun,extremely,adverb,1372800
+N3,睡眠,すいみん,suimin,sleep,noun; no-adjective,1372370
+N3,数,すう,suu,"number,figure",prefix,1580825
+N3,数字,すうじ,suuji,"numeral,figure",noun,1373060
+N3,,スープ,suupu,(Western) soup,noun,1067040
+N3,末,すえ,sue,"the end of,powder",noun,1525250
+N3,姿,すがた,sugata,"figure,shape,appearance",noun,1307710
+N3,,スキー,sukii,skiing,noun,1067770
+N3,救う,すくう,sukuu,"to rescue from,to help out of",godan verb,1229060
+N3,優れる,すぐれる,sugureru,"to surpass,to outstrip,to excel",ichidan verb,1539080
+N3,,スケート,sukeeto,"skate(s),skating",noun; suru verb,1068770
+N3,,すごい,sugoi,"terrible,dreadful,terrific,amazing,great",i-adjective,1374550
+N3,少しも,すこしも,sukoshimo,"anything of,not one bit",adverb,1348900
+N3,過ごす,すごす,sugosu,"to pass,to spend,to go through,to tide over",godan verb,1196000
+N3,筋,すじ,suji,"muscle,string,line",noun,1241750
+N3,進める,すすめる,susumeru,"to advance,to promote,to hasten",ichidan verb,1365990
+N3,勧める,すすめる,susumeru,"to recommend,to advise,to encourage,to offer (wine)",ichidan verb,1595680
+N3,,スター,sutaa,star,noun,1069210
+N3,,スタイル,sutairu,style,noun,1069520
+N3,,スタンド,sutando,stand,noun,1069930
+N3,頭痛,ずつう,zutsuu,headache,noun,1450890
+N3,,ずっと,zutto,"consecutively,throughout,a lot",adverb,1006380
+N3,,すてき,suteki,"lovely,dreamy,beautiful,great",na-adjective,1397350
+N3,既に,すでに,sudeni,"already,too late",adverb,1220310
+N3,,すなわち,sunawachi,"that is,namely,i.e.",conjunction,1404100
+N3,素晴らしい,すばらしい,subarashii,"wonderful,splendid,magnificent",i-adjective,1397300
+N3,,スピーチ,supiichi,speech,noun,1072260
+N3,全て,すべて,subete,"all,the whole,entirely,in general,wholly",noun; no-adjective,1595730
+N3,済ませる,すませる,sumaseru,to be finished,ichidan verb,1295040
+N3,角,すみ,sumi,horn,noun; suffix,1246440
+N3,,すみません,sumimasen,"sorry,excuse me",expression; interjection,1295060
+N3,鋭い,するどい,surudoi,"pointed,sharp",i-adjective,1174890
+N3,背,せい,sei,"height,stature",noun,1472650
+N3,正,せい,sei,"(logical) true,regular",noun; no-adjective,1376590
+N3,生,せい,sei,"(1) draft (beer),(2) raw,unprocessed",noun,2088240
+N3,性,せい,sei,"sex,gender",noun,1375260
+N3,所為,せい,sei,"cause,reason,fault",noun,1610040
+N3,税,ぜい,zei,,noun; suffix,2081570
+N3,性格,せいかく,seikaku,"character,personality",noun,1375290
+N3,正確,せいかく,seikaku,"accurate,punctuality,exactness,authenticity,veracity",na-adjective; noun,1376760
+N3,世紀,せいき,seiki,"century,era",noun,1373990
+N3,請求,せいきゅう,seikyuu,"claim,demand,application,request",noun; suru verb,1381320
+N3,税金,ぜいきん,zeikin,"tax,duty",noun,1382100
+N3,清潔,せいけつ,seiketsu,clean,na-adjective; noun,1378200
+N3,制限,せいげん,seigen,"restriction,restraint,limitation",noun; suru verb,1374700
+N3,成功,せいこう,seikou,"success,hit",noun; suru verb,1375690
+N3,正式,せいしき,seishiki,"due form,official,formality",na-adjective; no-adjective; noun,1377290
+N3,精神,せいしん,seishin,"mind,soul,heart,spirit,intention",noun,1379950
+N3,成人,せいじん,seijin,adult,noun,1375740
+N3,精々,せいぜい,seizei,"at the most,at best,to the utmost,as much (far) as possible",adverb,1596050
+N3,成績,せいせき,seiseki,"results,record",noun,1375760
+N3,製造,せいぞう,seizou,"manufacture,production",noun; suru verb,1380690
+N3,贅沢,ぜいたく,zeitaku,"luxury,extravagance",noun; na-adjective,1573150
+N3,成長,せいちょう,seichou,"growth,grow to adulthood",noun; suru verb,1375790
+N3,制度,せいど,seido,"system,institution,organization",noun,1374880
+N3,青年,せいねん,seinen,"youth,young man",noun,1381750
+N3,製品,せいひん,seihin,"manufactured goods,finished goods",noun,1380760
+N3,政府,せいふ,seifu,"government,administration",noun,1376070
+N3,生物,せいぶつ,seibutsu,raw food,noun,1379430
+N3,生命,せいめい,seimei,"life,existence",noun,1379530
+N3,整理,せいり,seiri,"sorting,arrangement,adjustment,regulation",noun; suru verb,1376250
+N3,咳,せき,seki,cough,noun,1204300
+N3,石炭,せきたん,sekitan,coal,noun,1382700
+N3,責任,せきにん,sekinin,"duty,responsibility",noun,1383180
+N3,石油,せきゆ,sekiyu,"oil,petroleum,kerosene",noun,1382830
+N3,世間,せけん,seken,"world,society",noun,1373970
+N3,説,せつ,setsu,theory,noun; suffix,1386370
+N3,積極的,せっきょくてき,sekkyokuteki,"positive,active,proactive",na-adjective,1383030
+N3,設計,せっけい,sekkei,"plan,design",noun; suru verb,1386020
+N3,絶対,ぜったい,zettai,"absolute,unconditional,absoluteness",adverb,1386840
+N3,,セット,setto,set,noun,1074600
+N3,設備,せつび,setsubi,"equipment,device,facilities,installation",noun; suru verb,1386070
+N3,絶滅,ぜつめつ,zetsumetsu,"destruction,extinction",noun; suru verb,1386990
+N3,節約,せつやく,setsuyaku,"economising,saving",noun; suru verb,1386350
+N3,是非,ぜひ,zehi,"certainly,without fail",adverb,1374530
+N3,責める,せめる,semeru,"to condemn,to blame,to criticize",ichidan verb,1383160
+N3,善,ぜん,zen,"good,goodness,right,virtue",noun,1394250
+N3,全,ぜん,zen,"all,whole,entire,complete,overall,pan",prefix,1394770
+N3,全員,ぜんいん,zen'in,"all members (unanimity),all hands,the whole crew",noun; adverb,1394840
+N3,専攻,せんこう,senkou,"major subject,special study",noun; suru verb; no-adjective,1389780
+N3,全国,ぜんこく,zenkoku,"country-wide,nation-wide,whole country,national",noun,1581180
+N3,先日,せんじつ,senjitsu,"the other day,a few days ago",noun; adverb,1388300
+N3,前者,ぜんしゃ,zensha,the former,noun,1393090
+N3,選手,せんしゅ,senshu,"(1) player (in game),(2) team",noun,1392250
+N3,前進,ぜんしん,zenshin,"advance,drive,progress",noun; suru verb,1393350
+N3,,センター,sentaa,a center,noun,1075040
+N3,全体,ぜんたい,zentai,"whole,entirety,whatever (is the matter)",noun; no-adjective; adverb,1395660
+N3,選択,せんたく,sentaku,"selection,choice",noun; suru verb,1392290
+N3,然う,そう,sou,so,adverb,2137720
+N3,象,ぞう,zou,elephant,noun,1351830
+N3,騒音,そうおん,souon,noise,noun,1403060
+N3,増加,ぞうか,zouka,"increase,addition",noun; suru verb,1403160
+N3,操作,そうさ,sousa,"operation,management,processing",noun; suru verb,1400050
+N3,想像,そうぞう,souzou,"imagination,guess",noun; suru verb,1399610
+N3,相続,そうぞく,souzoku,"succession,inheritance",noun; suru verb,1401090
+N3,装置,そうち,souchi,"equipment,installation,apparatus",noun; suru verb,1402360
+N3,相当,そうとう,soutou,"suitable,fair,tolerable,proper",noun; suru verb; no-adjective,1401240
+N3,速度,そくど,sokudo,"speed,velocity,rate",noun,1405050
+N3,底,そこ,soko,"bottom,sole",noun,1436050
+N3,,そこで,sokode,"so (conj),accordingly,now,then,thereupon",conjunction,1406090
+N3,組織,そしき,soshiki,"(1) organization,(2) structure,construction,(3) tissue,(4) system",noun; suru verb,1397630
+N3,注ぐ,そそぐ,sosogu,"to pour (into),to irrigate,to pay,to fill,to feed (e.g. a fire)",godan verb,1581730
+N3,育つ,そだつ,sodatsu,"to raise (child),to be brought up,to grow (up)",godan verb,1160540
+N3,,そっくり,sokkuri,"all,altogether,entirely,be just like,the splitting image of",adverb,1006790
+N3,,そっと,sotto,face of the earth,adverb,1006810
+N3,袖,そで,sode,sleeve,noun,1406000
+N3,備える,そなえる,sonaeru,"to furnish,to provide for,to equip,to install",ichidan verb,1244960
+N3,,そのうち,sonouchi,"eventually,sooner or later,of the previously mentioned",expression; adverb,1006930
+N3,,そのまま,sonomama,"without change,as it is (i.e. now)",adverb; no-adjective; noun,1406030
+N3,,ソファー,sofuaa,"sofa,couch",noun,1075480
+N3,粗末,そまつ,somatsu,"crude,rough,plain,humble",na-adjective; noun,1397100
+N3,,それぞれ,sorezore,"each,every,either,respectively,severally",adverb; noun; no-adjective,1596690
+N3,,それでも,soredemo,"but (still),and yet,nevertheless,even so,notwithstanding",conjunction,1406060
+N3,,それと,soreto,,conjunction,2396190
+N3,,それとも,soretomo,"or,or else",conjunction,1007010
+N3,損,そん,son,"loss,disadvantage",noun; na-adjective; suru verb,1406660
+N3,損害,そんがい,songai,"damage,injury,loss",noun; suru verb,1406710
+N3,尊敬,そんけい,sonkei,"respect,esteem,reverence,honour",noun; suru verb,1406400
+N3,存在,そんざい,sonzai,"existence,being",noun; suru verb,1406150
+N3,尊重,そんちょう,sonchou,"respect,esteem,regard",noun; suru verb,1406460
+N3,田,た,ta,rice field,noun,1442730
+N3,他,た,ta,other (esp. places and things),adverb; noun; no-adjective,1949190
+N3,対,たい,tai,"pair,couple,set",noun,1409800
+N3,大,だい,dai,,prefix; na-adjective; noun,2082450
+N3,台,だい,dai,"stand,rack,table,support",noun; suffix,1412560
+N3,題,だい,dai,"title,subject,theme,topic",noun,1415470
+N3,体育,たいいく,taiiku,"physical education,gymnastics,athletics",noun,1409200
+N3,体温,たいおん,taion,temperature (body),noun,1409250
+N3,大会,たいかい,taikai,"convention,tournament,mass meeting,rally",noun,1413180
+N3,大気,たいき,taiki,atmosphere,noun,1413330
+N3,代金,だいきん,daikin,"price,payment,cost,charge",noun,1411790
+N3,退屈,たいくつ,taikutsu,"tedium,boredom",na-adjective; noun,1596750
+N3,滞在,たいざい,taizai,"stay,sojourn",noun; suru verb,1410930
+N3,大使,たいし,taishi,ambassador,noun; no-adjective,1413880
+N3,大した,たいした,taishita,"considerable,great,important,significant,a big deal",pre-noun adjective,1412960
+N3,対象,たいしょう,taishou,"target,object (of worship, study, etc),subject (of taxation, etc)",noun; no-adjective,1410120
+N3,大臣,だいじん,daijin,cabinet minister,noun,1414160
+N3,対する,たいする,taisuru,"to face,to confront,to oppose",suru verb,1610160
+N3,大戦,たいせん,taisen,"great war,great battle",noun,1414360
+N3,態度,たいど,taido,"attitude,manner",noun,1410780
+N3,大統領,だいとうりょう,daitouryou,"president,chief executive",noun,1414650
+N3,大半,たいはん,taihan,"majority,mostly,generally",noun; no-adjective,1414790
+N3,代表,だいひょう,daihyou,"representative,representation,delegation,type,example,model",noun; suru verb,1412170
+N3,大部分,だいぶぶん,daibubun,"most part,greater part,majority",noun,1414850
+N3,,タイプライター,taipuraitaa,typewriter,noun,1075960
+N3,逮捕,たいほ,taiho,"arrest,apprehension,capture",noun; suru verb,1411470
+N3,,ダイヤ,daiya,"(1) dyer,(2) diagram,(3) (railway) schedule,(4) diamond",noun,1076860
+N3,太陽,たいよう,taiyou,"sun,solar",noun,1408370
+N3,平ら,たいら,taira,"flatness,level,smooth,calm,plain",na-adjective,1506930
+N3,代理,だいり,dairi,"representation,agency,proxy,deputy,agent",noun; suru verb; no-adjective,1412400
+N3,大陸,たいりく,tairiku,continent,noun; no-adjective,1415150
+N3,倒す,たおす,taosu,"to throw down,to beat,to bring down,to blow down",godan verb,1445770
+N3,,タオル,taoru,(hand) towel,noun,1076170
+N3,,だが,daga,,conjunction,2055530
+N3,互い,たがい,tagai,"mutual,reciprocal",noun; no-adjective,1268770
+N3,宝,たから,takara,treasure,noun,1516160
+N3,宅,たく,taku,"house,home,husband",noun; suffix,1415750
+N3,,だけど,dakedo,however,conjunction,1007370
+N3,確かめる,たしかめる,tashikameru,to ascertain,ichidan verb,1205780
+N3,多少,たしょう,tashou,"more or less,somewhat,a little,some",adverb; no-adjective,1407810
+N3,助ける,たすける,tasukeru,"to help,to save,to rescue",ichidan verb,1344410
+N3,只,ただ,tada,"free of charge,mere,only",no-adjective; noun,1538900
+N3,唯,ただ,tada,"free of charge,mere,sole,only,usual,common",no-adjective; noun,1538900
+N3,戦い,たたかい,tatakai,"battle,fight,struggle,conflict",noun,1596950
+N3,戦う,たたかう,tatakau,"to fight,to battle,to combat",godan verb,1596960
+N3,叩く,たたく,tataku,"to strike,to clap,to dust,to beat",godan verb,1416170
+N3,直ちに,ただちに,tadachini,"at once,immediately,directly,in person",adverb,1430670
+N3,立ち上がる,たちあがる,tachiagaru,to stand up,godan verb,1551370
+N3,立場,たちば,tachiba,"standpoint,position,situation",noun,1551710
+N3,経つ,たつ,tatsu,"to pass,to lapse",godan verb,1251100
+N3,達する,たっする,tassuru,"to reach,to get to",suru verb,1416230
+N3,,たった,tatta,"free of charge,mere,sole,only,usual,common",adverb,1007230
+N3,,だって,datte,"but,because,even,also,too",conjunction,2643970
+N3,,たっぷり,tappuri,"full,in plenty,ample",adverb; na-adjective; suffix,1007240
+N3,例え,たとえ,tatoe,"simile,metaphor,allegory",noun,1597120
+N3,谷,たに,tani,valley,noun,1581590
+N3,他人,たにん,tanin,"another person,unrelated person,outsider,stranger",noun,1581400
+N3,種,たね,tane,"(1) seed,(2) material,(3) cause,source",noun,1328820
+N3,束,たば,taba,"handbreadth,bundle",noun; suffix; counter,1404450
+N3,度,たび,tabi,counter for occurrences,noun; suffix; counter,1445150
+N3,旅,たび,tabi,"travel,trip,journey",noun,1553120
+N3,,たびたび,tabitabi,"often,repeatedly,frequently",adverb,1597160
+N3,玉,たま,tama,"ball,sphere,coin",noun,1240530
+N3,球,たま,tama,"globe,sphere,ball",noun,1240530
+N3,弾,たま,tama,"bullet,shot,shell",noun,1240530
+N3,偶,たま,tama,"even number,couple,man and wife,friend",no-adjective; na-adjective; noun,2068840
+N3,偶々,たまたま,tamatama,"casually,unexpectedly,accidentally,by chance",adverb,1597180
+N3,,たまらない,tamaranai,"intolerable,unbearable,unendurable",expression; i-adjective,1211340
+N3,黙る,だまる,damaru,to be silent,godan verb,1534930
+N3,駄目,だめ,dame,"useless,no good,hopeless",na-adjective; noun,1409110
+N3,試し,ためし,tameshi,"trial,test",noun,1312250
+N3,試す,ためす,tamesu,"to attempt,to test",godan verb,1312260
+N3,便り,たより,tayori,"news,tidings,information,correspondence,letter",noun; suffix; suru verb,1512410
+N3,頼る,たよる,tayoru,"to rely on,to have recourse to,to depend on",godan verb,1597200
+N3,段,だん,dan,"step,stair,flight of steps,grade,rank,level",noun; counter,1633690
+N3,単位,たんい,tan'i,"unit,denomination,credit (in school)",noun,1417040
+N3,単語,たんご,tango,"word,vocabulary,(usually) single-character word",noun,1417330
+N3,男子,だんし,danshi,"youth,young man",noun,1420070
+N3,単純,たんじゅん,tanjun,simplicity,na-adjective; noun,1417550
+N3,誕生,たんじょう,tanjou,birth,noun; suru verb,1419080
+N3,,ダンス,dansu,dance,noun; suru verb,1077250
+N3,団体,だんたい,dantai,"organization,association",noun,1419270
+N3,担当,たんとう,tantou,(in) charge,noun; suru verb,1418160
+N3,単なる,たんなる,tannaru,"mere,simple,sheer",pre-noun adjective,1417020
+N3,単に,たんに,tanni,"simply,merely,only,solely",adverb,1417030
+N3,地,ち,chi,earth,noun; suffix,1420730
+N3,地位,ちい,chii,"(social) position,status",noun,1420780
+N3,地域,ちいき,chiiki,"area,region",noun,1420800
+N3,,チーズ,chiizu,cheese,noun,1077330
+N3,,チーム,chiimu,team,noun,1077360
+N3,知恵,ちえ,chie,"wisdom,wit,sagacity,sense,intelligence,advice",noun,1420530
+N3,地下,ちか,chika,"basement,underground",noun; no-adjective,1420840
+N3,違い,ちがい,chigai,"difference,discrepancy",noun,1158870
+N3,違いない,ちがいない,chigainai,"(phrase) sure,no mistaking it,for certain",expression; i-adjective,1610740
+N3,近頃,ちかごろ,chikagoro,"lately,recently,nowadays",adverb; noun; no-adjective,1242300
+N3,地球,ちきゅう,chikyuu,the earth,noun,1420970
+N3,地区,ちく,chiku,"district,section,sector",noun,1421020
+N3,遅刻,ちこく,chikoku,"lateness,late coming",noun; suru verb,1422050
+N3,知事,ちじ,chiji,prefectural governor,noun,1420580
+N3,知識,ちしき,chishiki,"knowledge,information",noun,1420590
+N3,父親,ちちおや,chichioya,father,noun,1497680
+N3,知能,ちのう,chinou,"intelligence,brains",noun,1420680
+N3,地平線,ちへいせん,chiheisen,horizon,noun,1421440
+N3,地方,ちほう,chihou,"area,locality,district,region,the coast",noun,1421450
+N3,茶,ちゃ,cha,tea,noun,1422570
+N3,,チャンス,chansu,"chance,opportunity",noun,1078040
+N3,,ちゃんと,chanto,"perfectly,properly,exactly",adverb; suru verb,1007720
+N3,中,ちゅう,chuu,"inside,middle,among",noun,1620400
+N3,注,ちゅう,chuu,"annotation,explanatory note",noun; suru verb,1426520
+N3,中央,ちゅうおう,chuuou,"centre,central,center,middle",noun; no-adjective,1423430
+N3,中学,ちゅうがく,chuugaku,"middle school,junior high school",noun,1423640
+N3,中古,ちゅうこ,chuuko,"(1) used,second-hand,old",no-adjective,1424150
+N3,中止,ちゅうし,chuushi,"suspension,stoppage,discontinuance,interruption",noun; suru verb,1424410
+N3,駐車,ちゅうしゃ,chuusha,parking (e.g. car),noun; suru verb,1426910
+N3,昼食,ちゅうしょく,chuushoku,"lunch,midday meal",noun,1602330
+N3,中心,ちゅうしん,chuushin,"center,core,heart,pivot,emphasis,balance",noun; no-adjective,1424550
+N3,注目,ちゅうもく,chuumoku,"notice,attention,observation",noun; suru verb,1426670
+N3,注文,ちゅうもん,chuumon,"order,request",noun; suru verb,1426650
+N3,長期,ちょうき,chouki,long time period,no-adjective; noun,1429850
+N3,調査,ちょうさ,chousa,"investigation,examination,inquiry,survey",noun; suru verb,1429120
+N3,調子,ちょうし,choushi,"tune,tone,key",noun,1429170
+N3,頂上,ちょうじょう,choujou,"top,summit,peak",noun; no-adjective,1430220
+N3,頂戴,ちょうだい,choudai,"(1) please do for me (preceded by -te),(2) reception,being given,get",noun; suru verb,1430230
+N3,貯金,ちょきん,chokin,(bank) savings,noun; suru verb,1427170
+N3,直接,ちょくせつ,chokusetsu,"direct,immediate,personal,firsthand",na-adjective; noun; no-adjective; adverb,1431110
+N3,著者,ちょしゃ,chosha,"author,writer",noun,1427110
+N3,遂に,ついに,tsuini,"finally,at last",adverb,1372630
+N3,通過,つうか,tsuuka,"passage through,passing",noun; suru verb,1433070
+N3,通学,つうがく,tsuugaku,commuting to school,noun; suru verb,1433090
+N3,通行,つうこう,tsuukou,"passage,passing",noun; suru verb,1433180
+N3,通じる,つうじる,tsuujiru,"to run to,to lead to,to communicate,to understand",ichidan verb,1432880
+N3,通信,つうしん,tsuushin,"correspondence,communication,news,signal",noun; suru verb,1433330
+N3,捕まる,つかまる,tsukamaru,"to be caught,to be arrested",godan verb,1514110
+N3,掴む,つかむ,tsukamu,"to seize,to catch,to grasp",godan verb,1433650
+N3,疲れ,つかれ,tsukare,"tiredness,fatigue",noun,1483730
+N3,付き合い,つきあい,tsukiai,"association,socializing,fellowship",noun,1495640
+N3,次々,つぎつぎ,tsugitsugi,"in succession,one by one",adverb; noun,1597850
+N3,就く,つく,tsuku,"to settle in (place),to take (seat, position),to study (under teacher)",godan verb,1331530
+N3,注ぐ,つぐ,tsugu,"to pour (into),to irrigate,to pay",godan verb,2145240
+N3,土,つち,tsuchi,"earth,soil",noun,1445270
+N3,続き,つづき,tsuzuki,"sequel,continuation",noun,1894690
+N3,包み,つつみ,tsutsumi,"bundle,package,parcel,bale",noun,1515340
+N3,勤め,つとめ,tsutome,"(1) service,duty,business,responsibility,task,(2) Buddhist religious services",noun,1240810
+N3,務め,つとめ,tsutome,"(1) service,duty,(2) Buddhist religious services",noun,1240810
+N3,繋ぐ,つなぐ,tsunagu,"to tie,to fasten,to connect,to transfer (phone call)",godan verb,1251900
+N3,常に,つねに,tsuneni,"always,constantly",adverb,1355970
+N3,翼,つばさ,tsubasa,wings,noun,1547530
+N3,,つまり,tsumari,"in short,in brief,in other words",adverb,1610430
+N3,罪,つみ,tsumi,"crime,fault,indiscretion",noun; na-adjective; no-adjective,1296680
+N3,詰める,つめる,tsumeru,"to pack,to shorten,to work out (details)",ichidan verb,1226510
+N3,積もる,つもる,tsumoru,to pile up,godan verb,1382990
+N3,梅雨,つゆ,tsuyu,"rainy season,rain during the rainy season",noun,1582960
+N3,辛い,つらい,tsurai,"painful,heart-breaking",i-adjective,1365860
+N3,釣,つり,tsuri,,noun,1434040
+N3,連れ,つれ,tsure,"companion,company",noun,1559260
+N3,出,で,de,"outflow,coming (going) out,graduate (of)",noun; suffix,1896380
+N3,出会い,であい,deai,"meeting,rendezvous,encounter",noun,1338400
+N3,出会う,であう,deau,"to meet by chance,to come across,to happen to encounter",godan verb,1598530
+N3,提案,ていあん,teian,"proposal,proposition,suggestion",noun; suru verb,1436320
+N3,定期,ていき,teiki,fixed term,noun,1435490
+N3,抵抗,ていこう,teikou,"electrical resistance,resistance,opposition",noun; suru verb,1436260
+N3,提出,ていしゅつ,teishutsu,"presentation,submission,filing",noun; suru verb,1436410
+N3,程度,ていど,teido,"degree,amount,grade,standard,of the order of (following a number)",noun; adverb; suffix,1436540
+N3,停留所,ていりゅうじょ,teiryuujo,bus or tram stop,noun,1435080
+N3,,デート,deeto,"date,go on a date",noun; suru verb,1081430
+N3,敵,てき,teki,"enemy,rival",noun,1582000
+N3,出来事,できごと,dekigoto,"incident,affair,happening,event",noun,1340570
+N3,適する,てきする,tekisuru,"to fit,to suit",suru verb,1437340
+N3,適切,てきせつ,tekisetsu,"pertinent,appropriate,adequate,relevance",na-adjective; noun,1437430
+N3,適度,てきど,tekido,moderate,na-adjective; no-adjective; noun,1437440
+N3,適用,てきよう,tekiyou,applying,noun; suru verb,1437500
+N3,出来るだけ,できるだけ,dekirudake,if at all possible,expression; adverb; no-adjective,1340460
+N3,,できれば,dekireba,,expression,2825960
+N3,手品,てじな,tejina,"sleight of hand,conjuring trick,magic,juggling",noun,1328310
+N3,,ですから,desukara,therefore,conjunction,1008430
+N3,鉄,てつ,tetsu,iron,noun,1437780
+N3,哲学,てつがく,tetsugaku,philosophy,noun,1437610
+N3,手伝い,てつだい,tetsudai,"help,helper,assistant",noun,1328170
+N3,徹底,てってい,tettei,"thoroughness,completeness",noun; suru verb,1437670
+N3,鉄道,てつどう,tetsudou,railroad,noun,1437960
+N3,徹夜,てつや,tetsuya,"all night,all night vigil,sleepless night",noun; suru verb; no-adjective,1437700
+N3,手間,てま,tema,"time,labour",noun,1327410
+N3,,デモ,demo,"(abbr) demo,demonstration",noun,1084000
+N3,典型,てんけい,tenkei,"type,pattern,archetypal",noun,1438080
+N3,天候,てんこう,tenkou,weather,noun,1438970
+N3,電子,でんし,denshi,electron,noun,1443320
+N3,,テント,tento,tent,noun,1081040
+N3,伝統,でんとう,dentou,"tradition,convention",noun,1442260
+N3,天然,てんねん,tennen,"nature,spontaneity",noun; no-adjective,1439580
+N3,度,ど,do,counter for occurrences,noun; suffix,1445160
+N3,問い,とい,toi,"question,query",noun,1535930
+N3,党,とう,tou,party (political),noun; suffix,1445980
+N3,塔,とう,tou,"tower,pagoda",noun; suffix,1446740
+N3,,ド,do,"child,servant,foolishness",prefix,2252690
+N3,答案,とうあん,touan,"examination paper,examination script",noun,1449550
+N3,同一,どういつ,douitsu,"identity,sameness,similarity",no-adjective; na-adjective,1451900
+N3,,どうか,douka,copper coin,adverb,1632200
+N3,当時,とうじ,touji,"at that time,in those days",noun; adverb,1449090
+N3,動詞,どうし,doushi,verb,noun,1451380
+N3,同時,どうじ,douji,"simultaneous(ly),concurrent,same time,synchronous",noun,1452500
+N3,,どうしても,doushitemo,"by all means,at any cost,no matter what",expression; adverb,1466950
+N3,到着,とうちゃく,touchaku,arrival,noun; suru verb,1449870
+N3,道徳,どうとく,doutoku,morals,noun,1454240
+N3,投票,とうひょう,touhyou,"voting,poll",noun; suru verb,1447320
+N3,同様,どうよう,douyou,"identical,equal to,same (kind),like",no-adjective; na-adjective; noun; suffix,1453550
+N3,同僚,どうりょう,douryou,"coworker,colleague,associate",noun,1453580
+N3,道路,どうろ,douro,"road,highway",noun,1454290
+N3,通す,とおす,toosu,"to let pass,to overlook,to continue",godan verb,1432900
+N3,通り,とおり,toori,"in accordance with ~,following ~,~ Street,~ Avenue",noun,1432920
+N3,通り過ぎる,とおりすぎる,toorisugiru,"to pass,to pass through",ichidan verb,1432980
+N3,都会,とかい,tokai,city,noun; no-adjective,1444970
+N3,時,とき,toki,"(1) time,hour,(2) occasion,moment",noun,1315840
+N3,解く,とく,toku,to unfasten,godan verb,1198890
+N3,毒,どく,doku,"poison,toxicant",noun,1455500
+N3,得意,とくい,tokui,"pride,triumph,prosperity",noun; na-adjective; no-adjective,1454510
+N3,読書,どくしょ,dokusho,reading,noun; suru verb,1456420
+N3,独身,どくしん,dokushin,"bachelorhood,single,unmarried,celibate",no-adjective; noun,1455850
+N3,特徴,とくちょう,tokuchou,"feature,characteristic",noun,1455170
+N3,独特,どくとく,dokutoku,"peculiarity,uniqueness,characteristic",noun; no-adjective; na-adjective,1456010
+N3,独立,どくりつ,dokuritsu,"independence (e.g. Ind. Day),self-support",noun; suru verb,1456040
+N3,解ける,とける,tokeru,"to come untied,to come apart",ichidan verb,1198910
+N3,,どこか,dokoka,"somewhere,anywhere",noun; adverb,1189000
+N3,,ところが,tokoroga,"however,while,even if",conjunction,1008570
+N3,,ところで,tokorode,"by the way,even if,no matter what",conjunction,1343110
+N3,登山,とざん,tozan,mountain-climbing,noun; suru verb,1444780
+N3,都市,とし,toshi,"town,city,municipal,urban",noun; no-adjective,1444990
+N3,年月,としつき,toshitsuki,months and years,noun,1582870
+N3,図書,としょ,tosho,books,noun,1370410
+N3,年寄,としより,toshiyori,"old people,the aged",noun; no-adjective,1598750
+N3,閉じる,とじる,tojiru,"to close (e.g. book, eyes),to shut",ichidan verb,1508550
+N3,途端,とたん,totan,"just (now, at the moment, etc.)",noun; adverb,1610870
+N3,土地,とち,tochi,"plot of land,lot,soil",noun,1445470
+N3,突然,とつぜん,totsuzen,"abruptly,suddenly,unexpectedly,all at once",no-adjective; na-adjective; adverb,1457040
+N3,,トップ,toppu,top,noun,1085030
+N3,届く,とどく,todoku,to reach,godan verb,1457200
+N3,,とにかく,tonikaku,"anyhow,at any rate,anyway,somehow or other,generally speaking,in any case",adverb,1443990
+N3,飛ばす,とばす,tobasu,"to skip over,to omit",godan verb,1485230
+N3,飛び出す,とびだす,tobidasu,"to jump out,to rush out,to fly out",godan verb,1485350
+N3,留める,とめる,tomeru,"to fasten,to turn off,to detain",ichidan verb,1310670
+N3,友,とも,tomo,"friend,companion,pal",noun,1539980
+N3,共に,ともに,tomoni,"sharing with,participate in",adverb,1234260
+N3,土曜,どよう,doyou,Saturday,noun,1445580
+N3,虎,とら,tora,tiger,noun,1267610
+N3,,ドライブ,doraibu,"drive,trip by car,driving",noun,1088580
+N3,,トラック,torakku,"(1) truck,(2) (running) track",noun,1085760
+N3,,ドラマ,dorama,drama,noun,1088830
+N3,,トランプ,toranpu,playing cards (lit: trump),noun,1086410
+N3,取り上げる,とりあげる,toriageru,"to take up,to pick up,to disqualify,to confiscate,to deprive",ichidan verb,1326800
+N3,努力,どりょく,doryoku,"great effort,exertion,endeavour,effort",noun; suru verb,1445130
+N3,,ドレス,doresu,dress,noun,1089280
+N3,取れる,とれる,toreru,"to come off,to be taken off,to be removed",ichidan verb,1326990
+N3,泥,どろ,doro,mud,noun,1436900
+N3,屯,トン,ton,1000 ton,noun,1457320
+N3,,とんでもない,tondemonai,"unexpected,offensive,What a thing to say!,No way!",i-adjective,1008790
+N3,,どんな,donna,"what,what kind of",pre-noun adjective,1009330
+N3,,どんなに,donnani,"how,how much",adverb,1009340
+N3,,トンネル,tonneru,tunnel,noun,1087630
+N3,名,な,na,"name,reputation",noun,1531330
+N3,内容,ないよう,naiyou,"subject,contents,matter,substance,detail,import",noun,1459400
+N3,直,なお,nao,"straight,mischief,ordinary,common",na-adjective,1430580
+N3,仲,なか,naka,"relation,relationship",noun,1425710
+N3,流す,ながす,nagasu,"to drain,to float,to shed (blood, tears),to cruise (e.g. taxi)",godan verb,1552120
+N3,,なかなか,nakanaka,"very,considerably,easily",adverb; na-adjective,1599420
+N3,半ば,なかば,nakaba,"middle,half,semi,halfway,partly",noun; suffix,1478780
+N3,仲間,なかま,nakama,"company,fellow,colleague,associate",noun,1425790
+N3,眺め,ながめ,nagame,"scene,view,prospect,outlook",noun,1610960
+N3,眺める,ながめる,nagameru,"to view,to gaze at",ichidan verb,1428830
+N3,流れ,ながれ,nagare,"stream,current",noun,1552130
+N3,流れる,ながれる,nagareru,"to stream,to flow,to run (ink),to be washed away",ichidan verb,1552140
+N3,無し,なし,nashi,without,noun; suffix,1529560
+N3,,なぜなら,nazenara,because,conjunction,1009410
+N3,謎,なぞ,nazo,"riddle,puzzle,enigma",noun,1459690
+N3,納得,なっとく,nattoku,"consent,assent,understanding",noun; suru verb,1470080
+N3,等,など,nado,"et cetera,etc.,and the like",particle,1582300
+N3,何か,なにか,nanika,something,pronoun,1188270
+N3,,なにも,nanimo,nothing,expression,1188490
+N3,鍋,なべ,nabe,"saucepan,pot",noun,1459720
+N3,生,なま,nama,"(1) draft (beer),(2) raw,unprocessed",no-adjective; noun,1378450
+N3,怠ける,なまける,namakeru,"to be idle,to neglect",ichidan verb,1410660
+N3,波,なみ,nami,wave,noun,1470970
+N3,涙,なみだ,namida,tear,noun,1555930
+N3,悩む,なやむ,nayamu,"to be worried,to be troubled",godan verb,1469870
+N3,為る,なる,naru,"to change,to be of use,to reach to",godan verb,1375610
+N3,成る,なる,naru,to become,godan verb,1375610
+N3,縄,なわ,nawa,"rope,hemp",noun,1459830
+N3,何で,なんで,nande,"Why?,What for?",adverb,1611020
+N3,何でも,なんでも,nandemo,"by all means,everything",expression,1611030
+N3,何とか,なんとか,nantoka,"somehow,anyhow,one way or another",expression,1188420
+N3,似合う,にあう,niau,"to suit,to match,to become,to be like",godan verb,1314680
+N3,匂い,におい,nioi,"odour,scent,smell,stench",noun,1599760
+N3,苦手,にがて,nigate,"poor (at),weak (in),dislike (of)",na-adjective; noun,1244470
+N3,握る,にぎる,nigiru,"to grasp,to seize,to mould sushi",godan verb,1152720
+N3,日,にち,nichi,"sun,sunshine,day",noun,2083100
+N3,日常,にちじょう,nichijou,"ordinary,regular,everyday,usual",no-adjective; noun; adverb,1464180
+N3,日曜,にちよう,nichiyou,Sunday,noun,1464880
+N3,日光,にっこう,nikkou,sunlight,noun,1464030
+N3,日中,にっちゅう,nitchuu,"daytime,broad daylight",noun; adverb,1464250
+N3,,にっこり,nikkori,"smile sweetly,smile,grin",adverb; suru verb,1632320
+N3,日本,にほん,nihon,Japan,noun,1582710
+N3,日本,にっぽん,nippon,Japan,noun,1582710
+N3,入場,にゅうじょう,nyuujou,"entrance,admission,entering",noun; suru verb,1466360
+N3,人気,にんき,ninki,sign of life,noun; no-adjective,1367010
+N3,人間,にんげん,ningen,"human being,man,person",noun,1366770
+N3,抜く,ぬく,nuku,"to extract,to omit,to surpass,to draw out,to unplug",godan verb,1478190
+N3,抜ける,ぬける,nukeru,"to come out,to fall out,to be omitted",ichidan verb,1478200
+N3,布,ぬの,nuno,cloth,noun,1496840
+N3,濡れる,ぬれる,nureru,to get wet,ichidan verb,1467620
+N3,値,ね,ne,"value,price,cost",noun,2836242
+N3,根,ね,ne,root,noun,1290020
+N3,願い,ねがい,negai,"desire,wish,request",noun,1217900
+N3,願う,ねがう,negau,"to desire,to wish,to request",godan verb,1217950
+N3,鼠,ねずみ,nezumi,"(1) mouse,rat,(2) dark gray,slate color",noun,1397840
+N3,値段,ねだん,nedan,"price,cost",noun,1600160
+N3,熱心,ねっしん,nesshin,"zeal,enthusiasm",na-adjective; noun,1467910
+N3,熱帯,ねったい,nettai,tropics,noun,1467930
+N3,熱中,ねっちゅう,netchuu,"nuts!,enthusiasm,zeal,mania",noun; suru verb,1467950
+N3,年間,ねんかん,nenkan,year,noun; adverb,1468380
+N3,年月,ねんげつ,nengetsu,months and years,noun,1582870
+N3,年中,ねんじゅう,nenjuu,"whole year,always,everyday",noun,1469000
+N3,年代,ねんだい,nendai,"age,era,period,date",noun,1468950
+N3,年齢,ねんれい,nenrei,"age,years",noun,1600240
+N3,野,の,no,field,noun,1537250
+N3,能,のう,nou,"being skilled in,nicely,properly",noun,1470120
+N3,農家,のうか,nouka,"farmer,farm family",noun,1470620
+N3,農業,のうぎょう,nougyou,agriculture,noun,1470660
+N3,農民,のうみん,noumin,"farmers,peasants",noun; no-adjective,1470770
+N3,能力,のうりょく,nouryoku,"ability,faculty",noun,1470370
+N3,,ノー,noo,,interjection,2080530
+N3,軒,のき,noki,eaves,noun,1260330
+N3,残す,のこす,nokosu,"to leave (behind, over),to bequeath,to save,to reserve",godan verb,1600260
+N3,残り,のこり,nokori,"remnant,residue,remaining,left-over",noun; no-adjective,1304480
+N3,乗せる,のせる,noseru,"to place on (something),to take on board,to give a ride",ichidan verb,1600270
+N3,除く,のぞく,nozoku,"to remove,to exclude,to except",godan verb,1345640
+N3,望み,のぞみ,nozomi,"wish,desire,(a) hope",noun,1519620
+N3,望む,のぞむ,nozomu,"to desire,to wish for,to see,to command (a view of)",godan verb,1519630
+N3,後,のち,nochi,"afterwards,since then,in the future",noun; adverb; no-adjective,1269330
+N3,,ノック,nokku,"(1) knock,(2) fungo (baseball)",noun; suru verb,1093920
+N3,伸ばす,のばす,nobasu,"to lengthen,to stretch,to reach out,to grow (beard)",godan verb,1600290
+N3,伸びる,のびる,nobiru,"to stretch,to extend,to make progress,to grow (beard, body height)",ichidan verb,1358870
+N3,述べる,のべる,noberu,"to state,to express,to mention",ichidan verb,1340820
+N3,昇る,のぼる,noboru,"to arise,to ascend,to go up",godan verb,1352570
+N3,,のんびり,nonbiri,"carefree,at leisure",adverb,1010050
+N3,場,ば,ba,"place,field (physics)",noun,1355790
+N3,,はあ,haa,,interjection,2069620
+N3,,パーセント,paasento,percent,noun,1100610
+N3,灰,はい,hai,ash,noun,1201860
+N3,梅雨,ばいう,baiu,"rainy season,rain during the rainy season",noun,1582960
+N3,,バイオリン,baiorin,violin,noun,1097740
+N3,,ハイキング,haikingu,hiking,noun; suru verb,1095040
+N3,配達,はいたつ,haitatsu,"delivery,distribution",noun; suru verb,1473140
+N3,,パイプ,paipu,"(1) pipe,tube,(2) channels, official or otherwise",noun,1101120
+N3,俳優,はいゆう,haiyuu,"actor,actress,player,performer",noun,1471970
+N3,,パイロット,pairotto,pilot,noun,1101260
+N3,墓,はか,haka,"grave,tomb",noun,1514840
+N3,馬鹿,ばか,baka,"fool,idiot,trivial matter,folly",noun,1601260
+N3,博士,はかせ,hakase,"doctorate,PhD",noun,1474620
+N3,計る,はかる,hakaru,"to measure,to weigh,to survey",godan verb,1600650
+N3,吐く,はく,haku,"(1) to breathe,(2) to tell (lies),(3) to vomit,to disgorge",godan verb,2646460
+N3,拍手,はくしゅ,hakushu,"clapping hands,applause",noun; suru verb,1474820
+N3,莫大,ばくだい,bakudai,"enormous,vast",na-adjective,1476060
+N3,爆発,ばくはつ,bakuhatsu,"explosion,detonation,eruption",noun; suru verb,1475910
+N3,博物館,はくぶつかん,hakubutsukan,museum,noun,1474720
+N3,激しい,はげしい,hageshii,"violent,vehement,intense",i-adjective,1600720
+N3,鋏,はさみ,hasami,scissors,noun,1573820
+N3,破産,はさん,hasan,(personal) bankruptcy,noun; suru verb,1471330
+N3,端,はし,hashi,"end (e.g. of street),edge,tip,margin,point",noun,1581610
+N3,始まり,はじまり,hajimari,"origin,beginning",noun,1611200
+N3,,パス,pasu,"path,pass (in games)",noun; suru verb,1101440
+N3,外す,はずす,hazusu,"to unfasten,to remove",godan verb,1203270
+N3,,パスポート,pasupooto,passport,noun,1101510
+N3,旗,はた,hata,flag,noun,1220240
+N3,肌,はだ,hada,skin,noun,1476450
+N3,裸,はだか,hadaka,"naked,nude",noun; no-adjective,1547600
+N3,畑,はたけ,hatake,field,noun,1476520
+N3,二十,はたち,hatachi,"20 years old,20th year",noun,1600790
+N3,働き,はたらき,hataraki,"work,labor",noun,1451040
+N3,,バッグ,baggu,"bag,bug",noun,1099100
+N3,発見,はっけん,hakken,"discovery,detection,finding",noun; suru verb,1477310
+N3,発行,はっこう,hakkou,issue (publications),noun; suru verb,1477390
+N3,発車,はっしゃ,hassha,departure of a vehicle,noun; suru verb,1477500
+N3,罰する,ばっする,bassuru,"to punish,to penalize",suru verb,1478080
+N3,発達,はったつ,hattatsu,"development,growth",noun; suru verb,1477680
+N3,,ばったり,battari,"with a clash (thud),with a bang,plump,flop",adverb,1632430
+N3,発展,はってん,hatten,"development,growth",noun; suru verb,1477720
+N3,発表,はっぴょう,happyou,"announcement,publication",noun; suru verb,1477840
+N3,発明,はつめい,hatsumei,invention,noun; suru verb,1477910
+N3,話し合う,はなしあう,hanashiau,"to discuss,to talk together",godan verb,1562310
+N3,離す,はなす,hanasu,"to part,divide,separate",godan verb,1550830
+N3,放す,はなす,hanasu,"to separate,to set free",godan verb,1516460
+N3,離れる,はなれる,hanareru,"to be separated from,to leave,to go away,to be a long way off",ichidan verb,1550840
+N3,羽,はね,hane,"counter for birds,counter for rabbits",noun,1171680
+N3,幅,はば,haba,"width,breadth",noun,1500880
+N3,母親,ははおや,hahaoya,mother,noun,1515120
+N3,省く,はぶく,habuku,"to omit,to eliminate,to curtail,to economize",godan verb,1351040
+N3,場面,ばめん,bamen,"scene,setting (e.g. of novel)",noun,1355910
+N3,腹,はら,hara,"abdomen,belly,stomach",noun,1501110
+N3,原,はら,hara,"field,plain,prairie,tundra,moor,wilderness",noun,1261140
+N3,針,はり,hari,"needle,hand (e.g. clock)",noun,1366210
+N3,張る,はる,haru,"to stick,to paste",godan verb,1427900
+N3,番,ばん,ban,,noun; suffix,2022640
+N3,,バン,ban,"bun,van (caravan),VAN (value-added network)",noun,1100090
+N3,範囲,はんい,han'i,"extent,scope,sphere,range",noun,1481890
+N3,反抗,はんこう,hankou,"opposition,resistance",noun; suru verb,1480380
+N3,犯罪,はんざい,hanzai,crime,noun,1481590
+N3,,ハンサム,hansamu,handsome,na-adjective,1096560
+N3,判断,はんだん,handan,"judgement,decision",noun; suru verb,1478620
+N3,犯人,はんにん,hannin,"offender,criminal",noun,1481630
+N3,販売,はんばい,hanbai,"sale,selling,marketing",noun; suru verb,1481800
+N3,灯,ひ,hi,light,noun,1582290
+N3,,ビール,biiru,beer,noun,2796520
+N3,被害,ひがい,higai,damage,noun,1484350
+N3,比較,ひかく,hikaku,comparison,noun; suru verb,1483560
+N3,轢く,ひく,hiku,"to run somebody over (with vehicle),to knock someone down",godan verb,1612920
+N3,,ピクニック,pikunikku,picnic,noun,1106530
+N3,悲劇,ひげき,higeki,tragedy,noun,1483280
+N3,飛行,ひこう,hikou,aviation,noun; suru verb,1485450
+N3,膝,ひざ,hiza,"knee,lap",noun,1487320
+N3,非常,ひじょう,hijou,"emergency,extraordinary,unusual",noun,1484920
+N3,美人,びじん,bijin,beautiful person (woman),noun,1486530
+N3,額,ひたい,hitai,"forehead,brow",noun,1207510
+N3,日付,ひづけ,hizuke,"date,dating",noun,1464340
+N3,必死,ひっし,hisshi,"inevitable death,desperation,frantic,inevitable result",na-adjective; no-adjective,1601890
+N3,,ぴったり,pittari,"exactly,neatly,sharp",adverb; suru verb,1010900
+N3,引っ張る,ひっぱる,hipparu,"(1) to pull,to draw,to stretch,to drag,(2) to pull the ball (baseball)",godan verb,1601900
+N3,否定,ひてい,hitei,"negation,denial,repudiation",noun; suru verb,1482990
+N3,,ビデオ,bideo,video,noun,1105360
+N3,一言,ひとこと,hitokoto,single word,noun; suru verb,1575990
+N3,人込み,ひとごみ,hitogomi,crowd of people,noun,1367680
+N3,等しい,ひとしい,hitoshii,equal,i-adjective,1449330
+N3,独り,ひとり,hitori,"alone,unmarried",noun,1576150
+N3,一人一人,ひとりひとり,hitorihitori,"one by one,each,one at a time",adverb; noun,1612530
+N3,批判,ひはん,hihan,"criticism,judgement,comment",noun; suru verb,1483420
+N3,批評,ひひょう,hihyou,"criticism,review,commentary",noun; suru verb,1483440
+N3,秘密,ひみつ,himitsu,"secret,secrecy",noun; na-adjective; no-adjective,1484150
+N3,微妙,びみょう,bimyou,"delicate,subtle",na-adjective; noun,1486170
+N3,紐,ひも,himo,"(1) string,cord,(2) pimp",noun,1487970
+N3,費用,ひよう,hiyou,"cost,expense",noun,1484620
+N3,表,ひょう,hyou,"table (e.g. Tab 1),chart,list",noun; suffix,1489350
+N3,秒,びょう,byou,second (60th min),noun,1490430
+N3,評価,ひょうか,hyouka,"valuation,estimation,assessment,evaluation",noun; suru verb,1490010
+N3,表現,ひょうげん,hyougen,"expression,presentation,representation (math)",noun; suru verb,1489510
+N3,表情,ひょうじょう,hyoujou,facial expression,noun,1489700
+N3,平等,びょうどう,byoudou,"equality (a),impartiality,evenness",noun; na-adjective; no-adjective,1507670
+N3,評判,ひょうばん,hyouban,"fame,reputation,popularity,arrant",noun; no-adjective,1490070
+N3,表面,ひょうめん,hyoumen,"surface,outside,face,appearance",noun; no-adjective,1489880
+N3,広がる,ひろがる,hirogaru,"to spread (out),to extend,to stretch,to reach to,to get around",godan verb,1602360
+N3,品,ひん,hin,"thing,article,goods,dignity,article (goods),counter for meal courses",noun,2648780
+N3,瓶,びん,bin,bottle,noun,1491120
+N3,便,びん,bin,"way,means",noun; suffix,1512360
+N3,,ピン,pin,pin,noun,1107060
+N3,不,ふ,fu,"un,non,negative prefix",prefix,1922780
+N3,不,ぶ,bu,"un,non,negative prefix",prefix,2423740
+N3,無,ぶ,bu,"nothing,naught,nil,zero",prefix,2423740
+N3,分,ぶ,bu,"dividing,part",number,1502850
+N3,不安,ふあん,fuan,"anxiety,uneasiness,insecurity,suspense",noun; na-adjective,1491150
+N3,風景,ふうけい,fuukei,scenery,noun; no-adjective,1499830
+N3,夫婦,ふうふ,fuufu,"married couple,husband and wife",noun,1583640
+N3,笛,ふえ,fue,"flute,pipe",noun,1437310
+N3,不可,ふか,fuka,"wrong,bad,improper,unjustifiable,inadvisable",no-adjective; na-adjective; noun; suffix,1491370
+N3,武器,ぶき,buki,"weapon,arms,ordinance",noun,1498460
+N3,服装,ふくそう,fukusou,garments,noun,1500970
+N3,含む,ふくむ,fukumu,"to hold in the mouth,to bear in mind",godan verb,1216880
+N3,袋,ふくろ,fukuro,"bag,sack",noun,1411070
+N3,不幸,ふこう,fukou,"unhappiness,sorrow,misfortune,disaster,accident,death",noun; na-adjective,1492350
+N3,節,ふし,fushi,"tune,tone,knot,knob,point",noun,1386160
+N3,無事,ぶじ,buji,"safety,peace,quietness",noun; na-adjective,1530030
+N3,不思議,ふしぎ,fushigi,"mystery,curiosity",na-adjective; noun,1492570
+N3,不自由,ふじゆう,fujiyuu,"discomfort,disability,inconvenience,destitution",noun; na-adjective; suru verb,1492680
+N3,夫人,ふじん,fujin,"wife,Mrs,madam",noun; suffix,1496540
+N3,婦人,ふじん,fujin,"woman,female",noun,1496670
+N3,不正,ふせい,fusei,"injustice,unfairness",noun; na-adjective; no-adjective,1493370
+N3,防ぐ,ふせぐ,fusegu,"to defend (against),to protect,to prevent",godan verb,1520190
+N3,不足,ふそく,fusoku,"insufficiency,shortage,deficiency,lack,dearth",noun; suru verb; na-adjective,1493700
+N3,舞台,ぶたい,butai,stage (theatre),noun,1499150
+N3,双子,ふたご,futago,"twins,a twin",noun,1398750
+N3,再び,ふたたび,futatabi,"again,once more,a second time",adverb,1292300
+N3,普段,ふだん,fudan,"usually,habitually,ordinarily,always",no-adjective; noun,1497180
+N3,縁,ふち,fuchi,"a means, e.g. of living",noun,1177500
+N3,打つ,ぶつ,butsu,"to hit,to strike",godan verb,1408815
+N3,物価,ぶっか,bukka,"prices of commodities,prices (in general)",noun,1502430
+N3,物質,ぶっしつ,busshitsu,"material,substance",noun,1502560
+N3,物理,ぶつり,butsuri,physics,noun,1502790
+N3,筆,ふで,fude,writing brush,noun,1487770
+N3,不図,ふと,futo,"suddenly,casually,accidentally,incidentally,unexpectedly,unintentionally",adverb,1493240
+N3,船,ふね,fune,"ship,boat,watercraft,shipping,vessel,steamship",noun,1602800
+N3,部分,ぶぶん,bubun,"portion,section,part",noun,1499490
+N3,不平,ふへい,fuhei,"complaint,discontent,dissatisfaction",noun; no-adjective; na-adjective,1494790
+N3,不満,ふまん,fuman,"dissatisfaction,displeasure,discontent,complaints,unhappiness",noun; na-adjective,1494970
+N3,,プラス,purasu,plus,noun; suru verb; conjunction; prefix; suffix,1115630
+N3,,プラン,puran,plan,noun,1115900
+N3,不利,ふり,furi,"disadvantage,handicap,unfavorable,drawback",noun; na-adjective,1495220
+N3,振る,ふる,furu,"(1) to wave,to shake,to swing,(2) to sprinkle,(3) to cast (actor),to allocate (work)",godan verb,1361330
+N3,震える,ふるえる,furueru,"to shiver,to shake,to quake",ichidan verb,1366310
+N3,,ブレーキ,bureeki,a brake,noun,1114640
+N3,触れる,ふれる,fureru,"to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t",ichidan verb,1357990
+N3,,プロ,puro,professional,noun; no-adjective,1117030
+N3,分,ぶん,bun,"dividing,part,segment",noun; suffix,1502860
+N3,文,ぶん,bun,sentence,noun,1505090
+N3,雰囲気,ふんいき,fun'iki,"atmosphere (e.g. musical),mood,ambience",noun,1505070
+N3,分析,ぶんせき,bunseki,analysis,noun; suru verb,1503870
+N3,文明,ぶんめい,bunmei,"civilization,culture",noun,1505650
+N3,分野,ぶんや,bun'ya,"field,sphere,realm,division,branch",noun,1504330
+N3,塀,へい,hei,"wall,fence",noun,1506870
+N3,平均,へいきん,heikin,"equilibrium,balance,average,mean",noun; suru verb,1583870
+N3,平和,へいわ,heiwa,"peace,harmony",noun; na-adjective,1508070
+N3,別に,べつに,betsuni,"(not) particularly,nothing",adverb,1509480
+N3,減らす,へらす,herasu,"to abate,to decrease,to diminish,to shorten",godan verb,1263110
+N3,減る,へる,heru,"to decrease (in size or number),to diminish,to abate",godan verb,1263120
+N3,,ベルト,beruto,Belt for western clothes,noun,1120070
+N3,変化,へんか,henka,"goblin,ghost,apparition,bugbear",noun; suru verb,1510890
+N3,,ペンキ,penki,(n) paint (nl: pek),noun,1121390
+N3,変更,へんこう,henkou,"change,modification,alteration",noun; suru verb,1511040
+N3,,ベンチ,benchi,bench,noun,1120280
+N3,弁当,べんとう,bentou,box lunch,noun,1513060
+N3,法,ほう,hou,Act (law: the X Act),noun; suffix,1517150
+N3,棒,ぼう,bou,"pole,rod,stick",noun,1519750
+N3,冒険,ぼうけん,bouken,"risk,venture,adventure",noun; suru verb,1519830
+N3,方向,ほうこう,houkou,"direction,course,way",noun,1516990
+N3,報告,ほうこく,houkoku,"report,information",noun; suru verb,1515670
+N3,宝石,ほうせき,houseki,"gem,jewel",noun,1516220
+N3,豊富,ほうふ,houfu,"abundance,wealth,plenty,bounty",na-adjective; noun,1518180
+N3,方法,ほうほう,houhou,"method,manner,way,means,technique",noun,1517090
+N3,方々,ほうぼう,houbou,"persons,this and that,here and there,everywhere",adverb; noun,1584105
+N3,訪問,ほうもん,houmon,"call,visit",noun; suru verb; no-adjective,1518120
+N3,吠える,ほえる,hoeru,"to bark,to bay,to howl,to bellow,to roar,to cry",ichidan verb,1603420
+N3,,ボーイ,booi,boy,noun,1123230
+N3,,ボート,booto,rowing boat,noun,1123440
+N3,,ホーム,hoomu,"(1) platform,(2) home",noun,1121740
+N3,,ボール,booru,"ball,bowl",noun,1123550
+N3,他,ほか,hoka,other (esp. places and things),noun,1203260
+N3,外,ほか,hoka,"other place,the rest",noun,1203260
+N3,誇り,ほこり,hokori,pride,noun,1267740
+N3,埃,ほこり,hokori,dust,noun,1565750
+N3,保証,ほしょう,hoshou,"guarantee,security,assurance,pledge,warranty",noun; suru verb,1603500
+N3,保存,ほぞん,hozon,"preservation,conservation,storage,maintenance",noun; suru verb,1513940
+N3,歩道,ほどう,hodou,"footpath,walkway,sidewalk",noun,1514420
+N3,仏,ほとけ,hotoke,"Buddha,merciful person,Buddhist image,the dead",noun,1501760
+N3,骨,ほね,hone,bone,noun,1288550
+N3,炎,ほのお,honoo,flame,noun,1177070
+N3,頬,ほほ,hoho,cheek (of face),noun,1584160
+N3,頬,ほお,hoo,cheek (of face),noun,1584160
+N3,略,ほぼ,hobo,"almost,roughly,approximately",adverb,1551940
+N3,微笑む,ほほえむ,hohoemu,to smile,godan verb,1486030
+N3,褒める,ほめる,homeru,"to praise,to admire,to speak well",ichidan verb,1603550
+N3,濠,ほり,hori,moat,noun,1522060
+N3,本当,ほんと,honto,"truth,reality",noun; no-adjective; na-adjective,1523060
+N3,本人,ほんにん,honnin,the person himself,noun,1522750
+N3,本物,ほんもの,honmono,genuine article,noun; no-adjective,1523180
+N3,,ぼんやり,bon'yari,"absent-minded,block-head,dim,faint,vague",adverb; suru verb,1011920
+N3,間,ま,ma,"space,room,time,pause",noun,1215240
+N3,,まあ,maa,(female) you might say,adverb,1012050
+N3,,マーケット,maaketto,market,noun,1126190
+N3,,マイク,maiku,mike,noun,1126590
+N3,迷子,まいご,maigo,lost (stray) child,noun,1532750
+N3,任せる,まかせる,makaseru,"to entrust to another,to leave to",ichidan verb,1467150
+N3,幕,まく,maku,"curtain,bunting,act (in play)",noun,1524750
+N3,負け,まけ,make,"defeat,loss,losing (a game)",noun,1497960
+N3,孫,まご,mago,grandchild,noun,1406230
+N3,,まさか,masaka,by no means,interjection,1363540
+N3,,まさに,masani,"correctly,surely",adverb,1376640
+N3,真面目,まじめ,majime,"diligent,serious,honest",na-adjective; noun,1364360
+N3,増す,ます,masu,"to increase,to grow",godan verb,1403120
+N3,貧しい,まずしい,mazushii,"poor,needy",i-adjective,1490740
+N3,,マスター,masutaa,"proprietor,manager,barowner,master (e.g. arts, science)",suru verb,1127970
+N3,,ますます,masumasu,"increasingly,more and more",adverb,1603950
+N3,未だ,まだ,mada,"yet,still,more,besides",adverb,1527110
+N3,街,まち,machi,"(1) town,(2) street,road",noun,1603990
+N3,間違い,まちがい,machigai,mistake,noun,1215320
+N3,松,まつ,matsu,"(1) pine tree,(2) highest (of a three-tier ranking system)",noun,1349860
+N3,真っ赤,まっか,makka,"deep red,flushed (of face)",na-adjective; noun,1363250
+N3,真っ直ぐ,まっすぐ,massugu,"straight (ahead),direct,upright",na-adjective; adverb; noun,1580600
+N3,全く,まったく,mattaku,"really,truly,entirely,completely",adverb; no-adjective,1394800
+N3,祭,まつり,matsuri,"festival,feast",noun,1604130
+N3,学ぶ,まなぶ,manabu,"to study (in depth),to learn,to take lessons in",godan verb,1206530
+N3,真似,まね,mane,"mimicry,imitation,behavior,pretense",noun; suru verb,1363740
+N3,招く,まねく,maneku,to invite,godan verb,1349590
+N3,,ママ,mama,Mama,noun,1129240
+N3,豆,まめ,mame,"beans,peas",noun,1450030
+N3,守る,まもる,mamoru,"to protect,to obey,to guard,to abide (by the rules)",godan verb,1327120
+N3,丸,まる,maru,"circle,full (month),perfection,purity,suffix for ship names",noun,1216250
+N3,円,まる,maru,"circle,money",noun,1216250
+N3,,まるで,marude,"quite,entirely,completely",adverb,1216280
+N3,回す,まわす,mawasu,"to turn,to revolve",godan verb,1199350
+N3,回り,まわり,mawari,"circumference,surroundings,circulation",noun,2800530
+N3,万一,まんいち,man'ichi,"by some chance,by some possibility,if by any chance,10E4:1 odds",noun,1525780
+N3,満足,まんぞく,manzoku,satisfaction,noun; na-adjective; suru verb,1526860
+N3,身,み,mi,"body,main part,oneself,sword",noun,1365520
+N3,実,み,mi,"fruit,nut,seed,content,good result",noun,1320810
+N3,見送り,みおくり,miokuri,"seeing one off,farewell,escort",noun,1259820
+N3,味方,みかた,mikata,"friend,ally,supporter",noun; no-adjective,1527070
+N3,見事,みごと,migoto,"splendid,magnificent,beautiful,admirable",na-adjective; adverb,1259620
+N3,,ミス,misu,"miss (mistake, error, failure),Miss",noun; suru verb,1130650
+N3,満ちる,みちる,michiru,"to be full,to rise (tide),to mature,to expire",ichidan verb,1604540
+N3,密,みつ,mitsu,,na-adjective; noun,2014380
+N3,認める,みとめる,mitomeru,"to recognize,to appreciate,to approve,to admit,to notice",ichidan verb,1467530
+N3,皆,みんな,minna,"all,everyone,everybody",noun; pronoun; adverb,1202150
+N3,見舞い,みまい,mimai,"enquiry,expression of sympathy,expression of concern",noun,1604690
+N3,土産,みやげ,miyage,"present,souvenir",noun,1445360
+N3,都,みやこ,miyako,capital,noun,1444950
+N3,妙,みょう,myou,"strange,unusual",na-adjective; noun,1528490
+N3,明後日,みょうごにち,myougonichi,day after tomorrow,noun; adverb,1584640
+N3,未来,みらい,mirai,"future (life, tense)",noun,1528060
+N3,魅力,みりょく,miryoku,"charm,fascination,glamour",noun,1528150
+N3,,ミルク,miruku,milk,noun,1131990
+N3,無,む,mu,"nothing,naught,nil,zero",noun,1956960
+N3,向かい,むかい,mukai,"facing,opposite,across the street,other side",noun; no-adjective,1604750
+N3,迎え,むかえ,mukae,"meeting,person sent to pick up an arrival",noun,1253180
+N3,向く,むく,muku,to face,godan verb,1277080
+N3,向ける,むける,mukeru,"to turn towards,to point",ichidan verb,1277100
+N3,無視,むし,mushi,"disregard,ignore",noun; suru verb,1530020
+N3,虫歯,むしば,mushiba,"cavity,tooth decay,decayed tooth,caries",noun,1604850
+N3,寧ろ,むしろ,mushiro,"rather,better,instead",adverb,1604870
+N3,結ぶ,むすぶ,musubu,"to tie,to bind,to link",godan verb,1254670
+N3,無駄,むだ,muda,"futility,uselessness",noun; na-adjective,1530510
+N3,夢中,むちゅう,muchuu,"daze,(in a) trance,ecstasy,delirium,engrossment",na-adjective; no-adjective; noun,1529500
+N3,胸,むね,mune,"breast,chest",noun,1237820
+N3,無料,むりょう,muryou,"free,no charge",no-adjective; noun,1531040
+N3,芽,め,me,sprout,noun,1197710
+N3,明確,めいかく,meikaku,"clear up,clarify,define",na-adjective,1532410
+N3,命じる,めいじる,meijiru,"to order,to command,to appoint",ichidan verb,1531950
+N3,名人,めいじん,meijin,"master,expert",noun,1531680
+N3,命令,めいれい,meirei,"order,command,decree,directive,(software) instruction",noun; suru verb,1532160
+N3,迷惑,めいわく,meiwaku,"trouble,bother,annoyance",noun; na-adjective,1532800
+N3,飯,めし,meshi,"(sl) meals,food",noun,1482010
+N3,滅多に,めったに,mettani,"rarely (with neg. verb),seldom",adverb,1612000
+N3,,メモ,memo,memorandum,noun; suru verb,1133830
+N3,面,めん,men,"face,mug,surface,facial features,mask,face guard,side or facet,corner,page",noun,1584695
+N3,綿,めん,men,"cotton,padding",noun,1533330
+N3,免許,めんきょ,menkyo,"license,permit,licence,certificate",noun; suru verb,1533130
+N3,面倒,めんどう,mendou,"trouble,difficulty,care,attention",noun; na-adjective,1533550
+N3,,メンバー,menbaa,member,noun,1134370
+N3,申し込む,もうしこむ,moushikomu,"to apply for,to make an application",godan verb,1362890
+N3,申し訳,もうしわけ,moushiwake,"apology,excuse",noun; suru verb,1363050
+N3,毛布,もうふ,moufu,blanket,noun,1533950
+N3,燃える,もえる,moeru,to burn,ichidan verb,1469570
+N3,目的,もくてき,mokuteki,"purpose,goal,aim,objective,intention",noun,1535560
+N3,目標,もくひょう,mokuhyou,"mark,objective,target",noun,1535650
+N3,木曜,もくよう,mokuyou,Thursday,noun,1534880
+N3,文字,もじ,moji,"letter (of alphabet),character",noun,1505390
+N3,文字,もんじ,monji,"letter (of alphabet),character",noun,1505390
+N3,,もしも,moshimo,if,adverb,1612050
+N3,持ち上げる,もちあげる,mochiageru,"to raise,to lift up,to flatter",ichidan verb,1315610
+N3,用いる,もちいる,mochiiru,"to use,to make use of",ichidan verb,1546210
+N3,勿論,もちろん,mochiron,"of course,certainly,naturally",adverb,1535780
+N3,尤も,もっとも,mottomo,"quite right,plausible,natural,but then,although",conjunction,1535810
+N3,元,もと,moto,"(1) origin,original,(2) former",no-adjective; prefix,2219590
+N3,基,もと,moto,basis,noun,1260670
+N3,素,もと,moto,prime,noun,1260670
+N3,戻す,もどす,modosu,"to restore,to put back,to return",godan verb,1535850
+N3,基づく,もとづく,motozuku,"to be grounded on,to be based on,to be due to,to originate from",godan verb,1605270
+N3,求める,もとめる,motomeru,"to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),",ichidan verb,1229350
+N3,者,もの,mono,person,noun,1322990
+N3,物音,ものおと,monooto,sounds,noun,1502420
+N3,物語,ものがたり,monogatari,"tale,story,legend",noun,1502480
+N3,物事,ものごと,monogoto,"things,everything",noun,1502550
+N3,模様,もよう,moyou,"pattern,figure,design",noun,1533720
+N3,貰う,もらう,morau,to receive,godan verb,1535910
+N3,文句,もんく,monku,"phrase,complaint",noun,1505260
+N3,,やがて,yagate,"before long,soon,at length",adverb,1012730
+N3,役,やく,yaku,"use,service,role,position",noun,1537970
+N3,約,やく,yaku,"approximately,about,some",adverb,1538100
+N3,訳,やく,yaku,"meaning,reason,circumstances,can be deduced,situation",noun; suffix,2057030
+N3,役割,やくわり,yakuwari,"part,assigning (allotment of) parts,role,duties",noun,1538000
+N3,家賃,やちん,yachin,rent,noun,1192270
+N3,厄介,やっかい,yakkai,"trouble,burden,care,bother",na-adjective; noun,1537820
+N3,宿,やど,yado,"inn,lodging",noun,1337190
+N3,雇う,やとう,yatou,"to employ,to hire",godan verb,1605570
+N3,屋根,やね,yane,roof,noun,1182700
+N3,破る,やぶる,yaburu,"to tear,to violate,to defeat,to smash,to destroy",godan verb,1471200
+N3,辞める,やめる,yameru,to retire,ichidan verb,1318950
+N3,,やや,yaya,"a little,partially,somewhat,a short time,a while",interjection,2771700
+N3,唯一,ゆいいつ,yuiitsu,"only,sole,unique",no-adjective; noun; adverb,1538920
+N3,勇気,ゆうき,yuuki,"courage,bravery,valour,nerve,boldness",noun,1539740
+N3,有効,ゆうこう,yuukou,"validity,availability,effectiveness",na-adjective; noun,1541290
+N3,優秀,ゆうしゅう,yuushuu,"superiority,excellence",na-adjective; noun,1539230
+N3,優勝,ゆうしょう,yuushou,"overall victory,championship",noun; suru verb,1539280
+N3,友情,ゆうじょう,yuujou,"friendship,fellowship",noun,1540130
+N3,友人,ゆうじん,yuujin,friend,noun,1540150
+N3,有能,ゆうのう,yuunou,"able,capable,efficient,skill",na-adjective; noun,1541570
+N3,郵便,ゆうびん,yuubin,"mail,postal service",noun,1605680
+N3,夕べ,ゆうべ,yuube,evening,noun,2863051
+N3,,ユーモア,yuumoa,humor,noun,1136850
+N3,有利,ゆうり,yuuri,"advantageous,better,profitable,lucrative",na-adjective; noun,1605720
+N3,床,ゆか,yuka,floor,noun,1349380
+N3,愉快,ゆかい,yukai,"pleasant,happy",na-adjective; noun,1538560
+N3,譲る,ゆずる,yuzuru,"to turn over,to assign,to hand over",godan verb,1357030
+N3,豊か,ゆたか,yutaka,"abundant,wealthy,plentiful,rich",na-adjective; suffix,1518130
+N3,許す,ゆるす,yurusu,"to permit,to allow,to approve",godan verb,1232870
+N3,夜,よ,yo,"evening,night",noun; adverb,1536350
+N3,夜明け,よあけ,yoake,"dawn,daybreak",noun,1537150
+N3,様,よう,you,"way,manner,kind",suffix; noun,1605840
+N3,酔う,よう,you,"to get drunk,to become intoxicated",godan verb,1372650
+N3,容易,ようい,youi,"easy,simple,plain",na-adjective; noun,1545350
+N3,陽気,ようき,youki,"season,weather,cheerfulness",na-adjective; noun,1546990
+N3,要求,ようきゅう,youkyuu,"request,demand,requisition",noun; suru verb,1546680
+N3,用心,ようじん,youjin,"care,precaution,guarding,caution",noun; suru verb,1546310
+N3,様子,ようす,yousu,"aspect,state,appearance",noun,1545820
+N3,要するに,ようするに,yousuruni,"in a word,after all,the point is ..,in short ..",expression; adverb,1546620
+N3,要素,ようそ,youso,element,noun,1546800
+N3,要点,ようてん,youten,"gist,main point",noun,1546820
+N3,曜日,ようび,youbi,day of the week,noun,1545770
+N3,,ヨーロッパ,yooroppa,Europe,noun,1137570
+N3,予期,よき,yoki,"expectation,assume will happen,forecast",noun; suru verb,1542920
+N3,横切る,よこぎる,yokogiru,"to cross (e.g. arms),to traverse",godan verb,1180860
+N3,予算,よさん,yosan,"estimate,budget",noun; suru verb,1543000
+N3,止す,よす,yosu,"to cease,to abolish,to resign,to give up",godan verb,1310600
+N3,予測,よそく,yosoku,"prediction,estimation",noun; suru verb,1543200
+N3,,ヨット,yotto,yacht,noun,1137620
+N3,夜中,よなか,yonaka,"midnight,dead of night",noun; adverb,1536930
+N3,世の中,よのなか,yononaka,"society,the world,the times",expression; noun,1373850
+N3,余分,よぶん,yobun,"extra,excess,surplus",na-adjective; noun,1544520
+N3,予報,よほう,yohou,"forecast,prediction",noun; suru verb,1543630
+N3,予防,よぼう,yobou,"prevention,precaution,protection against",noun; suru verb,1543660
+N3,読み,よみ,yomi,reading,noun,1456130
+N3,嫁,よめ,yome,"bride,daughter-in-law",noun,1191680
+N3,余裕,よゆう,yoyuu,"surplus,composure,margin,room,time,allowance,scope,rope",noun,1544590
+N3,因る,よる,yoru,according to,godan verb,1168660
+N3,喜び,よろこび,yorokobi,"(a) joy,(a) delight,rapture,pleasure,gratification,rejoicing,congratulations,felicitations",noun,1606140
+N3,宜しい,よろしい,yoroshii,"(hon) good,OK,all right,fine,very well,will do,may,can",i-adjective,1224880
+N3,宜しく,よろしく,yoroshiku,"well,properly,suitably,best regards,please remember me",expression; adverb,1224890
+N3,来,らい,rai,",for (10 days),next (year)",prefix,1547710
+N3,,ライター,raitaa,"lighter,rider,writer",noun,1137880
+N3,楽,らく,raku,"comfort,ease",noun; na-adjective,1207230
+N3,,ラケット,raketto,"paddle,racket",noun,1138710
+N3,利益,りえき,rieki,"profits,gains,(political, economic) interest",noun,1549470
+N3,理解,りかい,rikai,"understanding,comprehension",noun; suru verb,1549910
+N3,陸,りく,riku,six (used in legal documents),noun,1550980
+N3,利口,りこう,rikou,"clever,shrewd,bright,sharp,wise,intelligent",na-adjective; noun,1549550
+N3,離婚,りこん,rikon,divorce,noun; suru verb,1550880
+N3,理想,りそう,risou,ideal,noun; no-adjective,1550020
+N3,率,りつ,ritsu,"rate,ratio,proportion,percentage",noun; suffix,1551200
+N3,留学,りゅうがく,ryuugaku,studying abroad,noun; suru verb,1552740
+N3,流行,りゅうこう,ryuukou,"fashionable,fad,in vogue,prevailing",noun; suru verb; no-adjective,1585110
+N3,量,りょう,ryou,"quantity,amount,volume,portion (of food)",noun; suffix,1554640
+N3,両替,りょうがえ,ryougae,"change,money exchange",noun; suru verb,1553820
+N3,料金,りょうきん,ryoukin,"fee,charge,fare",noun,1554280
+N3,例,れい,rei,"instance,example,case",noun,1585230
+N3,礼,れい,rei,expression of gratitude,noun,1557450
+N3,礼儀,れいぎ,reigi,"manners,courtesy,etiquette",noun,1557470
+N3,冷静,れいせい,reisei,"calm,composure,coolness,serenity",noun; na-adjective,1557050
+N3,列,れつ,retsu,"queue,line,row",noun,1558330
+N3,列車,れっしゃ,ressha,train (ordinary),noun,1558370
+N3,連想,れんそう,rensou,"association (of ideas),suggestion",noun; suru verb,1559600
+N3,連続,れんぞく,renzoku,"serial,consecutive,continuity,continuing",noun; suru verb,1559610
+N3,老人,ろうじん,roujin,"the aged,old person",noun,1561090
+N3,労働,ろうどう,roudou,"manual labor,toil,work",noun; suru verb,1606450
+N3,,ロケット,roketto,"locket,rocket",noun,1147220
+N3,論じる,ろんじる,ronjiru,"to argue,to discuss,to debate",ichidan verb,1561620
+N3,論争,ろんそう,ronsou,"controversy,dispute",noun; suru verb,1561760
+N3,論文,ろんぶん,ronbun,"thesis,essay,treatise,paper",noun,1561840
+N3,輪,わ,wa,"ring,hoop,circle",noun,1555710
+N3,,ワイン,wain,wine,noun,1148850
+N3,,わがまま,wagamama,"selfishness,egoism,wilfulness,disobedience,whim",na-adjective; noun,1197020
+N3,別れ,わかれ,wakare,"parting,separation,farewell",noun,1509490
+N3,脇,わき,waki,side,noun,1562530
+N3,分ける,わける,wakeru,"to divide,to separate",ichidan verb,1503000
+N3,,わざと,wazato,on purpose,adverb,1410760
+N3,僅か,わずか,wazuka,"only,merely,a little,small quantity",na-adjective; no-adjective,1240750
+N3,綿,わた,wata,"cotton,padding",noun,1533340
+N3,話題,わだい,wadai,"topic,subject",noun,1562400
+N3,笑い,わらい,warai,"laugh,laughter,smile",noun,1351280
+N3,割る,わる,waru,"to divide,to cut,to break,to halve",godan verb,1208000
+N3,悪口,わるくち,warukuchi,"abuse,insult,slander,evil speaking",noun,1575730
+N3,我々,われわれ,wareware,we,pronoun,1607050
+N3,湾,わん,wan,"bay,gulf,inlet",noun; suffix,1562800

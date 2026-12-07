@@ -1,0 +1,641 @@
+level,kanji,kana,romaji,meaning,pos,jmdict_seq
+N4,,あ,a,Ah,interjection,2394370
+N4,,ああ,aa,like that,adverb,2085080
+N4,,あいさつ,aisatsu,to greet,noun; suru verb,1151120
+N4,間,あいだ,aida,a space,noun,1215230
+N4,合う,あう,au,to match,godan verb,1284430
+N4,,あかちゃん,akachan,infant,noun,1383260
+N4,上る,あがる,agaru,to rise,godan verb,1352290
+N4,赤ん坊,あかんぼう,akanbou,baby,noun,1383310
+N4,空く,あく,aku,"to open, to become empty",godan verb,1586270
+N4,,アクセサリー,akusesarii,accessory,noun,1015220
+N4,,あげる,ageru,to give,ichidan verb,1352320
+N4,浅い,あさい,asai,"shallow,superficial",i-adjective,1390800
+N4,味,あじ,aji,flavour,noun,1526960
+N4,,アジア,ajia,Asia,noun,1015840
+N4,明日,あす,asu,tomorrow,noun; adverb,1584660
+N4,遊び,あそび,asobi,play,noun,1542070
+N4,集る,あつまる,atsumaru,to gather,godan verb,1333550
+N4,集める,あつめる,atsumeru,to collect something,ichidan verb,1333560
+N4,,アナウンサー,anaunsaa,announcer,noun,1017330
+N4,,アフリカ,afurika,Africa,noun,1929050
+N4,,アメリカ,amerika,America,noun,1149830
+N4,謝る,あやまる,ayamaru,to apologize,godan verb,1323010
+N4,,アルコール,arukooru,alcohol,noun,1019280
+N4,,アルバイト,arubaito,part-time job,noun; suru verb,1019420
+N4,安心,あんしん,anshin,relief,noun; na-adjective; suru verb,1153890
+N4,安全,あんぜん,anzen,safety,noun; na-adjective,1153930
+N4,,あんな,anna,such,pre-noun adjective,1000590
+N4,案内,あんない,annai,to guide,noun; suru verb,1154860
+N4,以下,いか,ika,less than,suffix,1155060
+N4,以外,いがい,igai,with the exception of,suffix,1155090
+N4,医学,いがく,igaku,medical science,noun,1159810
+N4,生きる,いきる,ikiru,to live,ichidan verb,1378520
+N4,意見,いけん,iken,opinion,noun,1156530
+N4,石,いし,ishi,stone,noun,1382440
+N4,,いじめる,ijimeru,to tease,ichidan verb,1195140
+N4,以上,いじょう,ijou,"more than,this is all",suffix,1155120
+N4,急ぐ,いそぐ,isogu,to hurry,godan verb,1228650
+N4,致す,いたす,itasu,(humble) to do,godan verb,1421900
+N4,,いただく,itadaku,(humble) to receive,godan verb,1587290
+N4,一度,いちど,ichido,once,noun; adverb,1576250
+N4,一生懸命,いっしょうけんめい,isshoukenmei,with utmost effort,adverb; na-adjective; noun,1164010
+N4,一杯,いっぱい,ippai,full,noun; no-adjective,1165670
+N4,糸,いと,ito,thread,noun; suffix,1311450
+N4,以内,いない,inai,within,noun; suffix; adverb,1155180
+N4,田舎,いなか,inaka,countryside,noun,1442750
+N4,祈る,いのる,inoru,to pray,godan verb,1222770
+N4,,いらっしゃる,irassharu,"(respectful) to be,to come or to go",godan verb,1000940
+N4,植える,うえる,ueru,"to plant,to grow",ichidan verb,1357250
+N4,伺う,うかがう,ukagau,to visit,godan verb,1305700
+N4,受付,うけつけ,uketsuke,receipt,noun,1588060
+N4,受ける,うける,ukeru,to take a lesson or test,ichidan verb,1329590
+N4,動く,うごく,ugoku,to move,godan verb,1451210
+N4,嘘,うそ,uso,a lie,noun; no-adjective,1172400
+N4,内,うち,uchi,within,noun; adverb,1457730
+N4,打つ,うつ,utsu,to hit,godan verb,1408810
+N4,美しい,うつくしい,utsukushii,beautiful,i-adjective,1486360
+N4,写す,うつす,utsusu,to copy or photograph,godan verb,1588320
+N4,移る,うつる,utsuru,to move house or transfer,godan verb,1158210
+N4,腕,うで,ude,arm,noun,1562850
+N4,上手い,うまい,umai,delicious,i-adjective,1310460
+N4,裏,うら,ura,reverse side,noun,1550190
+N4,売り場,うりば,uriba,place where things are sold,noun,1588550
+N4,,うれしい,ureshii,glad,i-adjective,1219510
+N4,,うん,un,(informal) yes,interjection,1001090
+N4,運転,うんてん,unten,to drive,noun; suru verb,1172830
+N4,運転手,うんてんしゅ,untenshu,driver,noun,1172870
+N4,運動,うんどう,undou,to exercise,noun; suru verb,1172910
+N4,,エスカレーター,esukareetaa,escalator,noun,1028580
+N4,枝,えだ,eda,"branch, twig",noun,1310530
+N4,選ぶ,えらぶ,erabu,to choose,godan verb,1588730
+N4,遠慮,えんりょ,enryo,"to be reserved, to be restrained",noun; suru verb,1178450
+N4,,おいでになる,oideninaru,(respectful) to be,expression; godan verb,1001180
+N4,お祝い,おいわい,oiwai,congratulation,noun,1612770
+N4,,オートバイ,ootobai,motorcycle,noun,1032030
+N4,,おかげ,okage,owing to,noun,1001640
+N4,,おかしい,okashii,strange or funny,i-adjective,1190860
+N4,億,おく,oku,one hundred million,number,1182620
+N4,屋上,おくじょう,okujou,rooftop,noun,1182710
+N4,贈り物,おくりもの,okurimono,gift,noun,1589030
+N4,送る,おくる,okuru,to send,godan verb,1402730
+N4,遅れる,おくれる,okureru,to be late,ichidan verb,1589040
+N4,起す,おこす,okosu,to wake,godan verb,1223660
+N4,行う,おこなう,okonau,to do,godan verb,1589060
+N4,怒る,おこる,okoru,"to get angry,to be angry",godan verb,1445690
+N4,押し入れ,おしいれ,oshiire,closet,noun,1589110
+N4,お嬢さん,おじょうさん,ojousan,young lady,noun,1002170
+N4,お宅,おたく,otaku,(polite) your house,noun,1002400
+N4,落る,おちる,ochiru,to fall or drop,ichidan verb,1548550
+N4,,おっしゃる,ossharu,(respectful) to say,godan verb,1238840
+N4,夫,おっと,otto,husband,noun,1496480
+N4,,おつり,otsuri,"change from purchase, balance",noun,1270550
+N4,音,おと,oto,"sound,note",noun,1576900
+N4,落す,おとす,otosu,to drop,godan verb,1589260
+N4,踊り,おどり,odori,a dance,noun,1546880
+N4,踊る,おどる,odoru,to dance,godan verb,1538440
+N4,驚く,おどろく,odoroku,to be surprised,godan verb,1238680
+N4,お祭り,おまつり,omatsuri,festival,noun,1604135
+N4,お見舞い,おみまい,omimai,"calling on someone who is ill,enquiry",noun,1001870
+N4,お土産,おみやげ,omiyage,souvenir,noun,1002500
+N4,思い出す,おもいだす,omoidasu,to remember,godan verb,1309260
+N4,思う,おもう,omou,"to think,to feel",godan verb,1589350
+N4,,おもちゃ,omocha,toy,noun,1217070
+N4,表,おもて,omote,the front,noun,1489340
+N4,親,おや,oya,parents,noun,1365040
+N4,下りる,おりる,oriru,to get off,ichidan verb,1589500
+N4,折る,おる,oru,to break or to fold,godan verb,1385910
+N4,お礼,おれい,orei,expression of gratitude,noun,1270810
+N4,折れる,おれる,oreru,to break or be folded,ichidan verb,1385920
+N4,終わり,おわり,owari,the end,noun,1589590
+N4,,カーテン,kaaten,curtain,noun,1036290
+N4,海岸,かいがん,kaigan,coast,noun,1201280
+N4,会議,かいぎ,kaigi,meeting,noun; suru verb,1198360
+N4,会議室,かいぎしつ,kaigishitsu,meeting room,noun,1198380
+N4,会場,かいじょう,kaijou,assembly hall or meeting place,noun,1198660
+N4,会話,かいわ,kaiwa,conversation,noun; suru verb,1198880
+N4,帰り,かえり,kaeri,return,noun,1221250
+N4,変える,かえる,kaeru,to change,ichidan verb,1510650
+N4,科学,かがく,kagaku,science,noun,1192700
+N4,鏡,かがみ,kagami,mirror,noun,1238550
+N4,飾る,かざる,kazaru,to decorate,godan verb,1357210
+N4,火事,かじ,kaji,fire,noun,1193950
+N4,,ガス,gasu,petrol,noun,1040060
+N4,,ガソリン,gasorin,petrol,noun,1040250
+N4,,ガソリンスタンド,gasorinsutando,petrol station,noun,1040260
+N4,堅い,かたい,katai,hard,i-adjective,1257110
+N4,硬い,かたい,katai,hard,i-adjective,1257110
+N4,固い,かたい,katai,hard,i-adjective,1257110
+N4,形,かたち,katachi,shape,noun,1250220
+N4,片付ける,かたづける,katazukeru,to tidy up,ichidan verb,1511790
+N4,課長,かちょう,kachou,section manager,noun,1195840
+N4,勝つ,かつ,katsu,to win,godan verb,1346150
+N4,格好,かっこう,kakkou,appearance,noun,1590480
+N4,家内,かない,kanai,housewife,noun,1192420
+N4,悲しい,かなしい,kanashii,sad,i-adjective,1483190
+N4,必ず,かならず,kanarazu,"certainly,necessarily",adverb,1487400
+N4,お金持ち,おかねもち,okanemochi,rich man,noun,2429350
+N4,金持ち,かねもち,kanemochi,rich man,noun,1242970
+N4,彼女,かのじょ,kanojo,"she,girlfriend",pronoun,1483150
+N4,壁,かべ,kabe,wall,noun,1509290
+N4,,かまう,kamau,to mind,godan verb,1279680
+N4,髪,かみ,kami,hair,noun,1477950
+N4,噛む,かむ,kamu,"to bite,to chew",godan verb,1209240
+N4,通う,かよう,kayou,to commute,godan verb,1432850
+N4,,ガラス,garasu,a glass pane,noun,1040380
+N4,彼,かれ,kare,"he,boyfriend",pronoun,1483070
+N4,彼ら,かれら,karera,they,pronoun,1483090
+N4,乾く,かわく,kawaku,to get dry,godan verb,1209650
+N4,代わり,かわり,kawari,"substitute,alternate",noun; no-adjective,1590770
+N4,変わる,かわる,kawaru,to change,godan verb,1510790
+N4,考える,かんがえる,kangaeru,to consider,ichidan verb,1281020
+N4,関係,かんけい,kankei,relationship,noun; suru verb,1215810
+N4,看護婦,かんごふ,kangofu,female nurse,noun,1213870
+N4,簡単,かんたん,kantan,simple,na-adjective; noun,1214330
+N4,気,き,ki,"spirit,mood",noun,1221520
+N4,機会,きかい,kikai,opportunity,noun,1220800
+N4,危険,きけん,kiken,danger,noun; na-adjective,1218560
+N4,聞こえる,きこえる,kikoeru,to be heard,ichidan verb,1591150
+N4,汽車,きしゃ,kisha,steam train,noun,1222700
+N4,技術,ぎじゅつ,gijutsu,"art,technology,skill",noun,1225130
+N4,季節,きせつ,kisetsu,season,noun; no-adjective,1222840
+N4,規則,きそく,kisoku,regulations,noun,1223021
+N4,,きっと,kitto,surely,adverb,1003430
+N4,絹,きぬ,kinu,silk,noun,1258710
+N4,厳しい,きびしい,kibishii,strict,i-adjective,1262530
+N4,気分,きぶん,kibun,mood,noun,1222590
+N4,決る,きまる,kimaru,to be decided,godan verb,1591420
+N4,君,きみ,kimi,(informal) You (used by men towards women),pronoun,1247250
+N4,決める,きめる,kimeru,to decide,ichidan verb,1254180
+N4,気持ち,きもち,kimochi,"feeling,mood",noun,1591430
+N4,着物,きもの,kimono,kimono,noun,1423240
+N4,客,きゃく,kyaku,"guest,customer",noun,1226630
+N4,急,きゅう,kyuu,"urgent, steep",na-adjective,1228560
+N4,急行,きゅうこう,kyuukou,"speedy, express",noun; suru verb; no-adjective,1228690
+N4,教育,きょういく,kyouiku,education,noun; suru verb,1236950
+N4,教会,きょうかい,kyoukai,church,noun,1237030
+N4,競争,きょうそう,kyousou,competition,noun; suru verb,1234140
+N4,興味,きょうみ,kyoumi,an interest,noun,1238410
+N4,近所,きんじょ,kinjo,neighbourhood,noun; no-adjective,1242350
+N4,具合,ぐあい,guai,"condition,health",noun,1592500
+N4,空気,くうき,kuuki,"air,atmosphere",noun,1245470
+N4,空港,くうこう,kuukou,airport,noun,1245570
+N4,草,くさ,kusa,grass,noun,1401910
+N4,,くださる,kudasaru,(respectful) to give,godan verb,1184280
+N4,首,くび,kubi,neck,noun,1592270
+N4,雲,くも,kumo,cloud,noun,1173100
+N4,比べる,くらべる,kuraberu,to compare,ichidan verb,1483540
+N4,呉れる,くれる,kureru,to give,ichidan verb,1269130
+N4,暮れる,くれる,kureru,"to get dark,to come to an end",ichidan verb,1514960
+N4,君,くん,kun,suffix for familiar young male,suffix,1247260
+N4,毛,け,ke,hair or fur,noun,1533820
+N4,計画,けいかく,keikaku,to plan,noun; suru verb,1252090
+N4,経験,けいけん,keiken,to experience,noun; suru verb,1251270
+N4,経済,けいざい,keizai,"finance,economy",noun,1251320
+N4,警察,けいさつ,keisatsu,police,noun,1252390
+N4,,ケーキ,keeki,cake,noun,1047860
+N4,怪我,けが,kega,to injure,noun; suru verb,1200220
+N4,景色,けしき,keshiki,"scene,landscape",noun,1250870
+N4,消しゴム,けしゴム,keshigomu,eraser,noun,1350080
+N4,下宿,げしゅく,geshuku,lodging,noun; suru verb,1185290
+N4,決して,けっして,kesshite,never,adverb,1254130
+N4,,けれど,keredo,however,conjunction; particle,2853889
+N4,,けれども,keredomo,however,conjunction; particle,2853889
+N4,原因,げんいん,gen'in,"cause,source",noun; suru verb,1261190
+N4,喧嘩,けんか,kenka,to quarrel,noun; suru verb,1257040
+N4,研究,けんきゅう,kenkyuu,research,noun; suru verb,1258520
+N4,研究室,けんきゅうしつ,kenkyuushitsu,"study room,laboratory",noun,1258570
+N4,見物,けんぶつ,kenbutsu,sightseeing,noun; suru verb,1260000
+N4,子,こ,ko,child,noun; suffix,1307770
+N4,斯う,こう,kou,this way,adverb,1004310
+N4,郊外,こうがい,kougai,outskirts,noun,1282490
+N4,講義,こうぎ,kougi,lecture,noun; suru verb,1282260
+N4,工業,こうぎょう,kougyou,the manufacturing industry,noun,1278040
+N4,高校,こうこう,koukou,high school,noun,1283500
+N4,高校生,こうこうせい,koukousei,high school student,noun,1283510
+N4,工場,こうじょう,koujou,factory,noun,1578700
+N4,校長,こうちょう,kouchou,headmaster,noun,1279590
+N4,交通,こうつう,koutsuu,"traffic,transportation",noun; suru verb,1272280
+N4,講堂,こうどう,koudou,auditorium,noun,1282340
+N4,高等学校,こうとうがっこう,koutougakkou,high school,noun,1283860
+N4,公務員,こうむいん,koumuin,government worker,noun,1274820
+N4,国際,こくさい,kokusai,international,no-adjective; noun,1286400
+N4,心,こころ,kokoro,"core,heart",noun,1360480
+N4,御主人,ごしゅじん,goshujin,(honorable) your husband,noun,1270390
+N4,故障,こしょう,koshou,to break-down,noun; suru verb,1267180
+N4,ご存じ,ごぞんじ,gozonji,"knowing,acquaintance",noun,1593570
+N4,答,こたえ,kotae,response,noun,1449530
+N4,,ごちそう,gochisou,a feast,noun; suru verb,1593590
+N4,,こと,koto,"thing,matter",particle,2524270
+N4,小鳥,ことり,kotori,small bird,noun,1348530
+N4,,このあいだ,konoaida,"the other day,recently",noun; adverb,1004690
+N4,,このごろ,konogoro,"these days,nowadays",adverb; noun,1004710
+N4,細かい,こまかい,komakai,"small, fine",i-adjective,1295530
+N4,塵,ごみ,gomi,rubbish,noun,1369900
+N4,込む,こむ,komu,to be crowded,godan verb,1593410
+N4,米,こめ,kome,uncooked rice,noun,1508750
+N4,,ごらんになる,goranninaru,(respectful) to see,expression; godan verb,2217040
+N4,,これから,korekara,after this,expression,1004790
+N4,怖い,こわい,kowai,frightening,i-adjective,1593480
+N4,壊す,こわす,kowasu,to break,godan verb,1199890
+N4,壊れる,こわれる,kowareru,to be broken,ichidan verb,1199900
+N4,,コンサート,konsaato,concert,noun,1051970
+N4,今度,こんど,kondo,"now,next time",noun; adverb,1289370
+N4,,コンピュータ,konpyuuta,computer,noun,1053350
+N4,,コンピューター,konpyuutaa,computer,noun,1053350
+N4,今夜,こんや,kon'ya,tonight,noun; adverb,1289520
+N4,最近,さいきん,saikin,"latest,nowadays",noun; no-adjective; adverb,1293780
+N4,最後,さいご,saigo,"last,end",noun,1293810
+N4,最初,さいしょ,saisho,"beginning,first",no-adjective; noun; adverb,1293990
+N4,坂,さか,saka,"slope,hill",noun,1297110
+N4,探す,さがす,sagasu,to look for,godan verb,1593670
+N4,下る,さがる,sagaru,"to get down,to descend",godan verb,1184160
+N4,盛ん,さかん,sakan,"popularity,prosperous",na-adjective,1379750
+N4,下げる,さげる,sageru,"to hang,to lower,to move back",ichidan verb,1184170
+N4,差し上げる,さしあげる,sashiageru,(polite) to give,ichidan verb,1291270
+N4,先,さっき,sakki,some time ago,noun; adverb,1005180
+N4,寂しい,さびしい,sabishii,lonely,i-adjective,1579720
+N4,さ来月,さらいげつ,saraigetsu,the month after next,noun; adverb,1293640
+N4,さ来週,さらいしゅう,saraishuu,the week after next,noun; adverb,1293650
+N4,,サラダ,sarada,salad,noun,1057850
+N4,騒ぐ,さわぐ,sawagu,"to make noise,to be excited",godan verb,1403040
+N4,触る,さわる,sawaru,to touch,godan verb,1357980
+N4,産業,さんぎょう,sangyou,industry,noun,1303770
+N4,,サンダル,sandaru,sandal,noun,1058480
+N4,,サンドイッチ,sandoitchi,sandwich,noun,1058580
+N4,残念,ざんねん,zannen,disappointment,na-adjective; noun,1304680
+N4,市,し,shi,city,noun; suffix,1308090
+N4,字,じ,ji,character,noun,1315130
+N4,試合,しあい,shiai,"match,game",noun; suru verb,1312420
+N4,仕方,しかた,shikata,method,noun,1594110
+N4,然る,しかる,shikaru,a particular,pre-noun adjective,1394730
+N4,試験,しけん,shiken,examination,noun; suru verb,1312350
+N4,事故,じこ,jiko,accident,noun,1313850
+N4,地震,じしん,jishin,earthquake,noun,1421210
+N4,時代,じだい,jidai,era,noun,1316300
+N4,下着,したぎ,shitagi,underwear,noun,1185930
+N4,支度,したく,shitaku,to prepare,noun; suru verb,1310260
+N4,,しっかり,shikkari,"firmly,steadily",adverb; suru verb,1594400
+N4,失敗,しっぱい,shippai,"failure,mistake",noun; suru verb,1320140
+N4,辞典,じてん,jiten,dictionary,noun,1595270
+N4,品物,しなもの,shinamono,goods,noun,1490670
+N4,,しばらく,shibaraku,little while,adverb; suru verb,1304420
+N4,島,しま,shima,island,noun,1446760
+N4,市民,しみん,shimin,citizen,noun,1308690
+N4,事務所,じむしょ,jimusho,office,noun,1314400
+N4,社会,しゃかい,shakai,"society,public",noun,1322700
+N4,社長,しゃちょう,shachou,company president,noun,1322920
+N4,,じゃま,jama,"hindrance,intrusion",noun; na-adjective; suru verb,1323500
+N4,,ジャム,jamu,jam,noun,1065680
+N4,自由,じゆう,jiyuu,freedom,noun; na-adjective,1318720
+N4,習慣,しゅうかん,shuukan,"custom,manners",noun,1333090
+N4,住所,じゅうしょ,juusho,"an address,a residence",noun,1334080
+N4,柔道,じゅうどう,juudou,judo,noun,1335440
+N4,十分,じゅうぶん,juubun,enough,na-adjective,1335080
+N4,出席,しゅっせき,shusseki,to attend,noun; suru verb,1339460
+N4,出発,しゅっぱつ,shuppatsu,to depart,noun; suru verb,1340000
+N4,趣味,しゅみ,shumi,hobby,noun,1329000
+N4,準備,じゅんび,junbi,to prepare,noun; suru verb,1341670
+N4,紹介,しょうかい,shoukai,introduction,noun; suru verb,1351430
+N4,小学校,しょうがっこう,shougakkou,elementary school,noun,1347870
+N4,小説,しょうせつ,shousetsu,novel,noun,1348430
+N4,招待,しょうたい,shoutai,to invite,noun; suru verb,1349610
+N4,承知,しょうち,shouchi,to consent,noun; suru verb,1349480
+N4,将来,しょうらい,shourai,"future,prospects",noun; adverb,1347710
+N4,食事,しょくじ,shokuji,to have a meal,noun; suru verb,1358490
+N4,食料品,しょくりょうひん,shokuryouhin,groceries,noun,1358680
+N4,女性,じょせい,josei,woman,noun; no-adjective,1345250
+N4,知らせる,しらせる,shiraseru,to notify,ichidan verb,1420410
+N4,調べる,しらべる,shiraberu,to investigate,ichidan verb,1429060
+N4,人口,じんこう,jinkou,population,noun,1367300
+N4,神社,じんじゃ,jinja,Shinto shrine,noun,1364670
+N4,親切,しんせつ,shinsetsu,kindness,na-adjective; noun,1365250
+N4,心配,しんぱい,shinpai,to worry,noun; suru verb; na-adjective,1360930
+N4,新聞社,しんぶんしゃ,shinbunsha,newspaper company,noun,1362400
+N4,水泳,すいえい,suiei,swimming,noun; suru verb,1371320
+N4,水道,すいどう,suidou,water supply,noun,1371920
+N4,,ずいぶん,zuibun,extremely,adverb,1372800
+N4,数学,すうがく,suugaku,"mathematics,arithmetic",noun,1372980
+N4,,スーツ,suutsu,suit,noun,1066680
+N4,,スーツケース,suutsukeesu,suitcase,noun,1066690
+N4,過ぎる,すぎる,sugiru,to exceed,ichidan verb,1195970
+N4,空く,すく,suku,to become empty,godan verb,1586265
+N4,,スクリーン,sukuriin,screen,noun,1068550
+N4,凄い,すごい,sugoi,terrific,i-adjective,1374550
+N4,進む,すすむ,susumu,to make progress,godan verb,1365980
+N4,,すっかり,sukkari,completely,adverb,1006110
+N4,,すっと,sutto,"straight,all of a sudden",adverb; suru verb,1006140
+N4,,ステーキ,suteeki,steak,noun,1070280
+N4,捨てる,すてる,suteru,to throw away,ichidan verb,1322320
+N4,,ステレオ,sutereo,stereo,noun,1070650
+N4,砂,すな,suna,sand,noun,1291500
+N4,,すばらしい,subarashii,wonderful,i-adjective,1397300
+N4,滑る,すべる,suberu,"to slide,to slip",godan verb,1208640
+N4,隅,すみ,sumi,"corner,nook",noun; suffix,1246440
+N4,済む,すむ,sumu,to finish,godan verb,1295070
+N4,掏摸,すり,suri,pickpocket,noun,1567450
+N4,,すると,suruto,then,conjunction,1006280
+N4,生活,せいかつ,seikatsu,to live,noun; suru verb,1378860
+N4,生産,せいさん,seisan,to produce,noun; suru verb,1378990
+N4,政治,せいじ,seiji,"politics,government",noun,1375970
+N4,西洋,せいよう,seiyou,western countries,noun,1381100
+N4,世界,せかい,sekai,the world,noun,1373860
+N4,席,せき,seki,seat,noun,1382250
+N4,説明,せつめい,setsumei,explanation,noun; suru verb,1386460
+N4,背中,せなか,senaka,back of the body,noun,1472800
+N4,,ぜひ,zehi,without fail,adverb,1374530
+N4,世話,せわ,sewa,to look after,noun; suru verb,1374300
+N4,線,せん,sen,line,noun; suffix,1391780
+N4,全然,ぜんぜん,zenzen,not entirely (used in a negative sentence),adverb,1395620
+N4,戦争,せんそう,sensou,war,noun; suru verb,1390360
+N4,先輩,せんぱい,senpai,senior,noun; suffix,1388410
+N4,,そう,sou,really,auxiliary; na-adjective,1006610
+N4,相談,そうだん,soudan,to discuss,noun; suru verb,1401210
+N4,育てる,そだてる,sodateru,"to rear,to bring up",ichidan verb,1160570
+N4,卒業,そつぎょう,sotsugyou,graduation,noun; suru verb,1405890
+N4,祖父,そふ,sofu,grandfather,noun,1396840
+N4,,ソフト,sofuto,soft,na-adjective; no-adjective,1075500
+N4,祖母,そぼ,sobo,grandmother,noun,1396860
+N4,,それで,sorede,because of that,conjunction,1007000
+N4,,それに,soreni,moreover,conjunction,1007040
+N4,,それほど,sorehodo,to that extent,adverb,1007060
+N4,,そろそろ,sorosoro,"gradually,soon",adverb,1345605
+N4,,そんな,sonna,that sort of,pre-noun adjective,1007130
+N4,,そんなに,sonnani,"so much,like that",adverb,2008740
+N4,退院,たいいん,taiin,to leave hospital,noun; suru verb,1411300
+N4,大学生,だいがくせい,daigakusei,university student,noun,1413260
+N4,大事,だいじ,daiji,"important,valuable,serious matter",na-adjective,1413940
+N4,大体,だいたい,daitai,generally,adverb,1414470
+N4,大抵,たいてい,taitei,usually,na-adjective; adverb; noun,1414580
+N4,,タイプ,taipu,"type,style",noun,1075940
+N4,大分,だいぶ,daibu,greatly,adverb,1414920
+N4,台風,たいふう,taifuu,typhoon,noun,1596780
+N4,倒れる,たおれる,taoreru,to break down,ichidan verb,1445790
+N4,,だから,dakara,"so,therefore",conjunction,1007310
+N4,確か,たしか,tashika,definite,na-adjective,1596930
+N4,足す,たす,tasu,to add a number,godan verb,1404700
+N4,訪ねる,たずねる,tazuneru,to visit,ichidan verb,1518070
+N4,尋ねる,たずねる,tazuneru,to ask,ichidan verb,1369940
+N4,正しい,ただしい,tadashii,correct,i-adjective,1376600
+N4,畳,たたみ,tatami,Japanese straw mat,noun,1356750
+N4,立てる,たてる,tateru,to stand something up,ichidan verb,1551530
+N4,建てる,たてる,tateru,to build,ichidan verb,1257330
+N4,例えば,たとえば,tatoeba,for example,adverb,1556370
+N4,棚,たな,tana,shelves,noun,1416700
+N4,楽しみ,たのしみ,tanoshimi,joy,noun; na-adjective,1207250
+N4,楽む,たのしむ,tanoshimu,to enjoy oneself,godan verb,1207270
+N4,,たまに,tamani,occasionally,adverb,1634500
+N4,為,ため,tame,in order to,noun; adverb,1157080
+N4,,だめ,dame,no good,na-adjective; noun,1409110
+N4,足りる,たりる,tariru,to be enough,ichidan verb,1404740
+N4,男性,だんせい,dansei,male,noun; no-adjective,1420160
+N4,暖房,だんぼう,danbou,heating,noun; suru verb,1419860
+N4,血,ち,chi,blood,noun,1255060
+N4,,チェック,chekku,to check,noun; no-adjective,1077550
+N4,力,ちから,chikara,"strength,power",noun,1554820
+N4,,ちっとも,chittomo,not at all (used with a negative verb),adverb,1007560
+N4,,ちゃん,chan,suffix for familiar female person,suffix,1007660
+N4,注意,ちゅうい,chuui,caution,noun; suru verb,1426530
+N4,中学校,ちゅうがっこう,chuugakkou,"junior high school,middle school",noun,1423650
+N4,注射,ちゅうしゃ,chuusha,injection,noun; suru verb,1426590
+N4,駐車場,ちゅうしゃじょう,chuushajou,parking lot,noun,1426920
+N4,地理,ちり,chiri,geography,noun,1421540
+N4,捕まえる,つかまえる,tsukamaeru,to seize,ichidan verb,1597780
+N4,月,つき,tsuki,moon,noun,1255430
+N4,付く,つく,tsuku,to be attached,godan verb,1495740
+N4,漬ける,つける,tsukeru,"to soak,to pickle",ichidan verb,1433680
+N4,都合,つごう,tsugou,"circumstances,convenience",noun,1444980
+N4,伝える,つたえる,tsutaeru,to report,ichidan verb,1441870
+N4,続く,つづく,tsuzuku,to be continued,godan verb,1405790
+N4,続ける,つづける,tsuzukeru,to continue,ichidan verb,1405800
+N4,包む,つつむ,tsutsumu,to wrap,godan verb,1584060
+N4,妻,つま,tsuma,(humble) wife,noun,1294330
+N4,積もり,つもり,tsumori,intention,noun,1382980
+N4,釣る,つる,tsuru,to fish,godan verb,1434120
+N4,連れる,つれる,tsureru,to lead,ichidan verb,1559290
+N4,丁寧,ていねい,teinei,polite,na-adjective; noun,1427360
+N4,,テキスト,tekisuto,"text,text book",noun,1079290
+N4,適当,てきとう,tekitou,suitability,na-adjective; noun,1437450
+N4,,できるだけ,dekirudake,as much as possible,expression; adverb; no-adjective,1340460
+N4,手伝う,てつだう,tetsudau,to assist,godan verb,1328190
+N4,,テニス,tenisu,tennis,noun,1080000
+N4,手袋,てぶくろ,tebukuro,glove,noun,1328090
+N4,寺,てら,tera,temple,noun,1315240
+N4,点,てん,ten,"point,dot",noun,1441390
+N4,店員,てんいん,ten'in,shop assistant,noun,1440670
+N4,天気予報,てんきよほう,tenkiyohou,weather forecast,noun,1438770
+N4,電灯,でんとう,dentou,electric light,noun,1443660
+N4,電報,でんぽう,denpou,telegram,noun,1443760
+N4,展覧会,てんらんかい,tenrankai,exhibition,noun,1440660
+N4,都,と,to,metropolitan,noun,1621470
+N4,道具,どうぐ,dougu,"tool,means",noun,1454180
+N4,到頭,とうとう,toutou,"finally, after all",adverb,1449890
+N4,動物園,どうぶつえん,doubutsuen,zoo,noun,1451490
+N4,遠く,とおく,tooku,distant,noun; adverb; no-adjective,1177820
+N4,通る,とおる,tooru,to go through,godan verb,1433030
+N4,特に,とくに,tokuni,"particularly,especially",adverb,1454670
+N4,特別,とくべつ,tokubetsu,special,na-adjective; no-adjective; adverb; noun,1455280
+N4,,とこや,tokoya,barber,noun,1349410
+N4,途中,とちゅう,tochuu,on the way,noun; adverb,1582200
+N4,特急,とっきゅう,tokkyuu,limited express train (faster than an express train),noun,1454750
+N4,届ける,とどける,todokeru,to reach,ichidan verb,1457210
+N4,泊まる,とまる,tomaru,to lodge at,godan verb,1474850
+N4,止める,とめる,tomeru,to stop something,ichidan verb,1310670
+N4,取り替える,とりかえる,torikaeru,to exchange,ichidan verb,1326830
+N4,泥棒,どろぼう,dorobou,thief,noun,1599340
+N4,,どんどん,dondon,more and more,adverb,1009320
+N4,直す,なおす,naosu,"to fix,to repair",godan verb,1599390
+N4,直る,なおる,naoru,"to be fixed,to be repaired",godan verb,2846390
+N4,治る,なおる,naoru,"to be cured,to heal",godan verb,1599400
+N4,中々,なかなか,nakanaka,considerably,adverb; na-adjective,1599420
+N4,泣く,なく,naku,to weep,godan verb,1229840
+N4,無くなる,なくなる,nakunaru,"to disappear,to get lost",godan verb,1529550
+N4,亡くなる,なくなる,nakunaru,to die,godan verb,1518540
+N4,投げる,なげる,nageru,to throw or cast away,ichidan verb,1447000
+N4,,なさる,nasaru,(respectful) to do,godan verb,1157090
+N4,鳴る,なる,naru,to sound,godan verb,1532910
+N4,,なるべく,narubeku,as much as possible,adverb,1375620
+N4,,なるほど,naruhodo,now I understand,interjection,1375820
+N4,慣れる,なれる,nareru,to grow accustomed to,ichidan verb,1212670
+N4,,におい,nioi,a smell,noun,1599760
+N4,苦い,にがい,nigai,bitter,i-adjective,1244310
+N4,二階建て,にかいだて,nikaidate,two storied,noun,1599800
+N4,逃げる,にげる,nigeru,to escape,ichidan verb,1450330
+N4,日記,にっき,nikki,journal,noun,1463930
+N4,入院,にゅういん,nyuuin,to hospitalise,noun; suru verb,1465720
+N4,入学,にゅうがく,nyuugaku,to enter school or university,noun; suru verb,1465850
+N4,似る,にる,niru,to be similar,ichidan verb,1314600
+N4,人形,にんぎょう,ningyou,"doll, figure",noun,1367120
+N4,盗む,ぬすむ,nusumu,to steal,godan verb,1448440
+N4,塗る,ぬる,nuru,"to paint,to plaster",godan verb,1444270
+N4,,ぬれる,nureru,to get wet,ichidan verb,1467620
+N4,,ねだん,nedan,price,noun,1600160
+N4,熱,ねつ,netsu,fever,noun,1467710
+N4,,ねっしん,nesshin,enthusiasm,na-adjective; noun,1467910
+N4,寝坊,ねぼう,nebou,sleeping in late,noun; suru verb; na-adjective; no-adjective,1360320
+N4,眠い,ねむい,nemui,sleepy,i-adjective,1529330
+N4,眠る,ねむる,nemuru,to sleep,godan verb,1529390
+N4,残る,のこる,nokoru,to remain,godan verb,1304510
+N4,喉,のど,nodo,throat,noun,1600280
+N4,乗り換える,のりかえる,norikaeru,to change between buses or trains,ichidan verb,1600470
+N4,乗り物,のりもの,norimono,vehicle,noun,1600530
+N4,葉,は,ha,leaf,noun,1546550
+N4,場合,ばあい,baai,situation,noun,1355810
+N4,,パート,paato,part time,noun,1100810
+N4,倍,ばい,bai,double,noun; no-adjective,1473230
+N4,拝見,はいけん,haiken,(humble) to look at,noun; suru verb,1472270
+N4,歯医者,はいしゃ,haisha,dentist,noun,1313080
+N4,運ぶ,はこぶ,hakobu,to transport,godan verb,1172660
+N4,始める,はじめる,hajimeru,to begin,ichidan verb,1307550
+N4,場所,ばしょ,basho,location,noun,1355850
+N4,筈,はず,hazu,it should be so,auxiliary,1476430
+N4,恥ずかしい,はずかしい,hazukashii,embarrassed,i-adjective,1421630
+N4,,パソコン,pasokon,personal computer,noun,1101570
+N4,発音,はつおん,hatsuon,pronunciation,noun; suru verb,1477170
+N4,,はっきり,hakkiri,clearly,adverb,1010150
+N4,花見,はなみ,hanami,cherry-blossom viewing,noun; suru verb,1194660
+N4,林,はやし,hayashi,"woods,forester",noun,1555440
+N4,払う,はらう,harau,to pay,godan verb,1501620
+N4,番組,ばんぐみ,bangumi,television or radio program,noun,1482340
+N4,反対,はんたい,hantai,opposition,noun; suru verb; no-adjective; na-adjective,1480670
+N4,,ハンドバッグ,handobaggu,handbag,noun,1096770
+N4,日,ひ,hi,"day, sun",noun,1463770
+N4,火,ひ,hi,fire,noun,1193610
+N4,,ピアノ,piano,piano,noun,1106400
+N4,冷える,ひえる,hieru,to grow cold,ichidan verb,1556630
+N4,光,ひかり,hikari,light,noun,1272780
+N4,光る,ひかる,hikaru,"to shine,to glitter",godan verb,1272820
+N4,引き出し,ひきだし,hikidashi,"drawer,drawing out",noun,1601650
+N4,引き出す,ひきだす,hikidasu,to withdraw,godan verb,1601660
+N4,髭,ひげ,hige,beard,noun,1601810
+N4,飛行場,ひこうじょう,hikoujou,airport,noun,1485520
+N4,久しぶり,ひさしぶり,hisashiburi,after a long time,no-adjective; na-adjective; noun,1227370
+N4,美術館,びじゅつかん,bijutsukan,art gallery,noun,1486460
+N4,非常に,ひじょうに,hijouni,extremely,adverb,1484930
+N4,,びっくり,bikkuri,to be surprised,suru verb; adverb,1226360
+N4,引っ越す,ひっこす,hikkosu,to move house,godan verb,1169340
+N4,必要,ひつよう,hitsuyou,necessary,na-adjective,1487660
+N4,,ひどい,hidoi,awful,i-adjective,1602060
+N4,開く,ひらく,hiraku,to open an event,godan verb,1202440
+N4,,ビル,biru,building or bill,noun,1106010
+N4,昼間,ひるま,hiruma,"daytime,during the day",noun; adverb,1581710
+N4,昼休み,ひるやすみ,hiruyasumi,noon break,noun; adverb,1426290
+N4,拾う,ひろう,hirou,"to pick up,to gather",godan verb,1332570
+N4,,ファックス,fuakkusu,fax,noun; suru verb,1108180
+N4,増える,ふえる,fueru,to increase,ichidan verb,1602440
+N4,深い,ふかい,fukai,deep,i-adjective,1362640
+N4,複雑,ふくざつ,fukuzatsu,"complexity,complication",na-adjective; noun,1501350
+N4,復習,ふくしゅう,fukushuu,revision,noun; suru verb,1500800
+N4,部長,ぶちょう,buchou,head of a section,noun,1499460
+N4,普通,ふつう,futsuu,"usually, or a train that stops at every station",no-adjective; na-adjective,1497190
+N4,葡萄,ぶどう,budou,grapes,noun,1499230
+N4,太る,ふとる,futoru,to become fat,godan verb,1408220
+N4,布団,ふとん,futon,"Japanese bedding, futon",noun,1496890
+N4,舟,ふね,fune,ship,noun,1602800
+N4,不便,ふべん,fuben,inconvenience,noun; na-adjective,1494860
+N4,踏む,ふむ,fumu,to step on,godan verb,1450270
+N4,降り出す,ふりだす,furidasu,to start to rain,godan verb,1282770
+N4,,プレゼント,purezento,present,noun; suru verb,1116840
+N4,文化,ぶんか,bunka,culture,noun,1505120
+N4,文学,ぶんがく,bungaku,literature,noun,1505190
+N4,文法,ぶんぽう,bunpou,grammar,noun,1505600
+N4,別,べつ,betsu,different,noun,1509430
+N4,,ベル,beru,bell,noun,1120010
+N4,変,へん,hen,strange,na-adjective,1510640
+N4,返事,へんじ,henji,reply,noun; suru verb,1512220
+N4,貿易,ぼうえき,boueki,trade,noun; suru verb,1520120
+N4,放送,ほうそう,housou,to broadcast,noun; suru verb,1516750
+N4,法律,ほうりつ,houritsu,law,noun,1517480
+N4,僕,ぼく,boku,I (used by males),pronoun,1521400
+N4,星,ほし,hoshi,star,noun,1376310
+N4,程,ほど,hodo,extent,noun; adverb,1436510
+N4,,ほとんど,hotondo,mostly,adverb,1522050
+N4,,ほめる,homeru,to praise,ichidan verb,1603550
+N4,翻訳,ほんやく,hon'yaku,translation,noun; suru verb,1523400
+N4,参る,まいる,mairu,"(humble) to go,to come",godan verb,1302070
+N4,負ける,まける,makeru,to lose,ichidan verb,1497980
+N4,,まじめ,majime,serious,na-adjective; noun,1364360
+N4,先ず,まず,mazu,first of all,adverb,1387240
+N4,,または,mataha,"or,otherwise",conjunction,1524990
+N4,間違える,まちがえる,machigaeru,to make a mistake,ichidan verb,1215330
+N4,間に合う,まにあう,maniau,to be in time for,godan verb,1215260
+N4,周り,まわり,mawari,surroundings,noun,1604290
+N4,回る,まわる,mawaru,to go around,godan verb,1604300
+N4,漫画,まんが,manga,comic,noun,1526920
+N4,真ん中,まんなか,mannaka,middle,noun,1604350
+N4,見える,みえる,mieru,to be in sight,ichidan verb,1259140
+N4,湖,みずうみ,mizuumi,lake,noun,1267280
+N4,味噌,みそ,miso,bean paste,noun,1527040
+N4,見つかる,みつかる,mitsukaru,to be discovered,godan verb,1604550
+N4,見つける,みつける,mitsukeru,to discover,ichidan verb,1604570
+N4,皆,みな,mina,everybody,noun; pronoun; adverb,1202150
+N4,港,みなと,minato,harbour,noun,1279990
+N4,向かう,むかう,mukau,to face,godan verb,1604800
+N4,迎える,むかえる,mukaeru,to go out to meet,ichidan verb,1253190
+N4,昔,むかし,mukashi,"olden days, former",noun; no-adjective; adverb,1382370
+N4,虫,むし,mushi,insect,noun,1426680
+N4,息子,むすこ,musuko,(humble) son,noun,1404390
+N4,娘,むすめ,musume,(humble) daughter,noun,1531190
+N4,無理,むり,muri,impossible,na-adjective; noun,1530970
+N4,召し上がる,めしあがる,meshiagaru,(polite) to eat,godan verb,1346370
+N4,珍しい,めずらしい,mezurashii,rare,i-adjective,1431850
+N4,申し上げる,もうしあげる,moushiageru,"(humble) to say,to tell",ichidan verb,1362950
+N4,申す,もうす,mousu,"(humble) to be called,to say",godan verb,1363090
+N4,,もうすぐ,mousugu,soon,expression; adverb,2015610
+N4,,もし,moshi,if,interjection,2607730
+N4,,もちろん,mochiron,of course,adverb,1535780
+N4,最も,もっとも,mottomo,extremely,adverb,1293700
+N4,戻る,もどる,modoru,to turn back,godan verb,1535880
+N4,木綿,もめん,momen,cotton,noun,1534870
+N4,,もらう,morau,to receive,godan verb,1535910
+N4,森,もり,mori,forest,noun,1362490
+N4,焼く,やく,yaku,"to bake,to grill",godan verb,1350600
+N4,約束,やくそく,yakusoku,promise,noun; suru verb,1538130
+N4,役に立つ,やくにたつ,yakunitatsu,to be helpful,expression; godan verb,1537980
+N4,焼ける,やける,yakeru,"to burn,to be roasted",ichidan verb,1350610
+N4,優しい,やさしい,yasashii,kind,i-adjective,1539040
+N4,痩せる,やせる,yaseru,to become thin,ichidan verb,1605510
+N4,,やっと,yatto,at last,adverb,1012800
+N4,,やはり,yahari,"as I thought,absolutely",adverb,2772770
+N4,,やっぱり,yappari,"as I thought,absolutely",adverb,1012810
+N4,止む,やむ,yamu,to stop,godan verb,1310640
+N4,止める,やめる,yameru,to stop,ichidan verb,1310680
+N4,柔らかい,やわらかい,yawarakai,soft,i-adjective,1605630
+N4,湯,ゆ,yu,hot water,noun,1448580
+N4,輸出,ゆしゅつ,yushutsu,to export,noun; suru verb,1538820
+N4,輸入,ゆにゅう,yunyuu,to import,noun; suru verb,1538870
+N4,指,ゆび,yubi,finger,noun,1309650
+N4,指輪,ゆびわ,yubiwa,finger ring,noun,1310050
+N4,夢,ゆめ,yume,dream,noun,1529410
+N4,揺れる,ゆれる,yureru,"to shake,to sway",ichidan verb,1545710
+N4,用,よう,you,use,noun,1546200
+N4,用意,ようい,youi,preparation,noun; suru verb,1546220
+N4,用事,ようじ,youji,things to do,noun,1546300
+N4,汚れる,よごれる,yogoreru,to get dirty,ichidan verb,1179005
+N4,予習,よしゅう,yoshuu,preparation for a lesson,noun; suru verb,1543070
+N4,予定,よてい,yotei,arrangement,noun; suru verb,1543240
+N4,予約,よやく,yoyaku,reservation,noun; suru verb,1543750
+N4,寄る,よる,yoru,to visit,godan verb,1219680
+N4,喜ぶ,よろこぶ,yorokobu,to be delighted,godan verb,1218760
+N4,,よろしい,yoroshii,"(respectful) OK,all right",i-adjective,1224880
+N4,理由,りゆう,riyuu,reason,noun,1550140
+N4,利用,りよう,riyou,utilization,noun; suru verb,1549660
+N4,両方,りょうほう,ryouhou,both sides,noun; no-adjective,1554010
+N4,旅館,りょかん,ryokan,Japanese hotel,noun,1553130
+N4,留守,るす,rusu,absence,noun; suru verb; no-adjective,1552760
+N4,冷房,れいぼう,reibou,air conditioning,noun; suru verb,1557290
+N4,歴史,れきし,rekishi,history,noun,1558050
+N4,,レジ,reji,register,noun,1145130
+N4,,レポート,repooto,report,noun; suru verb,1145990
+N4,,リポート,ripooto,report,noun; suru verb,1145990
+N4,連絡,れんらく,renraku,contact,noun; suru verb,1559900
+N4,,ワープロ,waapuro,word processor,noun,1148520
+N4,沸かす,わかす,wakasu,"to boil,to heat",godan verb,1501660
+N4,別れる,わかれる,wakareru,to separate,ichidan verb,1606590
+N4,沸く,わく,waku,"to boil, to grow hot,to get excited",godan verb,1606680
+N4,訳,わけ,wake,"meaning,reason",noun,1538330
+N4,忘れ物,わすれもの,wasuremono,lost article,noun,1519230
+N4,笑う,わらう,warau,"to laugh,to smile",godan verb,1351360
+N4,割合,わりあい,wariai,"rate,ratio,percentage",noun,1606810
+N4,割れる,われる,wareru,to break,ichidan verb,1208020
+N4,泳ぎ方,およぎかた,oyogikata,way of swimming,noun,2005990

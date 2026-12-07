@@ -1,0 +1,685 @@
+level,kanji,kana,romaji,meaning,pos,jmdict_seq
+N5,会う,あう,au,to meet,godan verb,1198180
+N5,青,あお,ao,blue,noun; no-adjective,1381380
+N5,青い,あおい,aoi,blue,i-adjective,1381390
+N5,赤,あか,aka,red,noun; no-adjective,2013900
+N5,赤い,あかい,akai,red,i-adjective,1383240
+N5,明い,あかるい,akarui,bright,i-adjective,1532350
+N5,秋,あき,aki,autumn,noun; adverb,1332650
+N5,開く,あく,aku,"to open, to become open",godan verb,1586270
+N5,開ける,あける,akeru,to open,ichidan verb,1202450
+N5,上げる,あげる,ageru,to give,ichidan verb,1352320
+N5,朝,あさ,asa,morning,noun; adverb,1428280
+N5,朝御飯,あさごはん,asagohan,breakfast,noun,1586330
+N5,,あさって,asatte,day after tomorrow,noun; adverb,1584640
+N5,足,あし,ashi,"foot, leg",noun,1404630
+N5,明日,あした,ashita,tomorrow,noun; adverb,1584660
+N5,,あそこ,asoko,over there,pronoun,1000320
+N5,遊ぶ,あそぶ,asobu,"to play, to make a visit",godan verb,1542160
+N5,暖かい,あたたかい,atatakai,warm,i-adjective,1586420
+N5,頭,あたま,atama,head,noun,1582310
+N5,新しい,あたらしい,atarashii,new,i-adjective,1361490
+N5,,あちら,achira,there,pronoun,1483185
+N5,暑い,あつい,atsui,hot,i-adjective,1343460
+N5,熱い,あつい,atsui,hot to the touch,i-adjective,1467720
+N5,厚い,あつい,atsui,"kind, deep, thick",i-adjective,1275320
+N5,,あっち,atchi,over there,pronoun,1483185
+N5,後,あと,ato,afterwards,noun; no-adjective,1269320
+N5,貴方,あなた,anata,you,pronoun,1223615
+N5,兄,あに,ani,(humble) older brother,noun,1249900
+N5,姉,あね,ane,(humble) older sister,noun,1307630
+N5,,あの,ano,um...,interjection,1000430
+N5,,アパート,apaato,apartment,noun,1017760
+N5,,あびる,abiru,"to bathe, to shower",ichidan verb,1547450
+N5,危ない,あぶない,abunai,dangerous,i-adjective,1218380
+N5,甘い,あまい,amai,sweet,i-adjective,1213400
+N5,,あまり,amari,not very,noun; no-adjective,1584930
+N5,雨,あめ,ame,rain,noun,1171900
+N5,飴,あめ,ame,candy,noun,1153520
+N5,洗う,あらう,arau,to wash,godan verb,1390930
+N5,有る,ある,aru,"to be,to have (used for inanimate objects)",godan verb,1296400
+N5,歩く,あるく,aruku,to walk,godan verb,1514320
+N5,,あれ,are,that,interjection,2847612
+N5,,いい,ii,good,i-adjective,2820690
+N5,良い,よい,yoi,good,i-adjective,1605820
+N5,,いいえ,iie,no,interjection,1583250
+N5,言う,いう,iu,to say,godan verb,1587040
+N5,家,いえ,ie,house,noun,1191730
+N5,,いかが,ikaga,how,adverb,2845606
+N5,行く,いく,iku,to go,godan verb,1578850
+N5,,いくつ,ikutsu,"how many?,how old?",adverb,1219960
+N5,,いくら,ikura,how much?,noun; adverb,1219980
+N5,池,いけ,ike,pond,noun,1421700
+N5,医者,いしゃ,isha,medical doctor,noun,1159980
+N5,,いす,isu,chair,noun,1157070
+N5,忙しい,いそがしい,isogashii,"busy, irritated",i-adjective,1519290
+N5,痛い,いたい,itai,painful,i-adjective,1432680
+N5,一,いち,ichi,one,number; prefix,1160790
+N5,一日,いちにち,ichinichi,first of the month,noun; adverb,1576260
+N5,,いちばん,ichiban,"best, first",noun; no-adjective,1165970
+N5,何時,いつ,itsu,when,pronoun,1188760
+N5,五日,いつか,itsuka,"five days, fifth day",noun,1268570
+N5,一緒,いっしょ,issho,together,noun,1163400
+N5,五つ,いつつ,itsutsu,five,number,1268070
+N5,,いつも,itsumo,always,adverb,1188890
+N5,犬,いぬ,inu,dog,noun,1258330
+N5,今,いま,ima,now,noun; no-adjective; adverb,1288850
+N5,意味,いみ,imi,meaning,noun; suru verb,1156800
+N5,妹,いもうと,imouto,(humble) younger sister,noun,1524590
+N5,嫌,いや,iya,unpleasant,na-adjective,1587610
+N5,入口,いりぐち,iriguchi,entrance,noun,1582820
+N5,居る,いる,iru,"to be, to have (used for people and animals)",ichidan verb,1577980
+N5,要る,いる,iru,to need,godan verb,1546640
+N5,入れる,いれる,ireru,to put in,ichidan verb,1465610
+N5,色,いろ,iro,colour,noun,1357600
+N5,,いろいろ,iroiro,various,na-adjective; no-adjective,1587850
+N5,上,うえ,ue,on top of,noun; no-adjective,1352130
+N5,後ろ,うしろ,ushiro,behind,noun; no-adjective,1269410
+N5,薄い,うすい,usui,"thin,weak",i-adjective,1475480
+N5,歌,うた,uta,song,noun,1193180
+N5,歌う,うたう,utau,to sing,godan verb,1588120
+N5,生まれる,うまれる,umareru,to be born,ichidan verb,1378690
+N5,海,うみ,umi,sea,noun,1201190
+N5,売る,うる,uru,to sell,godan verb,1473950
+N5,煩い,うるさい,urusai,"noisy, annoying",i-adjective,1481920
+N5,上着,うわぎ,uwagi,jacket,noun,1580340
+N5,絵,え,e,picture,noun,1202270
+N5,映画,えいが,eiga,movie,noun,1173720
+N5,映画館,えいがかん,eigakan,cinema,noun,1173750
+N5,英語,えいご,eigo,English language,noun,1174420
+N5,,ええ,ee,yes,interjection,1001140
+N5,駅,えき,eki,station,noun,1175140
+N5,,エレベーター,erebeetaa,elevator,noun,1030630
+N5,鉛筆,えんぴつ,enpitsu,pencil,noun,1178590
+N5,,おいしい,oishii,delicious,i-adjective,1486650
+N5,多い,おおい,ooi,many,i-adjective,1407460
+N5,大きい,おおきい,ookii,big,i-adjective,1588880
+N5,大きな,おおきな,ookina,big,pre-noun adjective,1412890
+N5,大勢,おおぜい,oozei,great number of people,noun; no-adjective,1414220
+N5,お母さん,おかあさん,okaasan,(honorable) mother,noun,1002650
+N5,お菓子,おかし,okashi,"sweets, candy",noun,1001710
+N5,お金,おかね,okane,money,noun,1001820
+N5,起きる,おきる,okiru,to get up,ichidan verb,1223640
+N5,置く,おく,oku,to put,godan verb,1421850
+N5,奥さん,おくさん,okusan,(honorable) wife,noun,1179330
+N5,お酒,おさけ,osake,"alcohol, rice wine",noun,1329015
+N5,お皿,おさら,osara,"plate, dish",noun,1299685
+N5,,おじいさん,ojiisan,"grandfather, male senior citizen",noun,1002320
+N5,教える,おしえる,oshieru,"to teach, to tell",ichidan verb,1236900
+N5,,おじさん,ojisan,"uncle, middle aged gentleman",noun,2261490
+N5,押す,おす,osu,"to push, to stamp something",godan verb,1180470
+N5,遅い,おそい,osoi,"late, slow",i-adjective,1421970
+N5,お茶,おちゃ,ocha,green tea,noun,1002430
+N5,お手洗い,おてあらい,otearai,bathroom,noun,1002100
+N5,お父さん,おとうさん,otousan,(honorable) father,noun,1002590
+N5,弟,おとうと,otouto,younger brother,noun,1581930
+N5,男,おとこ,otoko,Man,noun; prefix,1419990
+N5,男の子,おとこのこ,otokonoko,Boy,expression; noun,1420010
+N5,一昨日,おととい,ototoi,day before yesterday,noun; adverb,1576050
+N5,一昨年,おととし,ototoshi,year before last,noun; adverb,1576060
+N5,大人,おとな,otona,Adult,noun; no-adjective; na-adjective,1414170
+N5,,おなか,onaka,stomach,noun,1002610
+N5,同じ,おなじ,onaji,same,na-adjective,1451750
+N5,お兄さん,おにいさん,oniisan,(honorable) older brother,noun,1001830
+N5,お姉さん,おねえさん,oneesan,(honorable) older sister,noun,1001990
+N5,,おばあさん,obaasan,"grandmother, female senior-citizen",noun,1002330
+N5,伯母さん,おばさん,obasan,Aunt,noun,2261500
+N5,お風呂,おふろ,ofuro,Bath,noun,2220600
+N5,お弁当,おべんとう,obentou,boxed lunch,noun,1513065
+N5,覚える,おぼえる,oboeru,to remember,ichidan verb,1206050
+N5,,おまわりさん,omawarisan,friendly term for policeman,noun,1002120
+N5,重い,おもい,omoi,Heavy,i-adjective,1335750
+N5,,おもしろい,omoshiroi,Interesting,i-adjective,1533580
+N5,泳ぐ,およぐ,oyogu,to swim,godan verb,1174340
+N5,降りる,おりる,oriru,"to get off, to descend",ichidan verb,1589500
+N5,終る,おわる,owaru,to finish,godan verb,1589600
+N5,音楽,おんがく,ongaku,Music,noun,1183720
+N5,女,おんな,onna,Woman,noun; prefix,1344930
+N5,女の子,おんなのこ,onnanoko,Girl,expression; noun,1344970
+N5,外国,がいこく,gaikoku,foreign country,noun; no-adjective,1203620
+N5,外国人,がいこくじん,gaikokujin,Foreigner,noun,1203650
+N5,会社,かいしゃ,kaisha,Company,noun,1198550
+N5,階段,かいだん,kaidan,Stairs,noun,1203090
+N5,買い物,かいもの,kaimono,Shopping,noun; suru verb,1589730
+N5,買う,かう,kau,to buy,godan verb,1473740
+N5,返す,かえす,kaesu,to return something,godan verb,1512130
+N5,帰る,かえる,kaeru,to go back,godan verb,1221270
+N5,掛かる,かかる,kakaru,to take time or money,godan verb,1207590
+N5,鍵,かぎ,kagi,Key,noun,1260490
+N5,書く,かく,kaku,to write,godan verb,1343950
+N5,学生,がくせい,gakusei,Student,noun,1206900
+N5,掛ける,かける,kakeru,to call by phone,ichidan verb,1207610
+N5,傘,かさ,kasa,Umbrella,noun,1301940
+N5,貸す,かす,kasu,to lend,godan verb,1411160
+N5,風,かぜ,kaze,Wind,noun,1499720
+N5,風邪,かぜ,kaze,a cold,noun,1583720
+N5,家族,かぞく,kazoku,Family,noun,1192150
+N5,方,かた,kata,"person, way of doing",noun,1516925
+N5,学校,がっこう,gakkou,School,noun,1206730
+N5,,カップ,kappu,Cup,noun,1037670
+N5,家庭,かてい,katei,Household,noun,1192280
+N5,角,かど,kado,a corner,noun,1206110
+N5,鞄,かばん,kaban,"bag, basket",noun,1208910
+N5,花瓶,かびん,kabin,a vase,noun,1194870
+N5,紙,かみ,kami,paper,noun,1311530
+N5,,カメラ,kamera,camera,noun,1038350
+N5,火曜日,かようび,kayoubi,Tuesday,noun; adverb,1194290
+N5,辛い,からい,karai,Spicy,i-adjective,1365850
+N5,体,からだ,karada,Body,noun,1409140
+N5,借りる,かりる,kariru,to borrow,ichidan verb,1323560
+N5,軽い,かるい,karui,Light,i-adjective,1252560
+N5,,カレー,karee,Curry,noun,1039140
+N5,,カレンダー,karendaa,calendar,noun,1039220
+N5,川,かわ,kawa,River,noun,1390020
+N5,河,かわ,kawa,River,noun,1390020
+N5,,かわいい,kawaii,Cute,i-adjective,1577200
+N5,漢字,かんじ,kanji,Chinese character,noun,1213170
+N5,木,き,ki,"tree, wood",noun,1534520
+N5,黄色,きいろ,kiiro,yellow,noun; no-adjective; na-adjective,1576760
+N5,黄色い,きいろい,kiiroi,yellow,i-adjective,1182030
+N5,消える,きえる,kieru,to disappear,ichidan verb,1350040
+N5,聞く,きく,kiku,"to hear, to listen to, to ask",godan verb,1591110
+N5,北,きた,kita,North,noun,1520670
+N5,,ギター,gitaa,Guitar,noun,1042820
+N5,汚い,きたない,kitanai,Dirty,i-adjective,1178940
+N5,喫茶店,きっさてん,kissaten,coffee lounge,noun,1226440
+N5,切手,きって,kitte,postage stamp,noun,1385070
+N5,切符,きっぷ,kippu,Ticket,noun,1385170
+N5,昨日,きのう,kinou,Yesterday,noun; adverb,1579260
+N5,九,きゅう,kyuu,Nine,number,1578150
+N5,九,く,ku,Nine,number,1578150
+N5,牛肉,ぎゅうにく,gyuuniku,Beef,noun,1231580
+N5,牛乳,ぎゅうにゅう,gyuunyuu,Milk,noun,1231590
+N5,今日,きょう,kyou,Today,noun; adverb,1579110
+N5,教室,きょうしつ,kyoushitsu,Classroom,noun,1237150
+N5,兄弟,きょうだい,kyoudai,(humble) siblings,noun,1249960
+N5,去年,きょねん,kyonen,last year,noun; adverb,1231690
+N5,嫌い,きらい,kirai,Hate,na-adjective; noun,1257240
+N5,切る,きる,kiru,to cut,godan verb,1384830
+N5,着る,きる,kiru,to put on from the shoulders down,ichidan verb,1423000
+N5,,きれい,kirei,"pretty, clean",na-adjective,1591900
+N5,,キロ,kiro,Kilogram,prefix,1042610
+N5,,キログラム,kiroguramu,Kilogram,noun,1042620
+N5,,キロメートル,kiromeetoru,Kilometer,noun,1042650
+N5,銀行,ぎんこう,ginkou,Bank,noun,1243490
+N5,金曜日,きんようび,kin'youbi,Friday,noun; adverb,1243320
+N5,薬,くすり,kusuri,medicine,noun,1538160
+N5,,ください,kudasai,Please,expression,1184270
+N5,果物,くだもの,kudamono,Fruit,noun,1193060
+N5,口,くち,kuchi,"mouth, opening",noun,1275640
+N5,靴,くつ,kutsu,Shoes,noun,1246700
+N5,靴下,くつした,kutsushita,Socks,noun,1246740
+N5,国,くに,kuni,Country,noun,1592250
+N5,曇り,くもり,kumori,cloudy weather,noun,1592340
+N5,曇る,くもる,kumoru,"to become cloudy, to become dim",godan verb,1457560
+N5,暗い,くらい,kurai,Gloomy,i-adjective,1154330
+N5,,クラス,kurasu,Class,noun,1044070
+N5,,グラム,guramu,Gram,noun,1046810
+N5,来る,くる,kuru,to come,kuru verb,1547720
+N5,車,くるま,kuruma,"car, vehicle",noun,1323080
+N5,黒,くろ,kuro,Black,noun; no-adjective,1287410
+N5,黒い,くろい,kuroi,black,i-adjective,1287420
+N5,警官,けいかん,keikan,policeman,noun,1252330
+N5,今朝,けさ,kesa,this morning,noun; adverb,1579100
+N5,消す,けす,kesu,"to erase, to turn off power",godan verb,1350110
+N5,結構,けっこう,kekkou,"splendid, enough",na-adjective,1254760
+N5,結婚,けっこん,kekkon,Marriage,noun; suru verb,1254790
+N5,月曜日,げつようび,getsuyoubi,Monday,noun; adverb,1255890
+N5,玄関,げんかん,genkan,entry hall,noun,1263400
+N5,元気,げんき,genki,"health, vitality",na-adjective; noun,1260720
+N5,五,ご,go,Five,number,1268060
+N5,公園,こうえん,kouen,Park,noun,1273270
+N5,交差点,こうさてん,kousaten,intersection,noun,1592970
+N5,紅茶,こうちゃ,koucha,black tea,noun,1280770
+N5,交番,こうばん,kouban,police box,noun,1272500
+N5,声,こえ,koe,Voice,noun,1380440
+N5,,コート,kooto,"coat, tennis court",noun,1049000
+N5,,コーヒー,koohii,Coffee,noun,1049180
+N5,此処,ここ,koko,Here,pronoun,1288810
+N5,午後,ごご,gogo,afternoon,noun; adverb,1268990
+N5,九日,ここのか,kokonoka,"nine days, ninth day",noun,1243850
+N5,九つ,ここのつ,kokonotsu,Nine,number,1243600
+N5,午前,ごぜん,gozen,morning,noun; adverb,1269060
+N5,答える,こたえる,kotaeru,to answer,ichidan verb,1449540
+N5,,こちら,kochira,this person or way,pronoun,1004500
+N5,此方,こっち,kotchi,this person or way,pronoun,1004500
+N5,,コップ,koppu,a glass,noun,2846389
+N5,今年,ことし,kotoshi,this year,noun; adverb,1579130
+N5,言葉,ことば,kotoba,"word, language",noun,1264540
+N5,子供,こども,kodomo,Child,noun,1307850
+N5,此の,この,kono,This,pre-noun adjective,1582920
+N5,御飯,ごはん,gohan,"cooked rice, meal",noun,1270590
+N5,,コピー,kopii,to copy,noun; suru verb,1050590
+N5,困る,こまる,komaru,to be worried,godan verb,1289590
+N5,,これ,kore,This,interjection,2216120
+N5,今月,こんげつ,kongetsu,this month,noun; adverb,1289100
+N5,今週,こんしゅう,konshuu,this week,noun; adverb,1289220
+N5,,こんな,konna,Such,pre-noun adjective,1004880
+N5,今晩,こんばん,konban,this evening,noun; adverb,1289470
+N5,,さあ,saa,well…,interjection,1005110
+N5,財布,さいふ,saifu,Wallet,noun,1296970
+N5,魚,さかな,sakana,Fish,noun,1578010
+N5,先,さき,saki,"the future, previous",noun,1387210
+N5,咲く,さく,saku,to bloom,godan verb,1297210
+N5,作文,さくぶん,sakubun,"composition, writing",noun; suru verb,1297960
+N5,差す,さす,sasu,"to stretch out hands, to raise an umbrella",godan verb,1291330
+N5,雑誌,ざっし,zasshi,Magazine,noun,1299400
+N5,砂糖,さとう,satou,Sugar,noun,1291600
+N5,寒い,さむい,samui,Cold,i-adjective,1210360
+N5,さ来年,さらいねん,sarainen,year after next,noun; adverb,1293660
+N5,三,さん,san,Three,number,1579350
+N5,散歩,さんぽ,sanpo,to stroll,noun; suru verb,1303620
+N5,四,し,shi,Four,number,1579470
+N5,四,よん,yon,Four,number,1579470
+N5,塩,しお,shio,Salt,noun,1576630
+N5,然し,しかし,shikashi,However,conjunction,1505990
+N5,時間,じかん,jikan,Time,noun,1315920
+N5,仕事,しごと,shigoto,Job,noun; suru verb,1304970
+N5,辞書,じしょ,jisho,Dictionary,noun,1318970
+N5,静か,しずか,shizuka,Quiet,na-adjective,1381820
+N5,下,した,shita,Below,noun,1184140
+N5,七,しち,shichi,Seven,number,1319210
+N5,七,なな,nana,Seven,number,1319210
+N5,質問,しつもん,shitsumon,Question,noun; suru verb; no-adjective,1320760
+N5,自転車,じてんしゃ,jitensha,Bicycle,noun,1318290
+N5,自動車,じどうしゃ,jidousha,Automobile,noun,1318400
+N5,死ぬ,しぬ,shinu,to die,godan verb,1310730
+N5,字引,じびき,jibiki,Dictionary,noun,1315140
+N5,自分,じぶん,jibun,Oneself,pronoun,1318610
+N5,閉まる,しまる,shimaru,"to close, to be closed",godan verb,1436560
+N5,閉める,しめる,shimeru,to close something,ichidan verb,1508590
+N5,締める,しめる,shimeru,to tie,ichidan verb,1436570
+N5,,じゃ,ja,well then…,conjunction,1005900
+N5,,じゃあ,jaa,well then…,conjunction,1005900
+N5,写真,しゃしん,shashin,photograph,noun,1321900
+N5,,シャツ,shatsu,Shirt,noun,1061520
+N5,,シャワー,shawaa,Shower,noun,1061820
+N5,十,じゅう,juu,Ten,number,1579840
+N5,十,とお,too,Ten,number,1579840
+N5,授業,じゅぎょう,jugyou,"lesson, class work",noun; suru verb,1330290
+N5,宿題,しゅくだい,shukudai,homework,noun,1337270
+N5,上手,じょうず,jouzu,Skillful,na-adjective; noun,1353320
+N5,丈夫,じょうぶ,joubu,"strong, durable",na-adjective,1580480
+N5,,しょうゆ,shouyu,soy sauce,noun,1595020
+N5,食堂,しょくどう,shokudou,dining hall,noun,1358550
+N5,知る,しる,shiru,to know,godan verb,1420470
+N5,白,しろ,shiro,White,noun; no-adjective,1474900
+N5,白い,しろい,shiroi,White,i-adjective,1474910
+N5,新聞,しんぶん,shinbun,newspaper,noun,1362360
+N5,水曜日,すいようび,suiyoubi,Wednesday,noun; adverb,1372190
+N5,吸う,すう,suu,"to smoke, to suck",godan verb,1228260
+N5,,スカート,sukaato,Skirt,noun,1067470
+N5,好き,すき,suki,Likeable,na-adjective; noun,1277450
+N5,少ない,すくない,sukunai,a few,i-adjective,1348910
+N5,,すぐに,suguni,Instantly,adverb,1430620
+N5,少し,すこし,sukoshi,Few,adverb,1348870
+N5,涼しい,すずしい,suzushii,Refreshing,i-adjective,1554370
+N5,,ストーブ,sutoobu,Heater,noun,1070790
+N5,,スプーン,supuun,Spoon,noun,1072590
+N5,,スポーツ,supootsu,Sport,noun,1073210
+N5,,ズボン,zubon,Trousers,noun,1074260
+N5,住む,すむ,sumu,to live in,godan verb,1334040
+N5,,スリッパ,surippa,Slippers,noun,1073900
+N5,為る,する,suru,to do,suru verb,1157170
+N5,座る,すわる,suwaru,to sit,godan verb,1291800
+N5,背,せ,se,"height, stature",noun,2147990
+N5,生徒,せいと,seito,Pupil,noun,1379380
+N5,,セーター,seetaa,"sweater, jumper",noun,1074270
+N5,,せっけん,sekken,soap,noun,1382590
+N5,背広,せびろ,sebiro,business suit,noun,1472740
+N5,狭い,せまい,semai,Narrow,i-adjective,1237680
+N5,,ゼロ,zero,Zero,noun,2839962
+N5,千,せん,sen,Thousand,number,1388740
+N5,先月,せんげつ,sengetsu,last month,noun; adverb,1387500
+N5,先週,せんしゅう,senshuu,last week,noun; adverb,1387870
+N5,先生,せんせい,sensei,"teacher, doctor",noun,1387990
+N5,洗濯,せんたく,sentaku,Washing,noun; suru verb,1390980
+N5,全部,ぜんぶ,zenbu,All,noun; no-adjective; adverb,1396130
+N5,掃除,そうじ,souji,"to clean, to sweep",noun; suru verb,1399790
+N5,,そうして,soushite,And,conjunction,1612860
+N5,,そして,soshite,And,conjunction,1006730
+N5,其処,そこ,soko,that place,pronoun,1006670
+N5,,そちら,sochira,over there,pronoun,1006780
+N5,,そっち,sotchi,over there,pronoun,1006780
+N5,外,そと,soto,Outside,noun,1203250
+N5,其の,その,sono,That,pre-noun adjective,1006830
+N5,側,そば,soba,"near, beside",noun,1403830
+N5,空,そら,sora,Sky,noun,1245290
+N5,,それ,sore,that,interjection,2216210
+N5,,それから,sorekara,after that,expression,1006980
+N5,,それでは,soredeha,in that situation,conjunction,1406050
+N5,大学,だいがく,daigaku,university,noun,1413240
+N5,大使館,たいしかん,taishikan,embassy,noun,1413890
+N5,大丈夫,だいじょうぶ,daijoubu,all right,na-adjective,1414150
+N5,大好き,だいすき,daisuki,to be very likeable,na-adjective,1413660
+N5,大切,たいせつ,taisetsu,important,na-adjective,1414340
+N5,台所,だいどころ,daidokoro,kitchen,noun,1412640
+N5,大変,たいへん,taihen,difficult situation,adverb,1415000
+N5,高い,たかい,takai,"tall, expensive",i-adjective,1283190
+N5,,たくさん,takusan,many,no-adjective; na-adjective; noun; adverb,1415870
+N5,,タクシー,takushii,taxi,noun,1076190
+N5,出す,だす,dasu,to put out,godan verb,1338180
+N5,立つ,たつ,tatsu,to stand,godan verb,1597040
+N5,縦,たて,tate,"length,height",noun,1335640
+N5,建物,たてもの,tatemono,building,noun,1257540
+N5,楽しい,たのしい,tanoshii,enjoyable,i-adjective,1207240
+N5,頼む,たのむ,tanomu,to ask,godan verb,1548370
+N5,,たばこ,tabako,"tobacco,cigarettes",noun,1597150
+N5,多分,たぶん,tabun,probably,adverb,1407980
+N5,食べ物,たべもの,tabemono,food,noun,1358340
+N5,食べる,たべる,taberu,to eat,ichidan verb,1358280
+N5,卵,たまご,tamago,egg,noun,1549140
+N5,誰,だれ,dare,who,pronoun,1416830
+N5,誰か,だれか,dareka,somebody,pronoun,1416840
+N5,誕生日,たんじょうび,tanjoubi,birthday,noun,1419110
+N5,,だんだん,dandan,gradually,interjection,2546180
+N5,小さい,ちいさい,chiisai,little,i-adjective,1347750
+N5,小さな,ちいさな,chiisana,little,pre-noun adjective,2136180
+N5,近い,ちかい,chikai,near,i-adjective,1242130
+N5,違う,ちがう,chigau,to differ,godan verb,1158880
+N5,近く,ちかく,chikaku,near,noun; no-adjective; adverb,1242160
+N5,地下鉄,ちかてつ,chikatetsu,underground train,noun,1420900
+N5,地図,ちず,chizu,map,noun,1421290
+N5,茶色,ちゃいろ,chairo,brown,noun; no-adjective,1422720
+N5,,ちゃわん,chawan,rice bowl,noun,1597530
+N5,丁度,ちょうど,choudo,exactly,adverb,1427340
+N5,,ちょっと,chotto,somewhat,adverb,1163940
+N5,一日,ついたち,tsuitachi,first of month,noun,2225040
+N5,使う,つかう,tsukau,to use,godan verb,1305990
+N5,疲れる,つかれる,tsukareru,to get tired,ichidan verb,1483740
+N5,次,つぎ,tsugi,next,noun; no-adjective,1316380
+N5,着く,つく,tsuku,to arrive at,godan verb,1422970
+N5,机,つくえ,tsukue,desk,noun,1220210
+N5,作る,つくる,tsukuru,to make,godan verb,1597890
+N5,付ける,つける,tsukeru,to turn on,ichidan verb,1495770
+N5,勤める,つとめる,tsutomeru,to work for someone,ichidan verb,1240825
+N5,,つまらない,tsumaranai,boring,i-adjective,1008190
+N5,冷たい,つめたい,tsumetai,cold to the touch,i-adjective,1556730
+N5,強い,つよい,tsuyoi,powerful,i-adjective,1236070
+N5,手,て,te,hand,noun,1327190
+N5,,テープ,teepu,tape,noun,1078750
+N5,,テーブル,teeburu,table,noun,1078630
+N5,,テープレコーダー,teepurekoodaa,tape recorder,noun,1078810
+N5,出かける,でかける,dekakeru,to go out,ichidan verb,1598550
+N5,手紙,てがみ,tegami,letter,noun,1327720
+N5,出来る,できる,dekiru,to be able to,ichidan verb,1340450
+N5,出口,でぐち,deguchi,exit,noun,1338850
+N5,,テスト,tesuto,test,noun; suru verb,1079760
+N5,,では,deha,with that...,conjunction,1008450
+N5,,デパート,depaato,department store,noun,1083590
+N5,,でも,demo,but,conjunction,1008460
+N5,出る,でる,deru,"to appear,to leave",ichidan verb,1338240
+N5,,テレビ,terebi,television,noun,1080510
+N5,天気,てんき,tenki,weather,noun,1438690
+N5,電気,でんき,denki,"electricity,electric light",noun,1443000
+N5,電車,でんしゃ,densha,electric train,noun,1443530
+N5,電話,でんわ,denwa,telephone,noun; suru verb,1443840
+N5,戸,と,to,Japanese style door,noun,1266970
+N5,,ドア,doa,Western style door,noun,1087820
+N5,,トイレ,toire,toilet,noun,1084810
+N5,如何,どう,dou,"how,in what way",adverb,1008910
+N5,,どうして,doushite,for what reason,adverb,1466940
+N5,,どうぞ,douzo,please,adverb,1189130
+N5,動物,どうぶつ,doubutsu,animal,noun,1451470
+N5,,どうも,doumo,thanks,interjection,1009000
+N5,遠い,とおい,tooi,far,i-adjective,1177800
+N5,十日,とおか,tooka,"ten days,the tenth day",noun,1335000
+N5,時々,ときどき,tokidoki,sometimes,adverb; no-adjective,1598680
+N5,時計,とけい,tokei,"watch,clock",noun,1316140
+N5,,どこ,doko,where,pronoun,1577140
+N5,所,ところ,tokoro,place,noun,1343100
+N5,年,とし,toshi,year,noun,1468060
+N5,図書館,としょかん,toshokan,library,noun,1370420
+N5,,どちら,dochira,which of two,pronoun,1189360
+N5,,どっち,dotchi,which,pronoun,1189360
+N5,,とても,totemo,very,adverb,1008630
+N5,,どなた,donata,who,pronoun,1189370
+N5,隣,となり,tonari,next door to,no-adjective; noun,1555830
+N5,何の,どの,dono,which,pre-noun adjective,1920240
+N5,飛ぶ,とぶ,tobu,"to fly,to hop",godan verb,1429700
+N5,止まる,とまる,tomaru,to come to a halt,godan verb,1310620
+N5,友達,ともだち,tomodachi,friend,noun,1540170
+N5,土曜日,どようび,doyoubi,Saturday,noun; adverb,1445590
+N5,鳥,とり,tori,bird,noun,1430250
+N5,とり肉,とりにく,toriniku,chicken meat,noun,1253020
+N5,取る,とる,toru,to take something,godan verb,1326980
+N5,撮る,とる,toru,to take a photo or record a film,godan verb,1298790
+N5,,どれ,dore,which (of three or more),pronoun,1009290
+N5,,ナイフ,naifu,knife,noun,1089890
+N5,中,なか,naka,middle,noun,1423310
+N5,長い,ながい,nagai,long,i-adjective,1429750
+N5,鳴く,なく,naku,"animal noise. to chirp, roar or croak etc.",godan verb,1532870
+N5,無くす,なくす,nakusu,to lose something,godan verb,1529530
+N5,,なぜ,naze,why,adverb,1577120
+N5,夏,なつ,natsu,summer,noun; adverb,1191320
+N5,夏休み,なつやすみ,natsuyasumi,summer holiday,noun,1191420
+N5,,など,nado,et cetera,particle,1582300
+N5,七つ,ななつ,nanatsu,seven,number,1319220
+N5,七日,なのか,nanoka,"seven days,the seventh day",noun,1579630
+N5,名前,なまえ,namae,name,noun,1531710
+N5,習う,ならう,narau,to learn,godan verb,1333070
+N5,並ぶ,ならぶ,narabu,"to line up,to stand in a line",godan verb,1508380
+N5,並べる,ならべる,naraberu,"to line up,to set up",ichidan verb,1508390
+N5,,なる,naru,to become,godan verb,1375610
+N5,何,なん,nan,what,pronoun,2846738
+N5,何,なに,nani,what,pronoun,1577100
+N5,二,に,ni,two,number,1461140
+N5,賑やか,にぎやか,nigiyaka,"bustling,busy",na-adjective,1463480
+N5,肉,にく,niku,meat,noun,1463520
+N5,西,にし,nishi,west,noun,1380840
+N5,日曜日,にちようび,nichiyoubi,Sunday,noun; adverb,1464900
+N5,荷物,にもつ,nimotsu,luggage,noun,1195430
+N5,,ニュース,nyuusu,news,noun,1091500
+N5,庭,にわ,niwa,garden,noun,1436130
+N5,脱ぐ,ぬぐ,nugu,to take off clothes,godan verb,1416400
+N5,温い,ぬるい,nurui,luke warm,i-adjective,1183300
+N5,,ネクタイ,nekutai,"tie,necktie",noun,1092820
+N5,猫,ねこ,neko,cat,noun,1467640
+N5,寝る,ねる,neru,"to go to bed,to sleep",ichidan verb,1360010
+N5,,ノート,nooto,"notebook,exercise book",noun,1093450
+N5,登る,のぼる,noboru,to climb,godan verb,1352570
+N5,飲み物,のみもの,nomimono,a drink,noun,1600430
+N5,飲む,のむ,nomu,to drink,godan verb,1169870
+N5,乗る,のる,noru,"to get on,to ride",godan verb,1355120
+N5,歯,は,ha,tooth,noun,1313000
+N5,,パーティー,paateii,party,noun,1100760
+N5,,はい,hai,yes,interjection,1010080
+N5,灰皿,はいざら,haizara,ashtray,noun,1201940
+N5,入る,はいる,hairu,"to enter,to contain",godan verb,1465590
+N5,葉書,はがき,hagaki,postcard,noun,1546590
+N5,履く,はく,haku,"to wear,to put on trousers",godan verb,1607260
+N5,箱,はこ,hako,box,noun,1585650
+N5,橋,はし,hashi,bridge,noun,1237410
+N5,箸,はし,hashi,chopsticks,noun,1476410
+N5,始まる,はじまる,hajimaru,to begin,godan verb,1307500
+N5,初め,はじめ,hajime,beginning,noun; adverb,1342540
+N5,始め,はじめ,hajime,beginning,noun; adverb,1342540
+N5,初めて,はじめて,hajimete,for the first time,adverb; no-adjective,1342550
+N5,走る,はしる,hashiru,to run,godan verb,1402540
+N5,,バス,basu,bus,noun,1098390
+N5,,バター,bataa,butter,noun,1098620
+N5,二十歳,はたち,hatachi,"20 years old,20th year",noun,1600790
+N5,働く,はたらく,hataraku,to work,godan verb,1451150
+N5,八,はち,hachi,eight,number,1583090
+N5,二十日,はつか,hatsuka,"twenty days,twentieth",noun,1600850
+N5,花,はな,hana,flower,noun,1194500
+N5,鼻,はな,hana,nose,noun,1486720
+N5,話,はなし,hanashi,"talk,story",noun,1600900
+N5,話す,はなす,hanasu,to speak,godan verb,1562350
+N5,早い,はやい,hayai,early,i-adjective,1404975
+N5,速い,はやい,hayai,quick,i-adjective,1404975
+N5,春,はる,haru,spring,noun; adverb,1341000
+N5,貼る,はる,haru,to stick,godan verb,1427900
+N5,晴れ,はれ,hare,clear weather,noun; no-adjective,1376460
+N5,晴れる,はれる,hareru,to be sunny,ichidan verb,1376470
+N5,半,はん,han,half,prefix; noun,1478750
+N5,晩,ばん,ban,evening,noun; adverb,1482110
+N5,,パン,pan,bread,noun,1103090
+N5,,ハンカチ,hankachi,handkerchief,noun,1096420
+N5,番号,ばんごう,bangou,number,noun,1482290
+N5,晩御飯,ばんごはん,bangohan,evening meal,noun,1601340
+N5,半分,はんぶん,hanbun,half minute,adverb; noun,1479890
+N5,東,ひがし,higashi,east,noun,1447440
+N5,引く,ひく,hiku,to pull,godan verb,1169250
+N5,弾く,ひく,hiku,"to play an instrument with strings, including piano",godan verb,1419370
+N5,低い,ひくい,hikui,"short,low",i-adjective,1434180
+N5,飛行機,ひこうき,hikouki,aeroplane,noun,1485470
+N5,左,ひだり,hidari,left hand side,noun; no-adjective,1290800
+N5,人,ひと,hito,person,noun,1580640
+N5,一つ,ひとつ,hitotsu,one,number,1160820
+N5,一月,ひとつき,hitotsuki,one month,noun,1162130
+N5,一人,ひとり,hitori,one person,noun,1576150
+N5,暇,ひま,hima,free time,noun,1577280
+N5,百,ひゃく,hyaku,hundred,number,1488000
+N5,病院,びょういん,byouin,hospital,noun,1490220
+N5,病気,びょうき,byouki,illness,noun,1490230
+N5,昼,ひる,hiru,"noon, daytime",noun,1426250
+N5,昼御飯,ひるごはん,hirugohan,midday meal,noun,1602340
+N5,広い,ひろい,hiroi,"spacious,wide",i-adjective,1278410
+N5,,フィルム,fyirumu,roll of film,noun,1109380
+N5,封筒,ふうとう,fuutou,envelope,noun,1499690
+N5,,プール,puuru,swimming pool,noun,1115150
+N5,,フォーク,fuooku,fork,noun,1110110
+N5,吹く,ふく,fuku,to blow,godan verb,1370760
+N5,服,ふく,fuku,clothes,noun; suffix,1500940
+N5,二つ,ふたつ,futatsu,two,number,1461160
+N5,豚肉,ぶたにく,butaniku,pork,noun,1457440
+N5,二人,ふたり,futari,two people,noun,1582670
+N5,二日,ふつか,futsuka,"two days, second day of the month",noun,1462900
+N5,太い,ふとい,futoi,fat,i-adjective,1408180
+N5,冬,ふゆ,fuyu,winter,noun; adverb,1446070
+N5,降る,ふる,furu,"to fall, e.g. rain or snow",godan verb,1282790
+N5,古い,ふるい,furui,old (not used for people),i-adjective,1265070
+N5,風呂,ふろ,furo,bath,noun,1500100
+N5,文章,ぶんしょう,bunshou,"sentence,text",noun,1505470
+N5,,ページ,peeji,page,noun; counter,1120410
+N5,下手,へた,heta,unskillful,na-adjective; noun,1185200
+N5,,ベッド,beddo,bed,noun,1119650
+N5,,ペット,petto,pet,noun,1120990
+N5,部屋,へや,heya,room,noun,1499320
+N5,辺,へん,hen,area,noun,1512070
+N5,,ペン,pen,pen,noun,1121380
+N5,勉強,べんきょう,benkyou,to study,noun; suru verb,1512670
+N5,便利,べんり,benri,"useful, convenient",na-adjective,1512610
+N5,帽子,ぼうし,boushi,hat,noun,1519170
+N5,,ボールペン,boorupen,ball-point pen,noun,1123590
+N5,,ほか,hoka,"other, the rest",noun,1203260
+N5,,ポケット,poketto,pocket,noun,1124970
+N5,欲しい,ほしい,hoshii,want,i-adjective,1547330
+N5,,ポスト,posuto,post,noun,1125150
+N5,細い,ほそい,hosoi,thin,i-adjective,1295510
+N5,,ボタン,botan,button,noun,1182880
+N5,,ホテル,hoteru,hotel,noun,1122650
+N5,本,ほん,hon,book,noun,1522150
+N5,本棚,ほんだな,hondana,bookshelves,noun,1522980
+N5,本当,ほんとう,hontou,truth,noun; no-adjective; na-adjective,1523060
+N5,毎朝,まいあさ,maiasa,every morning,noun; adverb,1524700
+N5,毎月,まいげつ,maigetsu,every month,adverb; noun,1584350
+N5,毎月,まいつき,maitsuki,every month,adverb; noun,1584350
+N5,毎週,まいしゅう,maishuu,every week,noun; adverb,1524690
+N5,毎日,まいにち,mainichi,every day,noun; adverb,1524720
+N5,毎年,まいねん,mainen,every year,adverb; noun,1584360
+N5,毎年,まいとし,maitoshi,every year,adverb; noun,1584360
+N5,毎晩,まいばん,maiban,every night,noun; adverb,1524730
+N5,前,まえ,mae,before,noun,1392580
+N5,曲る,まがる,magaru,"to turn,to bend",godan verb,1239730
+N5,不味い,まずい,mazui,unpleasant,i-adjective,1495000
+N5,又,また,mata,"again,and",adverb,1524930
+N5,,まだ,mada,"yet,still",adverb,1527110
+N5,町,まち,machi,"town,city",noun,1603990
+N5,待つ,まつ,matsu,to wait,godan verb,1410590
+N5,,まっすぐ,massugu,"straight ahead,direct",na-adjective; adverb; noun,1580600
+N5,,マッチ,matchi,match,noun,2784220
+N5,窓,まど,mado,window,noun,1401400
+N5,丸い,まるい,marui,"round,circular",i-adjective,1604230
+N5,円い,まるい,marui,"round,circular",i-adjective,1604230
+N5,万,まん,man,ten thousand,number,1584460
+N5,万年筆,まんねんひつ,mannenhitsu,fountain pen,noun,1526360
+N5,磨く,みがく,migaku,"to brush teeth, to polish",godan verb,1523940
+N5,右,みぎ,migi,right side,noun; no-adjective,1171010
+N5,短い,みじかい,mijikai,short,i-adjective,1418620
+N5,水,みず,mizu,water,noun,1371260
+N5,店,みせ,mise,shop,noun,1582120
+N5,見せる,みせる,miseru,to show,ichidan verb,1259210
+N5,道,みち,michi,street,noun,1454080
+N5,三日,みっか,mikka,"three days, third day of the month",noun,1301330
+N5,三つ,みっつ,mittsu,three,number,1299740
+N5,緑,みどり,midori,green,noun; no-adjective,1555300
+N5,皆さん,みなさん,minasan,everyone,noun,1202170
+N5,南,みなみ,minami,south,noun,1459870
+N5,耳,みみ,mimi,ear,noun,1317170
+N5,見る,みる,miru,"to see, to watch",ichidan verb,1259290
+N5,観る,みる,miru,"to see, to watch",ichidan verb,1259290
+N5,,みんな,minna,everyone,noun; pronoun; adverb,1202150
+N5,六日,むいか,muika,"six days, sixth day of the month",noun,1561470
+N5,向こう,むこう,mukou,over there,noun,1277140
+N5,難しい,むずかしい,muzukashii,difficult,i-adjective,1460850
+N5,六つ,むっつ,muttsu,six,number,1585315
+N5,村,むら,mura,village,noun,1406820
+N5,目,め,me,eye,noun,1604890
+N5,,メートル,meetoru,metre,noun,1132570
+N5,眼鏡,めがね,megane,glasses,noun,1577670
+N5,,もう,mou,already,adverb,1012480
+N5,もう一度,もういちど,mouichido,again,expression; adverb,2005860
+N5,木曜日,もくようび,mokuyoubi,Thursday,noun; adverb,1534890
+N5,持つ,もつ,motsu,to hold,godan verb,1315720
+N5,,もっと,motto,more,adverb,1012620
+N5,物,もの,mono,thing,noun,1502390
+N5,門,もん,mon,gate,noun,1584800
+N5,問題,もんだい,mondai,problem,noun,1536010
+N5,八百屋,やおや,yaoya,greengrocer,noun,1476960
+N5,野菜,やさい,yasai,vegetable,noun,1537370
+N5,易しい,やさしい,yasashii,"easy, simple",i-adjective,1157000
+N5,安い,やすい,yasui,cheap,i-adjective,1153670
+N5,休み,やすみ,yasumi,"rest,holiday",noun,1227500
+N5,休む,やすむ,yasumu,to rest,godan verb,1227560
+N5,八つ,やっつ,yattsu,eight,number,1583095
+N5,山,やま,yama,mountain,noun; counter,1302680
+N5,遣る,やる,yaru,to do,godan verb,1012980
+N5,夕方,ゆうがた,yuugata,evening,noun; adverb,1542790
+N5,夕飯,ゆうはん,yuuhan,dinner,noun,1584910
+N5,郵便局,ゆうびんきょく,yuubinkyoku,post office,noun,1542430
+N5,昨夜,ゆうべ,yuube,last night,noun; adverb,1542640
+N5,有名,ゆうめい,yuumei,famous,na-adjective,1541620
+N5,雪,ゆき,yuki,snow,noun,1386500
+N5,行く,ゆく,yuku,to go,godan verb,1578850
+N5,,ゆっくり,yukkuri,slowly,adverb; suru verb,1013050
+N5,八日,ようか,youka,"eight days, eighth day of the month",noun,1476920
+N5,洋服,ようふく,youfuku,western-style clothes,noun,1546020
+N5,良く,よく,yoku,"often, well",adverb,1605870
+N5,横,よこ,yoko,"beside,side,width",noun,1180570
+N5,四日,よっか,yokka,"four days, fouth day of the month",noun,1307320
+N5,四つ,よっつ,yottsu,four,number,1307040
+N5,呼ぶ,よぶ,yobu,"to call out,to invite",godan verb,1266440
+N5,読む,よむ,yomu,to read,godan verb,1456360
+N5,夜,よる,yoru,"evening,night",noun; adverb,1536350
+N5,弱い,よわい,yowai,weak,i-adjective,1324520
+N5,来月,らいげつ,raigetsu,next month,noun; adverb,1547900
+N5,来週,らいしゅう,raishuu,next week,noun; adverb,1548010
+N5,来年,らいねん,rainen,next year,noun; adverb,1548220
+N5,,ラジオ,rajio,radio,noun,1138860
+N5,,ラジカセ,rajikase,radio cassette player,noun,1138960
+N5,,ラジオカセット,rajiokasetto,radio cassette player,noun,1138900
+N5,立派,りっぱ,rippa,splendid,na-adjective,1551790
+N5,留学生,りゅうがくせい,ryuugakusei,overseas student,noun,1552750
+N5,両親,りょうしん,ryoushin,both parents,noun,1602710
+N5,料理,りょうり,ryouri,cuisine,noun; suru verb,1554310
+N5,旅行,りょこう,ryokou,travel,noun; suru verb,1553170
+N5,零,れい,rei,zero,noun,1557630
+N5,冷蔵庫,れいぞうこ,reizouko,refrigerator,noun,1557110
+N5,,レコード,rekoodo,record,noun,1144940
+N5,,レストラン,resutoran,restaurant,noun,1145310
+N5,練習,れんしゅう,renshuu,to practice,noun; suru verb,1559160
+N5,廊下,ろうか,rouka,corridor,noun,1560670
+N5,六,ろく,roku,six,number,1585310
+N5,,ワイシャツ,waishatsu,business shirt,noun,1148640
+N5,若い,わかい,wakai,young,i-adjective,1324300
+N5,分かる,わかる,wakaru,to be understood,godan verb,1606560
+N5,忘れる,わすれる,wasureru,to forget,ichidan verb,1519210
+N5,私,わたくし,watakushi,"(humble) I,myself",pronoun,2842390
+N5,私,わたし,watashi,"I,myself",pronoun,1311110
+N5,渡す,わたす,watasu,to hand over,godan verb,1444610
+N5,渡る,わたる,wataru,to go across,godan verb,1444680
+N5,悪い,わるい,warui,bad,i-adjective,1151260
+N5,,より,yori,Used for comparison.,particle,1013190
+N5,方,ほう,hou,Used for comparison.,noun,1516930
